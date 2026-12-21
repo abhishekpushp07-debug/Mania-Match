@@ -1,0 +1,7 @@
+.local/
+__pycache__/
+node_modules/
+*.keystore
+*.jks
+*.apk
+*.aab

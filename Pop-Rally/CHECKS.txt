@@ -1,0 +1,204 @@
+Pop Rally v5 offline playtest verification
+
+
+> pop-rally@0.5.0 test
+> node --test *.test.mjs
+
+✔ the guide expands each obstacle by the incoming radius and respects the glass (4.65356ms)
+✔ balls spin in flight, balloons travel more slowly, and neither trips the line (18.830584ms)
+✔ an off-center strike sends unlike pieces rolling apart (1.841821ms)
+✔ a swept touch between ticks merges a match and deflects a different color (1.305536ms)
+✔ all non-gold pairs promote on contact regardless of ball or balloon (1.473145ms)
+✔ a three-way touch only consumes each input once and can chain immediately (0.447613ms)
+✔ two gold pieces burst without consuming a bystander (0.306084ms)
+✔ a supported pile crossing the line by one pixel loses after 1.7 seconds (9.212691ms)
+✔ a last-second matching drop resets the warning and clears a whole tower (3.894124ms)
+✔ a clone including a fractional tick replays identically across frame rates (131.391458ms)
+✔ a long frame and common high refresh rates produce the same contacts (12.851006ms)
+✔ neither an airborne pair nor a cleared bin retains a warning (9.311888ms)
+✔ rapid drops preserve piece value and crowded piles stop sliding and spinning (258.448908ms)
+✔ The first pink shot lands, scores two merges and creates a mint (32.270323ms)
+✔ View refresh frequency does not alter points, choices or physics (146.071466ms)
+✔ Undo restores the deal, score and shot before replay without unlimited retries (26.047285ms)
+✔ A last shot can settle and win, but a missed goal ends the round (10.440212ms)
+✔ Minimum tier and star cutoffs are applied independently (6.746365ms)
+✔ Merge level 1 can be solved from the shipped starting position (31.979942ms)
+✔ Merge level 2 can be solved from the shipped starting position (9.815024ms)
+✔ Merge level 3 can be solved from the shipped starting position (6.843719ms)
+✔ Merge level 4 can be solved from the shipped starting position (13.48788ms)
+✔ Merge level 5 can be solved from the shipped starting position (10.657444ms)
+✔ Merge level 6 can be solved from the shipped starting position (14.530597ms)
+✔ Merge level 7 can be solved from the shipped starting position (60.567799ms)
+✔ Merge level 8 can be solved from the shipped starting position (16.343886ms)
+✔ Merge level 9 can be solved from the shipped starting position (57.45582ms)
+✔ Merge level 10 can be solved from the shipped starting position (67.213579ms)
+✔ Merge level 11 can be solved from the shipped starting position (66.953124ms)
+✔ Merge level 12 can be solved from the shipped starting position (79.710651ms)
+✔ Merge level 13 can be solved from the shipped starting position (9.735627ms)
+✔ Merge level 14 can be solved from the shipped starting position (43.03473ms)
+✔ Merge level 15 can be solved from the shipped starting position (35.252285ms)
+✔ Merge level 16 can be solved from the shipped starting position (20.540879ms)
+✔ Merge level 17 can be solved from the shipped starting position (22.829003ms)
+✔ Merge level 18 can be solved from the shipped starting position (40.510582ms)
+✔ Merge level 19 can be solved from the shipped starting position (53.411132ms)
+✔ Merge level 20 can be solved from the shipped starting position (127.652212ms)
+✔ Merge level 21 can be solved from the shipped starting position (74.263363ms)
+✔ Merge level 22 can be solved from the shipped starting position (11.425643ms)
+✔ Merge level 23 can be solved from the shipped starting position (22.693271ms)
+✔ Merge level 24 can be solved from the shipped starting position (24.174198ms)
+✔ Merge level 25 can be solved from the shipped starting position (15.586107ms)
+✔ Merge level 26 can be solved from the shipped starting position (70.966425ms)
+✔ Merge level 27 can be solved from the shipped starting position (27.760315ms)
+✔ Merge level 28 can be solved from the shipped starting position (52.183512ms)
+✔ Merge level 29 can be solved from the shipped starting position (81.991804ms)
+✔ Merge level 30 can be solved from the shipped starting position (143.999528ms)
+✔ Merge level 31 can be solved from the shipped starting position (49.889941ms)
+✔ Merge level 32 can be solved from the shipped starting position (17.315397ms)
+✔ Merge level 33 can be solved from the shipped starting position (20.125473ms)
+✔ Merge level 34 can be solved from the shipped starting position (47.209606ms)
+✔ Merge level 35 can be solved from the shipped starting position (16.609791ms)
+✔ Merge level 36 can be solved from the shipped starting position (16.124911ms)
+✔ Merge level 37 can be solved from the shipped starting position (18.845095ms)
+✔ Merge level 38 can be solved from the shipped starting position (36.680452ms)
+✔ Merge level 39 can be solved from the shipped starting position (122.436648ms)
+✔ Merge level 40 can be solved from the shipped starting position (91.917362ms)
+✔ Merge level 41 can be solved from the shipped starting position (19.583936ms)
+✔ Merge level 42 can be solved from the shipped starting position (20.764901ms)
+✔ Merge level 43 can be solved from the shipped starting position (14.809651ms)
+✔ Merge level 44 can be solved from the shipped starting position (49.902269ms)
+✔ Merge level 45 can be solved from the shipped starting position (32.792232ms)
+✔ Merge level 46 can be solved from the shipped starting position (14.480703ms)
+✔ Merge level 47 can be solved from the shipped starting position (41.067098ms)
+✔ Merge level 48 can be solved from the shipped starting position (36.682976ms)
+✔ Merge level 49 can be solved from the shipped starting position (23.965158ms)
+✔ Merge level 50 can be solved from the shipped starting position (94.268278ms)
+✔ Merge level 51 can be solved from the shipped starting position (39.974057ms)
+✔ Merge level 52 can be solved from the shipped starting position (30.938719ms)
+✔ Merge level 53 can be solved from the shipped starting position (24.118244ms)
+✔ Merge level 54 can be solved from the shipped starting position (46.51056ms)
+✔ Merge level 55 can be solved from the shipped starting position (48.555632ms)
+✔ Merge level 56 can be solved from the shipped starting position (16.364847ms)
+✔ Merge level 57 can be solved from the shipped starting position (19.933298ms)
+✔ Merge level 58 can be solved from the shipped starting position (30.196167ms)
+✔ Merge level 59 can be solved from the shipped starting position (113.157955ms)
+✔ Merge level 60 can be solved from the shipped starting position (124.168066ms)
+✔ Merge level 61 can be solved from the shipped starting position (74.369967ms)
+✔ Merge level 62 can be solved from the shipped starting position (27.95933ms)
+✔ Merge level 63 can be solved from the shipped starting position (33.528969ms)
+✔ Merge level 64 can be solved from the shipped starting position (94.45799ms)
+✔ Merge level 65 can be solved from the shipped starting position (30.074537ms)
+✔ Merge level 66 can be solved from the shipped starting position (31.903499ms)
+✔ Merge level 67 can be solved from the shipped starting position (42.218645ms)
+✔ Merge level 68 can be solved from the shipped starting position (28.265925ms)
+✔ Merge level 69 can be solved from the shipped starting position (39.082224ms)
+✔ Merge level 70 can be solved from the shipped starting position (46.460184ms)
+✔ Merge level 71 can be solved from the shipped starting position (25.666249ms)
+✔ Merge level 72 can be solved from the shipped starting position (20.385981ms)
+✔ Merge level 73 can be solved from the shipped starting position (37.174676ms)
+✔ Merge level 74 can be solved from the shipped starting position (97.221898ms)
+✔ Merge level 75 can be solved from the shipped starting position (48.048464ms)
+✔ Merge level 76 can be solved from the shipped starting position (34.887584ms)
+✔ Merge level 77 can be solved from the shipped starting position (84.770254ms)
+✔ Merge level 78 can be solved from the shipped starting position (46.599231ms)
+✔ Merge level 79 can be solved from the shipped starting position (48.929426ms)
+✔ Merge level 80 can be solved from the shipped starting position (203.131765ms)
+✔ Merge level 81 can be solved from the shipped starting position (130.895912ms)
+✔ Merge level 82 can be solved from the shipped starting position (21.355247ms)
+✔ Merge level 83 can be solved from the shipped starting position (19.604321ms)
+✔ Merge level 84 can be solved from the shipped starting position (94.510283ms)
+✔ Merge level 85 can be solved from the shipped starting position (32.265556ms)
+✔ Merge level 86 can be solved from the shipped starting position (14.507894ms)
+✔ Merge level 87 can be solved from the shipped starting position (49.449337ms)
+✔ Merge level 88 can be solved from the shipped starting position (72.54791ms)
+✔ Merge level 89 can be solved from the shipped starting position (59.143808ms)
+✔ Merge level 90 can be solved from the shipped starting position (136.498095ms)
+✔ Merge level 91 can be solved from the shipped starting position (73.307571ms)
+✔ Merge level 92 can be solved from the shipped starting position (37.604543ms)
+✔ Merge level 93 can be solved from the shipped starting position (58.737986ms)
+✔ Merge level 94 can be solved from the shipped starting position (25.65978ms)
+✔ Merge level 95 can be solved from the shipped starting position (19.597551ms)
+✔ Merge level 96 can be solved from the shipped starting position (29.554551ms)
+✔ Merge level 97 can be solved from the shipped starting position (45.212524ms)
+✔ Merge level 98 can be solved from the shipped starting position (78.235284ms)
+✔ Merge level 99 can be solved from the shipped starting position (78.26357ms)
+✔ Merge level 100 can be solved from the shipped starting position (245.397671ms)
+✔ Double drops require two merges on the same shot and count just once (7.236102ms)
+✔ A chain gives a single bonus drop and undo restores the old budget (58.34549ms)
+✔ Three Rush stars require all five hearts and Merge stars use the original budget (0.221738ms)
+✔ The 88 new Merge stages each have a different starting row (0.700276ms)
+✔ the opening shows three targets and allows time for a centered first catch (4.861189ms)
+✔ gravity bends the tennis flight while balloons drift and descend (0.528774ms)
+✔ input follows the finger promptly and keeps the basket inside the court (0.376078ms)
+✔ four consecutive perfect catches activate a magnet and the opening pink pair pays a bonus (1.155033ms)
+✔ the perfect threshold is inclusive and regular strings build their own score bonus (2.33331ms)
+✔ a fifth miss ends the round and the same level and seed reset it (1.082415ms)
+✔ four misses still leave enough targets to finish the level (0.700449ms)
+✔ crossings in a long frame resolve deterministically in the same order (3.273504ms)
+✔ lightning protects all regular targets and awards 30 rapid bonuses for exactly four active seconds (1.341129ms)
+✔ bomb and decoy hits cost one life each and dodging is free (2.367331ms)
+✔ blue shield bursts on a bomb, protects exactly once and expires at four active seconds (0.607301ms)
+✔ a caught bomb cancels lightning immediately, a dodge does not (0.585148ms)
+✔ eight seconds of double points apply only to catches after the coin (1.163496ms)
+✔ all 100 levels can be cleared by a delayed touch player over four seeds (1066.449088ms)
+✔ every Rush level is also beatable if lightning is missed (18.252315ms)
+✔ only the first unfinished level and its predecessors are playable (16.067957ms)
+✔ an old win on a later board cannot skip a gap, but counts once reached (0.26977ms)
+✔ Each Rush level has a distinct learnable opening with a central first catch (46.294389ms)
+✔ Manual catch multipliers pay the exact score on catches 5, 10 and 15 and cap at four (1.538641ms)
+✔ Lightning and bonus catches cannot build the manual streak (0.475175ms)
+✔ A miss ends the active streak but preserves the best rally (0.389237ms)
+✔ Dodging, absorbing and taking a bomb have distinct effects on the rally (1.518742ms)
+✔ A higher obstacle blocks the Merge prediction even above a matching piece (0.447364ms)
+✔ An empty lane or blank bottom never produces a false match (0.211353ms)
+✔ Basket eligibility uses earned stars and rejects invalid indices (0.245013ms)
+✔ Stars in either mode unlock the same basket without paying twice for a replay (0.304502ms)
+✔ Cosmetic baskets leave the exact score, life count and collisions unchanged (3.734948ms)
+ℹ tests 149
+ℹ suites 0
+ℹ pass 149
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5454.566356
+
+
+> pop-rally@0.5.0 browser
+> npm run build && python3 checks.py
+
+
+> pop-rally@0.5.0 build
+> node build.mjs
+
+Merge: first double, undo, drag replay, 210 pts, results, next, save and music persisted.
+Basket unlock, equip from result, persistence and stars shared by both modes passed.
+Rush: 25 catches, magnet, hands-off auto-catch, pause, resume and six stars.
+V4 import, invalid new save fallback and locked skin handling passed.
+Small screen, level select, keyboard, loss, retry, desktop drag passed.
+Touch scroll, loss locks, contiguous unlocks, separate modes and v2/v3 saves passed.
+Animated bomb breaks the basket, shield and lightning each block once, following catch works.
+rush level 100 cleared through the UI. Champion, saved stars and no level 101.
+merge level 100 cleared through the UI. Champion, saved stars and no level 101.
+Real-time Chromium touch: chain plus 4 centre catches. No script errors or network requests.
+In-memory HTML offline (no storage), default level 1, first catch and map passed.
+All 142 media and font files match their sizes and digests.
+Music and 16 cues contain non-silent, unclipped mono PCM.
+Every visual decodes in the offline gallery and every asset has a link.
+Case-insensitive search finds all 14 worry poses and all 17 sounds.
+70 character poses, 12 animation sheets and six baskets match their declared dimensions.
+
+Verified V4 and V5 APK signatures and matching signing certificates.
+
+Verified in.poprally.playtest (min 26, target 35), no permissions, aligned resources, identical offline game.
+JUnit version 4.13.2
+..........
+Time: 11.965
+
+OK (10 tests)
+
+
+
+Simulated reaction delay in seconds. Each pair shows wins in 80 runs and mean hearts for a consecutive group of 10 levels.
+0.23 [[80,"5.0"],[80,"5.0"],[80,"5.0"],[80,"5.0"],[80,"5.0"],[80,"5.0"],[80,"5.0"],[80,"5.0"],[80,"5.0"],[80,"5.0"]]
+0.28 [[80,"5.0"],[80,"5.0"],[80,"5.0"],[80,"5.0"],[80,"5.0"],[80,"5.0"],[80,"5.0"],[80,"5.0"],[80,"5.0"],[80,"5.0"]]
+0.32 [[80,"5.0"],[80,"5.0"],[80,"5.0"],[80,"5.0"],[80,"5.0"],[80,"5.0"],[80,"4.9"],[80,"4.8"],[80,"4.6"],[80,"4.4"]]

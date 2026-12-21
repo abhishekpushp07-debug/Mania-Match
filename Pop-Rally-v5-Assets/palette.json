@@ -1,0 +1,76 @@
+{
+  "colours": [
+    "pink",
+    "blue",
+    "mint",
+    "orange",
+    "purple",
+    "red",
+    "gold"
+  ],
+  "hex": [
+    "#ff4886",
+    "#189eff",
+    "#20c878",
+    "#ff8c1e",
+    "#9850f9",
+    "#ef3446",
+    "#ffc522"
+  ],
+  "styles": [
+    {
+      "name": "Picnic",
+      "stars": 0
+    },
+    {
+      "name": "Berry",
+      "stars": 1,
+      "shape": "heart",
+      "paint": [
+        "#781655",
+        "#fc4586",
+        "#ffc3ca"
+      ]
+    },
+    {
+      "name": "Lagoon",
+      "stars": 6,
+      "shape": "drop",
+      "paint": [
+        "#11418d",
+        "#21c7eb",
+        "#a0ffed"
+      ]
+    },
+    {
+      "name": "Citrus",
+      "stars": 18,
+      "shape": "bolt",
+      "paint": [
+        "#146347",
+        "#72cd35",
+        "#f3ff96"
+      ]
+    },
+    {
+      "name": "Cosmic",
+      "stars": 48,
+      "shape": "moon",
+      "paint": [
+        "#3a207c",
+        "#9443e9",
+        "#ecb9ff"
+      ]
+    },
+    {
+      "name": "Royal",
+      "stars": 100,
+      "shape": "crown",
+      "paint": [
+        "#893118",
+        "#f59517",
+        "#fff596"
+      ]
+    }
+  ]
+}

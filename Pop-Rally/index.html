@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#2bc9e3">
+<title>Pop Rally · Sky Carnival</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" class="library"><defs>
+ <linearGradient id="amber" x2=".2" y2="1"><stop stop-color="#fff699"/><stop offset=".38" stop-color="#ffdf3e"/><stop offset="1" stop-color="#ff9211"/></linearGradient>
+ <linearGradient id="ruby" x2=".15" y2="1"><stop stop-color="#ffb5c4"/><stop offset=".4" stop-color="#ff4468"/><stop offset="1" stop-color="#de084b"/></linearGradient>
+ <symbol id="star" viewBox="0 0 36 36"><path d="m18 2 5.5 10 11 2-8 8.5 1.6 11.1L18 28.5 7.9 33.6 9 22 1.5 14l11-2Z" stroke-width="3" stroke="#b95715" stroke-linejoin="round" fill="url(#amber)"/><path d="m16 11-2 4-5 1" stroke="white" stroke-width="2.6" fill="none" stroke-linecap="round"/></symbol>
+ <symbol id="sound" viewBox="0 0 24 24"><path fill="currentColor" d="M2 8h4l7-6v20l-7-6H2Z"/><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.4" d="M16 8q4 4 0 8m3-11q6 7 0 14"/></symbol>
+ <symbol id="check" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" fill="none" d="m4 12 5 5L20 6"/></symbol>
+ <symbol id="lightning" viewBox="0 0 24 24"><path fill="currentColor" d="M14 1 3 14h8l-1 9 11-13h-8Z"/></symbol>
+ <symbol id="note" viewBox="0 0 24 24"><path fill="currentColor" d="M21 1 7 4.6v11.6c-4-1.2-7 2.8-5 5S10 23 10 18V9l8-2.1v6.7c-4-1.3-7 2-5.2 4.7S21 20 21 15Z"/></symbol>
+ <symbol id="pause" viewBox="0 0 24 24"><path d="M7 5v14M17 5v14" stroke="currentColor" stroke-linecap="round" stroke-width="6"/></symbol>
+ <symbol id="undo" viewBox="0 0 24 24"><path d="m9 3-7 6 7 6V11h6a4 4 0 0 1 0 8H8v3h7a7.5 7.5 0 1 0 0-15H9Z" fill="currentColor"/></symbol>
+ <symbol id="heart" viewBox="0 0 32 32"><path d="M16 29C11 25 2 19 2 11a7.8 7.8 0 0 1 14-5 7.8 7.8 0 0 1 14 5c0 8-9 14-14 18Z" fill="url(#ruby)" stroke="#ba1740" stroke-width="1.5"/><path d="M6 11q.5-4 4-4" stroke="white" stroke-width="2.3" stroke-linecap="round" fill="none"/></symbol>
+ <symbol id="route" viewBox="0 0 32 32"><path d="M6 25h16a4.5 4.5 0 0 0 0-9H10a4.5 4.5 0 0 1 0-9h15" stroke="currentColor" stroke-width="3.3" fill="none"/><circle cx="7" cy="25" r="5" fill="currentColor"/><circle cx="25" cy="7" r="5" fill="currentColor"/></symbol>
+ <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="4"/></symbol>
+ <symbol id="lock" viewBox="0 0 24 24"><path d="M6 10V7a6 6 0 0 1 12 0v3" fill="none" stroke="currentColor" stroke-width="3.5"/><rect x="2.5" y="9" width="19" height="14" rx="4" fill="currentColor"/><path d="M12 14v4" stroke="#dbedff" stroke-width="3" stroke-linecap="round"/></symbol>
+ <symbol id="openLock" viewBox="0 0 24 24"><path d="M6 11V7a6 6 0 0 1 12 0" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><rect x="2.5" y="10" width="19" height="13" rx="4" fill="currentColor"/><path d="M12 15v4" stroke="#f4ffae" stroke-width="3" stroke-linecap="round"/></symbol>
+</defs></svg>
+<main>
+ <canvas id="field" tabindex="0" width="840" height="1600" aria-label="Pop Rally playfield"></canvas>
+ <section id="menu">
+  <nav>
+   <button id="medals" class="pill"><svg><use href="#star"/></svg><span id="total">0</span></button>
+   <div class="toggles"></div>
+  </nav>
+  <h1><img alt="Pop Rally" src="title.webp"></h1>
+  <div id="modes">
+   <button class="big mango" id="rush"><span>Rush</span><small>Level 1</small></button>
+   <button class="big lime" id="merge"><span>Merge</span><small>Level 1</small></button>
+   <div class="links"><button class="pill" id="map"><svg><use href="#route"/></svg>Levels</button><button class="pill" id="guide">How to play</button></div>
+   <button id="collection" class="pill"><canvas aria-hidden="true" width="228" height="152"></canvas><span>Baskets</span><small></small></button>
+  </div>
+ </section>
+ <section id="hud" hidden>
+  <header>
+    <button class="pill" id="level" aria-label="Choose level"></button>
+    <div id="score">SCORE<strong>0</strong></div>
+    <button class="orb cyan" id="pauseGame" aria-label="Pause"><svg><use href="#pause"/></svg></button>
+  </header>
+  <div id="target"><div class="track"><i id="progress"></i><b id="task"></b></div><span id="resource"></span></div>
+  <div id="rally" hidden><i></i><strong></strong><span></span></div>
+  <div id="hint"></div>
+  <div id="evolve"><button class="orb lilac" id="back" aria-label="Undo last drop"><svg><use href="#undo"/></svg><small>3</small></button></div>
+  <div id="boost" hidden></div>
+  <span id="guard" hidden aria-label="One shield ready"><svg aria-hidden="true"><use href="#check"/></svg></span>
+ </section>
+ <dialog id="sheet" aria-labelledby="heading">
+  <button id="closePanel" aria-label="Close" class="orb berry"><svg><use href="#close"/></svg></button>
+  <h2 id="heading"></h2>
+  <div id="content"></div>
+ </dialog>
+ <div class="library" role="status" id="announce"></div>
+</main>
+<script type="module" src="app.mjs"></script>
+</body>
+</html>
