@@ -4,3 +4,5 @@
 *.apk binary
 BollyPop-AWS/portable.template -diff
 BollyPop-v12.html -diff
+*.aab binary
+BollyPop-v12-upload-cert.pem whitespace=cr-at-eol

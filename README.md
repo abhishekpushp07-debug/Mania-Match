@@ -1,6 +1,6 @@
 # BollyPop v12
 
-This branch contains the BollyPop 0.12.0 game, build 13, and the AWS multiplayer deployment files. The source snapshot is `cdb70203e6246a848f562a9eeeb62fa2a2824a52`. The initial repository documents and privacy page are preserved.
+This public branch contains the BollyPop 0.12.0 game, build 13, and the AWS multiplayer deployment files. All downloads are available without a password. The source snapshot is `cdb70203e6246a848f562a9eeeb62fa2a2824a52`. The initial repository documents and privacy page are preserved.
 
 ## Connect AWS
 
@@ -28,8 +28,8 @@ The supplied mobile builds are offline editions. The deployed web game has the l
 - [Source tree](BollyPop) and [downloadable source](BollyPop-v12-source.zip). The active app lives in [rebuild](BollyPop/rebuild).
 - [Wi-Fi multiplayer](BollyPop-v12-Multiplayer.zip), [solo Android playtest](BollyPop-v12.apk), [solo HTML](BollyPop-v12.html) and [iOS Xcode project](BollyPop-v12-iOS-Xcode.zip).
 - [Board](BollyPop-v12.png), [lobby](BollyPop-v12-friends.png), [race](BollyPop-v12-race.png) and [quality review](BollyPop-v12-review.html).
-- [Private store archive](BollyPop-v12-private-store.zip) contains both AABs, the public upload certificate, the store kit and the editorial review CSV. The owner holds the archive password separately. These files are unnecessary for AWS deployment.
-- [SHA256SUMS](SHA256SUMS) checks the downloadable files. [Original checksums](BollyPop-v12-checksums.txt) cover all v12 files after extracting the private archive.
+- [Store kit](BollyPop-v12-Store-Kit.zip), [signed AAB](BollyPop-v12-upload.aab), [unsigned AAB](BollyPop-v12-unsigned.aab), [public upload certificate](BollyPop-v12-upload-cert.pem) and [trivia review CSV](BollyPop-v12-trivia-review.csv).
+- [SHA256SUMS](SHA256SUMS) checks every supplied download, including the [original checksum file](BollyPop-v12-checksums.txt).
 - [Original project](ORIGINAL-README.md), [Build Book](docs/build-book.pdf) and [Code and Blast Guide](docs/code-and-blast-guide.pdf).
 
 The [project notice](BollyPop/NOTICE.md) and included third-party licenses apply.
