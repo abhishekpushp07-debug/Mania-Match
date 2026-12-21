@@ -1,0 +1,22 @@
+{
+  "title": "Pop Rally",
+  "applicationId": "com.abhishekpushp.poprally",
+  "versionName": "1.0.0",
+  "versionCode": 6,
+  "minimumApi": 26,
+  "targetApi": 36,
+  "type": "Game",
+  "suggestedCategory": "Arcade",
+  "suggestedPrice": "Free",
+  "suggestedTagsIfAvailable": ["Arcade", "Puzzle", "Single player", "Offline"],
+  "defaultListing": "en-US",
+  "optionalTranslation": "hi-IN",
+  "gameLanguage": "English",
+  "publisherToConfirm": "KKT 07 TECH PVT LTD",
+  "supportEmailToConfirm": "Abhishek@billpe.com",
+  "privacyPolicy": "https://abhishekpushp07-debug.github.io/Mania-Match/pop-rally-privacy.html",
+  "releaseFile": "Pop-Rally-1.0.0-upload.aab",
+  "uploadCertificateSha256": "EF:87:D7:4E:56:3F:5E:CF:94:19:71:14:F1:4A:8A:F9:B0:85:52:7E:50:A7:DE:50:45:57:35:6E:8D:23:18:77",
+  "firstTrackSuggested": "Internal testing",
+  "status": "Prepared locally. No Play Console submission."
+}

@@ -1,0 +1,21 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="36" android:compileSdkVersionCodename="16" android:versionCode="6" android:versionName="1.0.0" package="com.abhishekpushp.poprally" platformBuildVersionCode="36" platformBuildVersionName="16">
+      
+  <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="36"/>
+      
+  <application android:allowBackup="false" android:dataExtractionRules="@xml/no_backup" android:fullBackupContent="false" android:icon="@mipmap/pop_rally" android:label="Pop Rally" android:roundIcon="@mipmap/pop_rally" android:supportsRtl="true" android:theme="@style/PopRallyTheme" android:usesCleartextTraffic="false">
+            
+    <activity android:configChanges="0x00000da0" android:exported="true" android:name="com.abhishekpushp.poprally.MainActivity" android:windowSoftInputMode="0x00000010">
+                  
+      <intent-filter>
+                        
+        <action android:name="android.intent.action.MAIN"/>
+                        
+        <category android:name="android.intent.category.LAUNCHER"/>
+                    
+      </intent-filter>
+              
+    </activity>
+        
+  </application>
+  
+</manifest>

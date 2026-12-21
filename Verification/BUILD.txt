@@ -1,0 +1,46 @@
+
+> pop-rally@1.0.0 android
+> bash android/build.sh
+
+tools/bundletool-all-1.18.3.jar: OK
+----------
+1. WARNING in android/src/com/abhishekpushp/poprally/MainActivity.java (at line 49)
+	window.setDecorFitsSystemWindows(false);
+	       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+The method setDecorFitsSystemWindows(boolean) from the type Window is deprecated
+----------
+2. WARNING in android/src/com/abhishekpushp/poprally/MainActivity.java (at line 50)
+	window.setStatusBarColor(Color.TRANSPARENT);
+	       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+The method setStatusBarColor(int) from the type Window is deprecated
+----------
+3. WARNING in android/src/com/abhishekpushp/poprally/MainActivity.java (at line 51)
+	window.setNavigationBarColor(Color.TRANSPARENT);
+	       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+The method setNavigationBarColor(int) from the type Window is deprecated
+----------
+3 problems (3 warnings)
+Verified unsigned com.abhishekpushp.poprally 1.0.0 (6), min SDK 26, target SDK 36, identical offline HTML.
+Certificate stored in file <.local/android/run.982nm0aj/Pop-Rally-upload-cert.pem>
+jar signed.
+
+Warning: 
+The signer's certificate is self-signed.
+
+jar verified.
+App Bundle information
+------------
+Feature modules:
+	Feature module: base
+		File: assets/Pop-Rally-v5.html
+		File: res/drawable-nodpi-v4/kitten.png
+		File: res/drawable-nodpi-v4/pop_rally.png
+		File: res/drawable/kitten_mono.xml
+		File: res/drawable/sunrise.xml
+		File: res/mipmap-anydpi-v26/pop_rally.xml
+		File: res/mipmap-anydpi-v33/pop_rally.xml
+		File: res/xml/no_backup.xml
+		File: dex/classes.dex
+Verified the universal APK manifest, resources, launcher, and offline HTML.
+AAB payload signatures verified against upload certificate on 13 files.
+APK signer matches upload certificate. V2=true V3=true

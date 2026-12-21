@@ -1,0 +1,6 @@
+<en-US>
+Welcome to Pop Rally! Catch balloons and dodge bombs in 100 Rush levels. Plan color chains in 100 Merge levels. Earn stars to unlock basket styles and play both modes offline.
+</en-US>
+<hi-IN>
+Pop Rally में आपका स्वागत है! Rush के 100 लेवल में गुब्बारे पकड़ें और बम से बचें। Merge के 100 लेवल में रंग मिलाएँ। सितारे कमाकर नई टोकरियाँ खोलें। दोनों मोड ऑफ़लाइन खेलें।
+</hi-IN>
