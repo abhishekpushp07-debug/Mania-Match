@@ -1,0 +1,50 @@
+{
+  "node": "v24.22.3",
+  "scope": "Sequential recordResult calls. JSON parsing, replay and response serialization with an in-memory recording store.",
+  "setupMs": 9120.931,
+  "warmupResults": 900,
+  "order": [
+    "repeated",
+    "mixed"
+  ],
+  "repeated": {
+    "coverage": {
+      "levels": 300,
+      "paths": 300,
+      "seeds": 300,
+      "powers": 3260,
+      "swipes": 6000,
+      "slides": 84160,
+      "roundsWithLifeLoss": 0
+    },
+    "verifiedResults": 6000,
+    "wallMs": 986.33,
+    "meanWallUsPerResult": 164.388,
+    "meanProcessCpuUsPerResult": 198.866,
+    "wallUs": {
+      "p50": 126.628,
+      "p95": 332.804,
+      "p99": 701.871
+    }
+  },
+  "mixed": {
+    "coverage": {
+      "levels": 300,
+      "paths": 6000,
+      "seeds": 6000,
+      "powers": 4919,
+      "swipes": 3750,
+      "slides": 88476,
+      "roundsWithLifeLoss": 375
+    },
+    "verifiedResults": 6000,
+    "wallMs": 1268.488,
+    "meanWallUsPerResult": 211.415,
+    "meanProcessCpuUsPerResult": 235.504,
+    "wallUs": {
+      "p50": 152.777,
+      "p95": 459.216,
+      "p99": 1254.492
+    }
+  }
+}

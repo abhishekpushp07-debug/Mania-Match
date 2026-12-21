@@ -1,0 +1,9 @@
+$ node_modules/.bin/eslint --max-warnings 0 tools/verify-openings.mjs
+
+Exit 0
+
+$ node tools/verify-openings.mjs
+PASS 3000 printed-guide openings match board and deck order, counters, and moves
+78 partial boards, 593 exact fills, 2329 with waiting tiles
+PASS all 3000 level inputs unchanged after repeated starts
+Exit 0

@@ -1,0 +1,134 @@
+$ npm run build
+
+> build
+> npm run typecheck
+
+
+> typecheck
+> tsc -p tsconfig.base.json
+
+Exit 0
+
+$ npm run lint
+
+> lint
+> eslint --max-warnings 0 .
+
+Exit 0
+
+$ npm run format:check
+
+> format:check
+> prettier --check "{core,app,cloud,tools}/**/*.ts"
+
+Checking formatting...
+All matched files use Prettier code style!
+Exit 0
+
+$ node --test tools/compiler.test.mjs tools/core-runner.test.mjs tools/format.test.mjs tools/lint.test.mjs tools/check-data.test.ts
+✔ Every reconstructed match and every guide level passes the file checker (1.860074ms)
+✔ Bad rows are all reported with their own IDs and missing references (0.732016ms)
+✔ Displayed counts match page 2 and removing a spare breaks the relation total (116.08754ms)
+✔ Duplicate IDs, wrong prefixes, zero and unpadded match IDs are errors (2.043741ms)
+✔ A second ID cannot hide a duplicate pair but another answer can coexist (0.336359ms)
+✔ The file reader rejects a BOM and a broken UTF-8 byte rather than silently replacing it (69.770495ms)
+✔ An empty clue and an empty answer each retain their match ID on rejection (0.379803ms)
+✔ A dangling ID reports the exact level and absent match (39.705724ms)
+✔ A second colon survives a match and level round trip (0.688592ms)
+✔ A case-only variant on either side is reported without changing the source (0.714941ms)
+✔ every workspace rejects unchecked moves, null strings and present but undefined optional fields (1257.885591ms)
+✔ the core workspace runs tests and prints key module line coverage (872.088152ms)
+✔ saving a test reruns the core suite (1215.08877ms)
+✔ a copy stripped of its tests falls below the line coverage floor (314.517946ms)
+✔ the core run prints its elapsed time within five seconds (1148.425184ms)
+✔ the root format command accepts committed workspace files (1168.317265ms)
+✔ npm run lint visits valid modules in all three workspaces (1.660149ms)
+✔ core/test/cast.test.ts rejects @typescript-eslint/no-explicit-any, @typescript-eslint/no-unsafe-type-assertion (0.284372ms)
+✔ app/large.ts rejects max-lines-per-function (0.144705ms)
+✔ cloud/branches.ts rejects complexity (0.105205ms)
+✔ cloud/oversize.ts rejects max-lines (0.129021ms)
+✔ core/missing.ts rejects @typescript-eslint/switch-exhaustiveness-check (0.087008ms)
+✔ lint rejects spare but allows the public score (0.195069ms)
+✔ core/points.ts rejects @typescript-eslint/no-unused-vars (0.117143ms)
+✔ cloud/unused.ts rejects import-x/no-unused-modules (0.186166ms)
+✔ core/dom.ts rejects no-restricted-globals (0.140809ms)
+✔ core/browser.ts rejects no-restricted-imports (0.12137ms)
+✔ core/view.ts rejects no-restricted-imports (0.075913ms)
+✔ core/service.ts rejects no-restricted-imports (0.247156ms)
+✔ core/test/nested.test.ts rejects @typescript-eslint/no-explicit-any (0.055452ms)
+✔ app/long.ts rejects max-lines-per-function (0.084425ms)
+✔ cloud/bypass.ts rejects @typescript-eslint/no-explicit-any (0.043375ms)
+✔ core/test/sleep.test.ts rejects no-restricted-globals (0.033109ms)
+✔ core/test/today.test.ts rejects no-restricted-globals (0.028082ms)
+✔ core/test/clock.test.ts rejects no-restricted-globals (0.02667ms)
+✔ core/test/dom.test.ts rejects no-restricted-globals (0.025678ms)
+✔ core/test/wait.test.ts rejects no-restricted-imports (0.031276ms)
+✔ core/chance.ts rejects no-restricted-properties (0.02765ms)
+✔ core/test/chance.test.ts rejects no-restricted-properties (0.028162ms)
+✔ core/src/clock.ts rejects no-restricted-globals (0.02744ms)
+✔ core/src/global-clock.ts rejects no-restricted-globals (0.030415ms)
+ℹ tests 41
+ℹ suites 0
+ℹ pass 41
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4259.217201
+Exit 0
+
+$ node tools/test-time.mjs
+
+> @mania-match/core@0.1.0 test
+> node --test --test-isolation=none --import=./index.ts --experimental-test-coverage --test-coverage-include="src/**/*.ts" --test-coverage-lines=90
+
+✔ A printed film and star survive the match file format (3.155901ms)
+✔ A guide level keeps pair order and bank IDs with five lives (0.534874ms)
+✔ Two players starting level seven see the same board and gaps (0.582864ms)
+✔ A movie keeps its title and category, including punctuation (0.15492ms)
+✔ A missing category or label cannot become a tile (0.159366ms)
+✔ All 35 fact types from the printed appendix map to the guide tags (0.671236ms)
+✔ The opening draw starts with the same five choices every time (0.145185ms)
+✔ A draw stays inside the board selection range on 100,000 tries (18.643473ms)
+✔ Replaying the same level deals the same cards without changing the deck (0.565518ms)
+✔ All 24 arrangements of four tiles appear over 10,000 deals (8.608017ms)
+✔ A daily board uses the same calendar day across time zones (0.548593ms)
+✔ Replaying seed 42 matches the 1,000 saved draws exactly (3.403478ms)
+✔ Seed zero produces a repeatable nonzero first draw (0.171595ms)
+✔ Negative one wraps to the largest unsigned seed (0.122402ms)
+✔ An empty shuffle leaves the next draw untouched (0.104525ms)
+✔ Two tiles for the same movie still match after moving (0.181559ms)
+✔ All 23,084 printed pairs are unique in the truth set (0.355417ms)
+✔ Five printed pairs fit and five shifted answers do not (0.270841ms)
+✔ One Mother India card has four valid star answers (0.144424ms)
+✔ SRK has over twenty clues, and a caller cannot erase the lookup (0.3039ms)
+✔ One million fits calls check both accepted and reversed draft pairs (276.040682ms)
+✔ A song retains each singer alongside the film credit (0.268057ms)
+✔ A movie can be a song answer and a clue for an actor (0.075362ms)
+✔ Upper and lower case spellings keep their separate credits during review (0.11471ms)
+✔ test/types.test.ts (0.051967ms)
+ℹ tests 25
+ℹ suites 0
+ℹ pass 25
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 472.282088
+ℹ start of coverage report
+ℹ --------------------------------------------------------------
+ℹ file          | line % | branch % | funcs % | uncovered lines
+ℹ --------------------------------------------------------------
+ℹ src           |        |          |         |
+ℹ  data.ts      | 100.00 |   100.00 |  100.00 |
+ℹ  engine.ts    | 100.00 |   100.00 |  100.00 |
+ℹ  key.ts       | 100.00 |   100.00 |  100.00 |
+ℹ  relations.ts | 100.00 |   100.00 |  100.00 |
+ℹ  rng.ts       | 100.00 |   100.00 |  100.00 |
+ℹ  truth.ts     | 100.00 |   100.00 |  100.00 |
+ℹ --------------------------------------------------------------
+ℹ all files     | 100.00 |   100.00 |  100.00 |
+ℹ --------------------------------------------------------------
+ℹ end of coverage report
+Core tests took 714.63 ms
+Exit 0

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.abhishekpushp.maniamatch"
+    android:versionCode="13"
+    android:versionName="0.12.0">
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="36" />
+
+    <application
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/no_backup"
+        android:fullBackupContent="false"
+        android:icon="@drawable/mania_match"
+        android:label="BollyPop"
+        android:roundIcon="@drawable/mania_match"
+        android:supportsRtl="true"
+        android:theme="@style/ManiaMatchTheme"
+        android:usesCleartextTraffic="false">
+        <activity
+            android:name="in.maniamatch.playtest.MainActivity"
+            android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

@@ -1,0 +1,213 @@
+Local Linux workflow replay
+node v24.22.3 npm 11.19.1
+Scan tracked source before installing packages
+$ python3 tools/check_staged.py --all
+
+Exit 0 in 2.518s
+Verify the tracked plan
+$ python3 rebuild/tools/verify_tracker.py
+Build Book 3750 rows intact, 202 locally reviewed proof links, 43 blocked, 3505 unreviewed
+Exit 0 in 0.119s
+Install locked dependencies
+$ npm ci --no-audit --no-fund
+
+added 117 packages in 1s
+Exit 0 in 1.536s
+Lint every workspace
+$ npm run lint
+
+> lint
+> eslint --max-warnings 0 .
+
+Exit 0 in 4.310s
+Compile every workspace
+$ npm run build
+
+> build
+> npm run typecheck
+
+
+> typecheck
+> tsc -p tsconfig.base.json
+
+Exit 0 in 2.449s
+Run core tests with coverage
+$ npm test -w core
+
+> @mania-match/core@0.1.0 test
+> node --test --test-isolation=none --import=./index.ts --experimental-test-coverage --test-coverage-include="src/**/*.ts" --test-coverage-lines=90
+
+✔ A printed film and star survive the match file format (2.981702ms)
+✔ A guide level keeps pair order and bank IDs with five lives (0.468385ms)
+✔ Two players starting level seven see the same board and gaps (0.595143ms)
+✔ A movie keeps its title and category, including punctuation (0.149462ms)
+✔ A missing category or label cannot become a tile (0.150764ms)
+✔ All 35 fact types from the printed appendix map to the guide tags (0.634631ms)
+✔ The opening draw starts with the same five choices every time (0.133028ms)
+✔ A draw stays inside the board selection range on 100,000 tries (16.374798ms)
+✔ Replaying the same level deals the same cards without changing the deck (0.440844ms)
+✔ All 24 arrangements of four tiles appear over 10,000 deals (8.619275ms)
+✔ A daily board uses the same calendar day across time zones (0.453302ms)
+✔ Replaying seed 42 matches the 1,000 saved draws exactly (0.555594ms)
+✔ Seed zero produces a repeatable nonzero first draw (0.080149ms)
+✔ Negative one wraps to the largest unsigned seed (0.096834ms)
+✔ An empty shuffle leaves the next draw untouched (0.092487ms)
+✔ Two tiles for the same movie still match after moving (0.106748ms)
+✔ All 23,084 printed pairs are unique in the truth set (0.218725ms)
+✔ Five printed pairs fit and five shifted answers do not (0.237883ms)
+✔ One Mother India card has four valid star answers (0.23593ms)
+✔ SRK has over twenty clues, and a caller cannot erase the lookup (0.177363ms)
+✔ One million fits calls check both accepted and reversed draft pairs (91.091904ms)
+✔ A song retains each singer alongside the film credit (0.218264ms)
+✔ A movie can be a song answer and a clue for an actor (0.083544ms)
+✔ Upper and lower case spellings keep their separate credits during review (0.156422ms)
+✔ test/types.test.ts (0.056474ms)
+ℹ tests 25
+ℹ suites 0
+ℹ pass 25
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 269.817806
+ℹ start of coverage report
+ℹ --------------------------------------------------------------
+ℹ file          | line % | branch % | funcs % | uncovered lines
+ℹ --------------------------------------------------------------
+ℹ src           |        |          |         |
+ℹ  data.ts      | 100.00 |   100.00 |  100.00 |
+ℹ  engine.ts    | 100.00 |   100.00 |  100.00 |
+ℹ  key.ts       | 100.00 |   100.00 |  100.00 |
+ℹ  relations.ts | 100.00 |   100.00 |  100.00 |
+ℹ  rng.ts       | 100.00 |   100.00 |  100.00 |
+ℹ  truth.ts     | 100.00 |   100.00 |  100.00 |
+ℹ --------------------------------------------------------------
+ℹ all files     | 100.00 |   100.00 |  100.00 |
+ℹ --------------------------------------------------------------
+ℹ end of coverage report
+Exit 0 in 0.478s
+Validate printed data and levels
+$ node tools/check-data.ts data
+Both files use UTF-8 without a byte-order mark
+B 12581
+B1 Film > Star 3159
+B2 Film > Director 714
+B3 Film > Music director 635
+B4 Film > Year 714
+B5 Song > Film 1866
+B6 Song > Singer 3050
+B7 Song > Music director 1695
+B8 Dialogue > Film 79
+B9 Dialogue > Star 79
+B10 Character > Film 295
+B11 Character > Star 295
+C 5172
+C1 Player > State team 557
+C2 Player > Role 1359
+C3 Player > IPL team 1543
+C4 Nickname > Player 72
+C5 Feat > Player 169
+C6 Moment > Hero 79
+C7 Event > Year 410
+C8 Event > Venue 121
+C9 Season > Winner 265
+C10 Ground > City 54
+C11 Number > Player 66
+C12 Cricket fact > Answer 477
+P 5331
+P1 Statement > Person 135
+P2 Title > Person 143
+P3 Work > Author 265
+P4 Organisation > Founder 148
+P5 Event > Year 778
+P6 Event > Leader 328
+P7 Thing > Place 956
+P8 Leader > State 647
+P9 Leader > Party 1431
+P10 Office or first > Person 194
+P11 Party > Symbol 47
+P12 Civics > Answer 259
+0 duplicate ids
+0 duplicate pairs
+0 case twins
+23084 matches 3000 levels 0 problems
+Exit 0 in 0.234s
+Reject malformed data
+$ node --test tools/check-data.test.ts
+✔ Every reconstructed match and every guide level passes the file checker (1.345696ms)
+✔ Bad rows are all reported with their own IDs and missing references (0.651066ms)
+✔ Displayed counts match page 2 and removing a spare breaks the relation total (65.842633ms)
+✔ Duplicate IDs, wrong prefixes, zero and unpadded match IDs are errors (0.41791ms)
+✔ A second ID cannot hide a duplicate pair but another answer can coexist (0.320526ms)
+✔ The file reader rejects a BOM and a broken UTF-8 byte rather than silently replacing it (47.114264ms)
+✔ An empty clue and an empty answer each retain their match ID on rejection (0.293555ms)
+✔ A dangling ID reports the exact level and absent match (23.753433ms)
+✔ A second colon survives a match and level round trip (0.560011ms)
+✔ A case-only variant on either side is reported without changing the source (0.655813ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 412.863398
+Exit 0 in 0.450s
+Solve every reconstructed and playable deal
+$ node tools/verify-campaigns.mjs
+Reconstructed guide deals — 3,000 of 3,000 cleared { B: 1000, C: 1000, P: 1000 }
+bollywood 1000 colour boards cleared and replayed
+cricket 1000 colour boards cleared and replayed
+politics 1000 colour boards cleared and replayed
+V7 colour boards — 3,000 of 3,000 cleared
+Exit 0 in 4.566s
+Shell steps ran for 16.662s
+$ npm run format:check
+
+> format:check
+> prettier --check "{core,app,cloud,tools}/**/*.ts"
+
+Checking formatting...
+All matched files use Prettier code style!
+Exit 0
+$ node --test tools/compiler.test.mjs tools/core-runner.test.mjs tools/format.test.mjs tools/lint.test.mjs
+✔ every workspace rejects unchecked moves, null strings and present but undefined optional fields (1531.800088ms)
+✔ the core workspace runs tests and prints key module line coverage (887.288357ms)
+✔ saving a test reruns the core suite (1062.386911ms)
+✔ a copy stripped of its tests falls below the line coverage floor (285.881865ms)
+✔ the core run prints its elapsed time within five seconds (687.012251ms)
+✔ the root format command accepts committed workspace files (887.448991ms)
+✔ npm run lint visits valid modules in all three workspaces (1.481288ms)
+✔ core/test/cast.test.ts rejects @typescript-eslint/no-explicit-any, @typescript-eslint/no-unsafe-type-assertion (0.31009ms)
+✔ app/large.ts rejects max-lines-per-function (0.173958ms)
+✔ cloud/branches.ts rejects complexity (0.125676ms)
+✔ cloud/oversize.ts rejects max-lines (0.10055ms)
+✔ core/missing.ts rejects @typescript-eslint/switch-exhaustiveness-check (0.173918ms)
+✔ lint rejects spare but allows the public score (0.160658ms)
+✔ core/points.ts rejects @typescript-eslint/no-unused-vars (0.237092ms)
+✔ cloud/unused.ts rejects import-x/no-unused-modules (0.119287ms)
+✔ core/dom.ts rejects no-restricted-globals (0.16905ms)
+✔ core/browser.ts rejects no-restricted-imports (0.234458ms)
+✔ core/view.ts rejects no-restricted-imports (0.08136ms)
+✔ core/service.ts rejects no-restricted-imports (0.102802ms)
+✔ core/test/nested.test.ts rejects @typescript-eslint/no-explicit-any (0.043765ms)
+✔ app/long.ts rejects max-lines-per-function (0.081161ms)
+✔ cloud/bypass.ts rejects @typescript-eslint/no-explicit-any (0.044266ms)
+✔ core/test/sleep.test.ts rejects no-restricted-globals (0.064496ms)
+✔ core/test/today.test.ts rejects no-restricted-globals (0.032107ms)
+✔ core/test/clock.test.ts rejects no-restricted-globals (0.028082ms)
+✔ core/test/dom.test.ts rejects no-restricted-globals (0.027951ms)
+✔ core/test/wait.test.ts rejects no-restricted-imports (0.032158ms)
+✔ core/chance.ts rejects no-restricted-properties (0.028923ms)
+✔ core/test/chance.test.ts rejects no-restricted-properties (0.028142ms)
+✔ core/src/clock.ts rejects no-restricted-globals (0.04086ms)
+✔ core/src/global-clock.ts rejects no-restricted-globals (0.029925ms)
+ℹ tests 31
+ℹ suites 0
+ℹ pass 31
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3754.571163
+Exit 0

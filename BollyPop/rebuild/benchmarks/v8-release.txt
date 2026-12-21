@@ -1,0 +1,46 @@
+Mania Match 0.8.0 (9) · local checks, 2026-12-21 UTC, source 404c573
+
+npm run build && npm run lint && npm run format:check && npm run check && node tools/verify-campaigns.mjs && npm --prefix rebuild run load:match
+All matched files use Prettier code style!
+ℹ pass 56
+ℹ fail 0
+ℹ all files     | 100.00 |    97.75 |  100.00 |
+ℹ pass 117
+ℹ fail 0
+Build Book 3750 rows intact, 251 locally reviewed proof links, 47 blocked, 3452 unreviewed
+Ran 9 tests in 1.440s
+OK
+320x568 glass theme, 25 cells, reduced and full motion passed
+390x844 glass theme, 25 cells, reduced and full motion passed
+1366x768 glass theme, 25 cells, reduced and full motion passed
+Archived 280-move win survived offline reload and synced 1,490 points and three stars once.
+Chromium passed. Blocked swaps, slides, stacks, live cascades, trivia, legacy progress, level 1000, and offline score replay.
+APK asset passed in Chromium. Moves into gaps, blasts, saved trivia, full victory, all topics and zero external requests.
+Reconstructed guide deals — 3,000 of 3,000 cleared { B: 1000, C: 1000, P: 1000 }
+bollywood 1000 colour boards cleared and replayed
+cricket 1000 colour boards cleared and replayed
+politics 1000 colour boards cleared and replayed
+V7 colour boards — 3,000 of 3,000 cleared
+
+Android, embedded web game and upload certificate
+3 problems (3 warnings)
+Verified in.maniamatch.playtest (min 26, target 35), no permissions, aligned resources, identical offline game.
+3 problems (3 warnings)
+Verified unsigned com.abhishekpushp.maniamatch 0.8.0 (9), min SDK 26, target SDK 36, identical offline HTML.
+Verified the universal test APK manifest, resources, launcher, and offline HTML.
+Verified the universal test APK against the existing debug certificate.
+OK (10 tests)
+isolated HTTP passed live mouse drag and move to a gap.
+isolated HTTP passed touch moves, trivia, and victory with no score upload.
+Chromium blocked file navigation by administrator policy. Skipped file://.
+APK asset passed in Chromium. Moves into gaps, blasts, saved trivia, full victory, all topics and zero external requests.
+The signer's certificate is self-signed.
+jar verified.
+sha256 Fingerprint=96:33:38:C4:B9:22:00:10:9E:68:D2:E8:38:38:4F:85:F5:53:98:31:EE:B3:25:EE:E2:31:B5:9D:C9:48:7A:97
+
+SHA256
+dbaafa241120e527182bc6bc9cf804a24cf3cf1603f180fe841f43eab91c98f3  Mania-Match-v8.html
+95c99dc88df46d3d88e613395c3d5dc0dcaeb4f1581744cab98820ddf02a0c85  Mania-Match-v8.apk
+9ce08f38bdf9f74224ade22e8e55b7a7941095dc035cf39d44cb557c50da5ddb  Mania-Match-v8-upload.aab
+2a9b1512b4b8cc215faf619039cbea6dc150fe1287b48a67ba874be0e8101cd9  Mania-Match-v8-iOS-Xcode.zip
+6586acb8a4fb263c83faa8b0686a5aad8898d84f035bca7ad2fa514b1d9ba07d  Mania-Match-v8-trivia-review.csv

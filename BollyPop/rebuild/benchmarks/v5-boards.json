@@ -1,0 +1,67 @@
+{
+  "runtime": "v24.22.3",
+  "campaigns": [
+    {
+      "topic": "bollywood",
+      "solvedAndReplayed": 1000,
+      "distinctLabelSets": 1000,
+      "minTurns": 9,
+      "maxTurns": 33,
+      "clearsBySize": {
+        "2": 5006,
+        "3": 1487,
+        "4": 837,
+        "5": 831,
+        "6": 504
+      },
+      "mergesBySize": {
+        "2": 4715,
+        "3": 1683,
+        "4": 650,
+        "5": 139
+      }
+    },
+    {
+      "topic": "cricket",
+      "solvedAndReplayed": 1000,
+      "distinctLabelSets": 1000,
+      "minTurns": 10,
+      "maxTurns": 38,
+      "clearsBySize": {
+        "2": 5007,
+        "3": 1488,
+        "4": 839,
+        "5": 832,
+        "6": 501
+      },
+      "mergesBySize": {
+        "2": 4732,
+        "3": 1684,
+        "4": 623,
+        "5": 159
+      }
+    },
+    {
+      "topic": "politics",
+      "solvedAndReplayed": 1000,
+      "distinctLabelSets": 1000,
+      "minTurns": 8,
+      "maxTurns": 35,
+      "clearsBySize": {
+        "2": 5007,
+        "3": 1488,
+        "4": 839,
+        "5": 832,
+        "6": 501
+      },
+      "mergesBySize": {
+        "2": 4741,
+        "3": 1677,
+        "4": 642,
+        "5": 152
+      }
+    }
+  ],
+  "method": "One seed per level, 1 to 3000, one directional slide followed by visible hint moves. No starting contacts outside the tutorial. Every merge and clear independently checked for side connectivity and preservation of original labels. Every hint checked for adjacency. Each win replayed from the original seed.",
+  "scope": "Playtest boards adapted from the supplied printed facts. No human review, phone play or original Game Kit level claims."
+}

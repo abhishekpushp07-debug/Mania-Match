@@ -1,0 +1,322 @@
+# Project notes
+
+The [game](../README.md) follows the updated colour rules.
+
+## Plan
+
+- [README.md](README.md) — Browse these project notes and evidence.
+- [code-rules.md](code-rules.md) — Review saved output for code-rules.
+- [constitution.md](constitution.md) — Check the eight development rules.
+- [decisions.md](decisions.md) — Read the six original technology and content choices.
+- [determinism.md](determinism.md) — Review saved output for determinism.
+- [glossary.md](glossary.md) — Look up terms in the original Build Book.
+- [open-questions.md](open-questions.md) — Separate recommendations from owner decisions.
+- [risks.md](risks.md) — Review risks and mitigations before release.
+- [summary.md](summary.md) — Read the original rules before applying the later colour changes.
+- [tracker.csv](tracker.csv) — Audit original task descriptions, local checks and blockers.
+- [types.md](types.md) — Review saved output for types.
+- [versions.md](versions.md) — Reproduce the local environment.
+
+## Handoffs
+
+- [handoff/P001.md](handoff/P001.md) — Resume phase 001 and inspect outstanding checks.
+- [handoff/P002.md](handoff/P002.md) — Resume phase 002 and inspect outstanding checks.
+- [handoff/P003.md](handoff/P003.md) — Resume phase 003 and inspect outstanding checks.
+- [handoff/P004.md](handoff/P004.md) — Resume phase 004 and inspect outstanding checks.
+- [handoff/P005.md](handoff/P005.md) — Resume phase 005 and inspect outstanding checks.
+- [handoff/P006.md](handoff/P006.md) — Resume phase 006 and inspect outstanding checks.
+- [handoff/P007.md](handoff/P007.md) — Resume phase 007 and inspect outstanding checks.
+- [handoff/P008.md](handoff/P008.md) — Resume phase 008 and inspect outstanding checks.
+- [handoff/P009.md](handoff/P009.md) — Resume phase 009 and inspect outstanding checks.
+- [handoff/P010.md](handoff/P010.md) — Resume phase 010 and inspect outstanding checks.
+- [handoff/P011.md](handoff/P011.md) — Resume phase 011 and inspect outstanding checks.
+- [handoff/P012.md](handoff/P012.md) — Resume phase 012 and inspect outstanding checks.
+- [handoff/TEMPLATE.md](handoff/TEMPLATE.md) — Start the next phase handoff.
+
+## Evidence
+
+- [proof/P001.01.md](proof/P001.01.md) — Read the guide pages · do evidence.
+- [proof/P001.02.md](proof/P001.02.md) — Read the guide pages · prove evidence.
+- [proof/P001.03.md](proof/P001.03.md) — Constitution · do evidence.
+- [proof/P001.04.md](proof/P001.04.md) — Constitution · prove evidence.
+- [proof/P001.05.md](proof/P001.05.md) — Glossary · do evidence.
+- [proof/P001.06.md](proof/P001.06.md) — Glossary · prove evidence.
+- [proof/P001.07.md](proof/P001.07.md) — Decisions log · do evidence.
+- [proof/P001.08.md](proof/P001.08.md) — Decisions log · prove evidence.
+- [proof/P001.09.md](proof/P001.09.md) — Open questions · do evidence.
+- [proof/P001.10.md](proof/P001.10.md) — Open questions · prove evidence.
+- [proof/P001.11.md](proof/P001.11.md) — Proof folder · do evidence.
+- [proof/P001.12.md](proof/P001.12.md) — Proof folder · prove evidence.
+- [proof/P001.13.md](proof/P001.13.md) — Handoff template · do evidence.
+- [proof/P001.14.md](proof/P001.14.md) — Handoff template · prove evidence.
+- [proof/P001.15.md](proof/P001.15.md) — Pocket tracker · do evidence.
+- [proof/P001.16.md](proof/P001.16.md) — Pocket tracker · prove evidence.
+- [proof/P001.17.md](proof/P001.17.md) — Risk list · do evidence.
+- [proof/P001.18.md](proof/P001.18.md) — Risk list · prove evidence.
+- [proof/P001.21.md](proof/P001.21.md) — Edge cases · close evidence.
+- [proof/P002-exit.txt](proof/P002-exit.txt) — Review saved output for P002-exit.
+- [proof/P002.01.md](proof/P002.01.md) — Node · do evidence.
+- [proof/P002.02.md](proof/P002.02.md) — Node · prove evidence.
+- [proof/P002.03.md](proof/P002.03.md) — Git · do evidence.
+- [proof/P002.04.md](proof/P002.04.md) — Git · prove evidence.
+- [proof/P002.07.md](proof/P002.07.md) — Package manager · do evidence.
+- [proof/P002.08.md](proof/P002.08.md) — Package manager · prove evidence.
+- [proof/P002.15.md](proof/P002.15.md) — AWS command line · do evidence.
+- [proof/P002.16.md](proof/P002.16.md) — AWS command line · prove evidence.
+- [proof/P002.21.md](proof/P002.21.md) — Edge cases · close evidence.
+- [proof/P002.22.md](proof/P002.22.md) — Simplicity cut · close evidence.
+- [proof/P002.24.md](proof/P002.24.md) — Real run · close evidence.
+- [proof/P003.03.md](proof/P003.03.md) — Folder map · do evidence.
+- [proof/P003.04.md](proof/P003.04.md) — Folder map · prove evidence.
+- [proof/P003.05.md](proof/P003.05.md) — Ignore file · do evidence.
+- [proof/P003.06.md](proof/P003.06.md) — Ignore file · prove evidence.
+- [proof/P003.07.md](proof/P003.07.md) — Secret guard · do evidence.
+- [proof/P003.08.md](proof/P003.08.md) — Secret guard · prove evidence.
+- [proof/P003.09.md](proof/P003.09.md) — Licence and notice · do evidence.
+- [proof/P003.10.md](proof/P003.10.md) — Licence and notice · prove evidence.
+- [proof/P003.13.md](proof/P003.13.md) — Commit style · do evidence.
+- [proof/P003.14.md](proof/P003.14.md) — Commit style · prove evidence.
+- [proof/P003.15.md](proof/P003.15.md) — Data folder rule · do evidence.
+- [proof/P003.16.md](proof/P003.16.md) — Data folder rule · prove evidence.
+- [proof/P003.17.md](proof/P003.17.md) — Docs index · do evidence.
+- [proof/P003.18.md](proof/P003.18.md) — Docs index · prove evidence.
+- [proof/P003.21.md](proof/P003.21.md) — Edge cases · close evidence.
+- [proof/P003.22.md](proof/P003.22.md) — Simplicity cut · close evidence.
+- [proof/P004-check.txt](proof/P004-check.txt) — Review saved output for P004-check.
+- [proof/P004-exit/results.txt](proof/P004-exit/results.txt) — Review saved output for results.
+- [proof/P004-exit/verify.sh](proof/P004-exit/verify.sh) — Review saved output for verify.
+- [proof/P004.01.md](proof/P004.01.md) — Compiler settings · test first evidence.
+- [proof/P004.02.md](proof/P004.02.md) — Compiler settings · build evidence.
+- [proof/P004.03.md](proof/P004.03.md) — Lint base · test first evidence.
+- [proof/P004.04.md](proof/P004.04.md) — Lint base · build evidence.
+- [proof/P004.05.md](proof/P004.05.md) — No any · test first evidence.
+- [proof/P004.06.md](proof/P004.06.md) — No any · build evidence.
+- [proof/P004.07.md](proof/P004.07.md) — Small functions · test first evidence.
+- [proof/P004.08.md](proof/P004.08.md) — Small functions · build evidence.
+- [proof/P004.09.md](proof/P004.09.md) — Small files · test first evidence.
+- [proof/P004.10.md](proof/P004.10.md) — Small files · build evidence.
+- [proof/P004.11.md](proof/P004.11.md) — Unions over flags · test first evidence.
+- [proof/P004.12.md](proof/P004.12.md) — Unions over flags · build evidence.
+- [proof/P004.13.md](proof/P004.13.md) — No dead code · test first evidence.
+- [proof/P004.14.md](proof/P004.14.md) — No dead code · build evidence.
+- [proof/P004.15.md](proof/P004.15.md) — Formatter · test first evidence.
+- [proof/P004.16.md](proof/P004.16.md) — Formatter · build evidence.
+- [proof/P004.17.md](proof/P004.17.md) — Import rule · test first evidence.
+- [proof/P004.18.md](proof/P004.18.md) — Import rule · build evidence.
+- [proof/P004.19.md](proof/P004.19.md) — Rules page · do evidence.
+- [proof/P004.20.md](proof/P004.20.md) — Rules page · prove evidence.
+- [proof/P004.21.md](proof/P004.21.md) — Edge cases · close evidence.
+- [proof/P004.22.md](proof/P004.22.md) — Simplicity cut · close evidence.
+- [proof/P004.23.md](proof/P004.23.md) — Types and lint gate · close evidence.
+- [proof/P004.24.md](proof/P004.24.md) — Real run · close evidence.
+- [proof/P005-check.txt](proof/P005-check.txt) — Review saved output for P005-check.
+- [proof/P005-edges/results.txt](proof/P005-edges/results.txt) — Review saved output for results.
+- [proof/P005-edges/verify.sh](proof/P005-edges/verify.sh) — Review saved output for verify.
+- [proof/P005-exit/npm-test.txt](proof/P005-exit/npm-test.txt) — Review saved output for npm-test.
+- [proof/P005-red-green.txt](proof/P005-red-green.txt) — Review saved output for P005-red-green.
+- [proof/P005.01.md](proof/P005.01.md) — Runner · test first evidence.
+- [proof/P005.02.md](proof/P005.02.md) — Runner · build evidence.
+- [proof/P005.03.md](proof/P005.03.md) — First test · write the test evidence.
+- [proof/P005.04.md](proof/P005.04.md) — First test · make it pass evidence.
+- [proof/P005.05.md](proof/P005.05.md) — Red first habit · do evidence.
+- [proof/P005.06.md](proof/P005.06.md) — Red first habit · prove evidence.
+- [proof/P005.07.md](proof/P005.07.md) — Watch mode · test first evidence.
+- [proof/P005.08.md](proof/P005.08.md) — Watch mode · build evidence.
+- [proof/P005.09.md](proof/P005.09.md) — Coverage · test first evidence.
+- [proof/P005.10.md](proof/P005.10.md) — Coverage · build evidence.
+- [proof/P005.11.md](proof/P005.11.md) — Coverage floor · test first evidence.
+- [proof/P005.12.md](proof/P005.12.md) — Coverage floor · build evidence.
+- [proof/P005.13.md](proof/P005.13.md) — Test names · do evidence.
+- [proof/P005.14.md](proof/P005.14.md) — Test names · prove evidence.
+- [proof/P005.15.md](proof/P005.15.md) — No sleeping · test first evidence.
+- [proof/P005.16.md](proof/P005.16.md) — No sleeping · build evidence.
+- [proof/P005.17.md](proof/P005.17.md) — Seed rule · do evidence.
+- [proof/P005.18.md](proof/P005.18.md) — Seed rule · prove evidence.
+- [proof/P005.19.md](proof/P005.19.md) — Speed budget · test first evidence.
+- [proof/P005.20.md](proof/P005.20.md) — Speed budget · build evidence.
+- [proof/P005.21.md](proof/P005.21.md) — Edge cases · close evidence.
+- [proof/P005.22.md](proof/P005.22.md) — Simplicity cut · close evidence.
+- [proof/P005.23.md](proof/P005.23.md) — Types and lint gate · close evidence.
+- [proof/P005.24.md](proof/P005.24.md) — Real run · close evidence.
+- [proof/P006-check.txt](proof/P006-check.txt) — Review saved output for P006-check.
+- [proof/P006-exit/unique.txt](proof/P006-exit/unique.txt) — Review saved output for unique.
+- [proof/P006.01.md](proof/P006.01.md) — Tile union · test first evidence.
+- [proof/P006.02.md](proof/P006.02.md) — Tile union · build evidence.
+- [proof/P006.03.md](proof/P006.03.md) — Typed keys · test first evidence.
+- [proof/P006.04.md](proof/P006.04.md) — Typed keys · build evidence.
+- [proof/P006.05.md](proof/P006.05.md) — Cell · test first evidence.
+- [proof/P006.06.md](proof/P006.06.md) — Cell · build evidence.
+- [proof/P006.07.md](proof/P006.07.md) — Level · test first evidence.
+- [proof/P006.08.md](proof/P006.08.md) — Level · build evidence.
+- [proof/P006.09.md](proof/P006.09.md) — State · test first evidence.
+- [proof/P006.10.md](proof/P006.10.md) — State · build evidence.
+- [proof/P006.11.md](proof/P006.11.md) — GameEvent union · test first evidence.
+- [proof/P006.12.md](proof/P006.12.md) — GameEvent union · build evidence.
+- [proof/P006.13.md](proof/P006.13.md) — Mode · test first evidence.
+- [proof/P006.14.md](proof/P006.14.md) — Mode · build evidence.
+- [proof/P006.15.md](proof/P006.15.md) — Readonly inputs · test first evidence.
+- [proof/P006.16.md](proof/P006.16.md) — Readonly inputs · build evidence.
+- [proof/P006.17.md](proof/P006.17.md) — Type tests · write the test evidence.
+- [proof/P006.18.md](proof/P006.18.md) — Type tests · make it pass evidence.
+- [proof/P006.19.md](proof/P006.19.md) — One-page picture · do evidence.
+- [proof/P006.20.md](proof/P006.20.md) — One-page picture · prove evidence.
+- [proof/P006.21.md](proof/P006.21.md) — Edge cases · close evidence.
+- [proof/P006.22.md](proof/P006.22.md) — Simplicity cut · close evidence.
+- [proof/P006.23.md](proof/P006.23.md) — Types and lint gate · close evidence.
+- [proof/P006.24.md](proof/P006.24.md) — Real run · close evidence.
+- [proof/P007-checks.txt](proof/P007-checks.txt) — Review saved output for P007-checks.
+- [proof/P007-determinism.txt](proof/P007-determinism.txt) — Review saved output for P007-determinism.
+- [proof/P007-exit/local.txt](proof/P007-exit/local.txt) — Review saved output for local.
+- [proof/P007.01.md](proof/P007.01.md) — Generator · test first evidence.
+- [proof/P007.02.md](proof/P007.02.md) — Generator · build evidence.
+- [proof/P007.03.md](proof/P007.03.md) — Range · test first evidence.
+- [proof/P007.04.md](proof/P007.04.md) — Range · build evidence.
+- [proof/P007.05.md](proof/P007.05.md) — Shuffle · test first evidence.
+- [proof/P007.06.md](proof/P007.06.md) — Shuffle · build evidence.
+- [proof/P007.07.md](proof/P007.07.md) — No Math.random · test first evidence.
+- [proof/P007.08.md](proof/P007.08.md) — No Math.random · build evidence.
+- [proof/P007.09.md](proof/P007.09.md) — Spread test · write the test evidence.
+- [proof/P007.10.md](proof/P007.10.md) — Spread test · make it pass evidence.
+- [proof/P007.11.md](proof/P007.11.md) — Level seed · test first evidence.
+- [proof/P007.12.md](proof/P007.12.md) — Level seed · build evidence.
+- [proof/P007.13.md](proof/P007.13.md) — Daily seed · test first evidence.
+- [proof/P007.14.md](proof/P007.14.md) — Daily seed · build evidence.
+- [proof/P007.15.md](proof/P007.15.md) — Cross-machine proof · write the test evidence.
+- [proof/P007.17.md](proof/P007.17.md) — No time · test first evidence.
+- [proof/P007.18.md](proof/P007.18.md) — No time · build evidence.
+- [proof/P007.19.md](proof/P007.19.md) — Note for later · do evidence.
+- [proof/P007.20.md](proof/P007.20.md) — Note for later · prove evidence.
+- [proof/P007.21.md](proof/P007.21.md) — Edge cases · close evidence.
+- [proof/P007.22.md](proof/P007.22.md) — Simplicity cut · close evidence.
+- [proof/P007.23.md](proof/P007.23.md) — Types and lint gate · close evidence.
+- [proof/P008-checks.txt](proof/P008-checks.txt) — Review saved output for P008-checks.
+- [proof/P008-exit/comparison.txt](proof/P008-exit/comparison.txt) — Review saved output for comparison.
+- [proof/P008-exit/guide-solver.json](proof/P008-exit/guide-solver.json) — Review saved output for guide-solver.
+- [proof/P008-exit/schema.txt](proof/P008-exit/schema.txt) — Review saved output for schema.
+- [proof/P008-longest.txt](proof/P008-longest.txt) — Review saved output for P008-longest.
+- [proof/P008-sizes.txt](proof/P008-sizes.txt) — Review saved output for P008-sizes.
+- [proof/P008.01.md](proof/P008.01.md) — Match shape · test first evidence.
+- [proof/P008.02.md](proof/P008.02.md) — Match shape · build evidence.
+- [proof/P008.03.md](proof/P008.03.md) — Level shape · test first evidence.
+- [proof/P008.04.md](proof/P008.04.md) — Level shape · build evidence.
+- [proof/P008.05.md](proof/P008.05.md) — Relation table · test first evidence.
+- [proof/P008.06.md](proof/P008.06.md) — Relation table · build evidence.
+- [proof/P008.07.md](proof/P008.07.md) — Schema check · test first evidence.
+- [proof/P008.08.md](proof/P008.08.md) — Schema check · build evidence.
+- [proof/P008.09.md](proof/P008.09.md) — Counts · test first evidence.
+- [proof/P008.10.md](proof/P008.10.md) — Counts · build evidence.
+- [proof/P008.11.md](proof/P008.11.md) — Unique ids · test first evidence.
+- [proof/P008.12.md](proof/P008.12.md) — Unique ids · build evidence.
+- [proof/P008.13.md](proof/P008.13.md) — No duplicate pairs · test first evidence.
+- [proof/P008.14.md](proof/P008.14.md) — No duplicate pairs · build evidence.
+- [proof/P008.15.md](proof/P008.15.md) — Text length · do evidence.
+- [proof/P008.16.md](proof/P008.16.md) — Text length · prove evidence.
+- [proof/P008.17.md](proof/P008.17.md) — Encoding · test first evidence.
+- [proof/P008.18.md](proof/P008.18.md) — Encoding · build evidence.
+- [proof/P008.19.md](proof/P008.19.md) — Size · do evidence.
+- [proof/P008.20.md](proof/P008.20.md) — Size · prove evidence.
+- [proof/P008.21.md](proof/P008.21.md) — Edge cases · close evidence.
+- [proof/P008.22.md](proof/P008.22.md) — Simplicity cut · close evidence.
+- [proof/P008.23.md](proof/P008.23.md) — Types and lint gate · close evidence.
+- [proof/P008.24.md](proof/P008.24.md) — Real run · close evidence.
+- [proof/P009-checks.txt](proof/P009-checks.txt) — Review saved output for P009-checks.
+- [proof/P009-exit/before.txt](proof/P009-exit/before.txt) — Review saved output for before.
+- [proof/P009-exit/measurements.txt](proof/P009-exit/measurements.txt) — Review saved output for measurements.
+- [proof/P009-memory.txt](proof/P009-memory.txt) — Review saved output for P009-memory.
+- [proof/P009-twins.txt](proof/P009-twins.txt) — Review saved output for P009-twins.
+- [proof/P009.01.md](proof/P009.01.md) — Import tool · test first evidence.
+- [proof/P009.02.md](proof/P009.02.md) — Import tool · build evidence.
+- [proof/P009.03.md](proof/P009.03.md) — Truth set · test first evidence.
+- [proof/P009.04.md](proof/P009.04.md) — Truth set · build evidence.
+- [proof/P009.05.md](proof/P009.05.md) — fits · test first evidence.
+- [proof/P009.06.md](proof/P009.06.md) — fits · build evidence.
+- [proof/P009.07.md](proof/P009.07.md) — Many answers · test first evidence.
+- [proof/P009.08.md](proof/P009.08.md) — Many answers · build evidence.
+- [proof/P009.09.md](proof/P009.09.md) — Reverse lookup · test first evidence.
+- [proof/P009.10.md](proof/P009.10.md) — Reverse lookup · build evidence.
+- [proof/P009.11.md](proof/P009.11.md) — Case rule · test first evidence.
+- [proof/P009.12.md](proof/P009.12.md) — Case rule · build evidence.
+- [proof/P009.13.md](proof/P009.13.md) — Same text, two types · do evidence.
+- [proof/P009.14.md](proof/P009.14.md) — Same text, two types · prove evidence.
+- [proof/P009.15.md](proof/P009.15.md) — Speed test · write the test evidence.
+- [proof/P009.16.md](proof/P009.16.md) — Speed test · make it pass evidence.
+- [proof/P009.17.md](proof/P009.17.md) — Memory · do evidence.
+- [proof/P009.18.md](proof/P009.18.md) — Memory · prove evidence.
+- [proof/P009.19.md](proof/P009.19.md) — Rebuild rule · test first evidence.
+- [proof/P009.20.md](proof/P009.20.md) — Rebuild rule · build evidence.
+- [proof/P009.21.md](proof/P009.21.md) — Edge cases · close evidence.
+- [proof/P009.22.md](proof/P009.22.md) — Simplicity cut · close evidence.
+- [proof/P009.23.md](proof/P009.23.md) — Types and lint gate · close evidence.
+- [proof/P009.24.md](proof/P009.24.md) — Real run · close evidence.
+- [proof/P010-checks.txt](proof/P010-checks.txt) — Review saved output for P010-checks.
+- [proof/P010.03.md](proof/P010.03.md) — Install step · do evidence.
+- [proof/P010.04.md](proof/P010.04.md) — Install step · prove evidence.
+- [proof/P010.05.md](proof/P010.05.md) — Lint and types · do evidence.
+- [proof/P010.06.md](proof/P010.06.md) — Lint and types · prove evidence.
+- [proof/P010.07.md](proof/P010.07.md) — Tests · do evidence.
+- [proof/P010.08.md](proof/P010.08.md) — Tests · prove evidence.
+- [proof/P010.09.md](proof/P010.09.md) — Data checks · do evidence.
+- [proof/P010.10.md](proof/P010.10.md) — Data checks · prove evidence.
+- [proof/P010.11.md](proof/P010.11.md) — Solver job · do evidence.
+- [proof/P010.12.md](proof/P010.12.md) — Solver job · prove evidence.
+- [proof/P010.13.md](proof/P010.13.md) — Time budget · do evidence.
+- [proof/P010.14.md](proof/P010.14.md) — Time budget · prove evidence.
+- [proof/P010.21.md](proof/P010.21.md) — Edge cases · close evidence.
+- [proof/P010.22.md](proof/P010.22.md) — Simplicity cut · close evidence.
+- [proof/P010.23.md](proof/P010.23.md) — Types and lint gate · close evidence.
+- [proof/P011-checks.txt](proof/P011-checks.txt) — Review saved output for P011-checks.
+- [proof/P011-exit/results.txt](proof/P011-exit/results.txt) — Review saved output for results.
+- [proof/P011.01.md](proof/P011.01.md) — One tile per key · test first evidence.
+- [proof/P011.02.md](proof/P011.02.md) — One tile per key · build evidence.
+- [proof/P011.03.md](proof/P011.03.md) — Clue or answer · test first evidence.
+- [proof/P011.04.md](proof/P011.04.md) — Clue or answer · build evidence.
+- [proof/P011.05.md](proof/P011.05.md) — Owner · test first evidence.
+- [proof/P011.06.md](proof/P011.06.md) — Owner · build evidence.
+- [proof/P011.07.md](proof/P011.07.md) — Root · test first evidence.
+- [proof/P011.08.md](proof/P011.08.md) — Root · build evidence.
+- [proof/P011.09.md](proof/P011.09.md) — Need rule · test first evidence.
+- [proof/P011.10.md](proof/P011.10.md) — Need rule · build evidence.
+- [proof/P011.11.md](proof/P011.11.md) — Middle answers · test first evidence.
+- [proof/P011.12.md](proof/P011.12.md) — Middle answers · build evidence.
+- [proof/P011.13.md](proof/P011.13.md) — Tag and text · test first evidence.
+- [proof/P011.14.md](proof/P011.14.md) — Tag and text · build evidence.
+- [proof/P011.15.md](proof/P011.15.md) — Ids · test first evidence.
+- [proof/P011.16.md](proof/P011.16.md) — Ids · build evidence.
+- [proof/P011.17.md](proof/P011.17.md) — Rank · test first evidence.
+- [proof/P011.18.md](proof/P011.18.md) — Rank · build evidence.
+- [proof/P011.19.md](proof/P011.19.md) — Table test · write the test evidence.
+- [proof/P011.20-mutation.txt](proof/P011.20-mutation.txt) — Review saved output for P011.20-mutation.
+- [proof/P011.20.md](proof/P011.20.md) — Table test · make it pass evidence.
+- [proof/P011.21.md](proof/P011.21.md) — Edge cases · close evidence.
+- [proof/P011.22.md](proof/P011.22.md) — Simplicity cut · close evidence.
+- [proof/P011.23.md](proof/P011.23.md) — Types and lint gate · close evidence.
+- [proof/P011.24.md](proof/P011.24.md) — Real run · close evidence.
+- [proof/P012-checks.txt](proof/P012-checks.txt) — Review saved output for P012-checks.
+- [proof/P012-exit/results.txt](proof/P012-exit/results.txt) — Review saved output for results.
+- [proof/P012.01.md](proof/P012.01.md) — Shuffle by level id · test first evidence.
+- [proof/P012.02.md](proof/P012.02.md) — Shuffle by level id · build evidence.
+- [proof/P012.03.md](proof/P012.03.md) — Fill the board · test first evidence.
+- [proof/P012.04.md](proof/P012.04.md) — Fill the board · build evidence.
+- [proof/P012.05.md](proof/P012.05.md) — Deck · test first evidence.
+- [proof/P012.06.md](proof/P012.06.md) — Deck · build evidence.
+- [proof/P012.07.md](proof/P012.07.md) — Moves · test first evidence.
+- [proof/P012.08.md](proof/P012.08.md) — Moves · build evidence.
+- [proof/P012.09.md](proof/P012.09.md) — Lives · test first evidence.
+- [proof/P012.10.md](proof/P012.10.md) — Lives · build evidence.
+- [proof/P012.11.md](proof/P012.11.md) — Score and streak · test first evidence.
+- [proof/P012.12.md](proof/P012.12.md) — Score and streak · build evidence.
+- [proof/P012.13.md](proof/P012.13.md) — Status · test first evidence.
+- [proof/P012.14.md](proof/P012.14.md) — Status · build evidence.
+- [proof/P012.15.md](proof/P012.15.md) — Opening move · test first evidence.
+- [proof/P012.16.md](proof/P012.16.md) — Opening move · build evidence.
+- [proof/P012.17.md](proof/P012.17.md) — Level untouched · write the test evidence.
+- [proof/P012.18-mutation.txt](proof/P012.18-mutation.txt) — Review saved output for P012.18-mutation.
+- [proof/P012.18.md](proof/P012.18.md) — Level untouched · make it pass evidence.
+- [proof/P012.19.md](proof/P012.19.md) — Small board test · write the test evidence.
+- [proof/P012.20-mutation.txt](proof/P012.20-mutation.txt) — Review saved output for P012.20-mutation.
+- [proof/P012.20.md](proof/P012.20.md) — Small board test · make it pass evidence.
+- [proof/P012.21.md](proof/P012.21.md) — Edge cases · close evidence.
+- [proof/P012.22.md](proof/P012.22.md) — Simplicity cut · close evidence.
+- [proof/P012.23.md](proof/P012.23.md) — Types and lint gate · close evidence.
+- [proof/P012.24.md](proof/P012.24.md) — Real run · close evidence.
+- [proof/README.md](proof/README.md) — Check what counts as evidence.

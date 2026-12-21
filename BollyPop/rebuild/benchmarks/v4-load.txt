@@ -1,0 +1,15 @@
+Mania Match local load test (v24.22.3, SQLite, 17 assets)
+Mix is 80% assets and 20% completed-game submissions.
+Concurrent and sequential retries passed in all three modes.
+ 1 concurrent | 60 requests | 431 req/s | 0 errors
+  GET   p50 1.4 ms | p95 3.0 ms | p99 7.1 ms | n=48
+  POST  p50 4.1 ms | p95 6.9 ms | p99 6.9 ms | n=12
+ 8 concurrent | 480 requests | 907 req/s | 0 errors
+  GET   p50 8.9 ms | p95 17.0 ms | p99 20.2 ms | n=384
+  POST  p50 4.3 ms | p95 9.5 ms | p99 15.7 ms | n=96
+32 concurrent | 1920 requests | 1195 req/s | 0 errors
+  GET   p50 27.2 ms | p95 56.3 ms | p99 72.5 ms | n=1536
+  POST  p50 9.6 ms | p95 23.5 ms | p99 115.2 ms | n=384
+64 concurrent | 3840 requests | 1443 req/s | 0 errors
+  GET   p50 45.1 ms | p95 93.6 ms | p99 111.5 ms | n=3072
+  POST  p50 14.5 ms | p95 37.4 ms | p99 110.2 ms | n=768

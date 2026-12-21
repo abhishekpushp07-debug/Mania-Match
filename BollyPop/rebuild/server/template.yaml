@@ -1,0 +1,238 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: BollyPop game, multiplayer lobby, live matches and results
+
+Parameters:
+  ApiRequestsPerSecond:
+    Type: Number
+    Default: 1000
+    MinValue: 1
+    Description: Steady-state requests per second allowed per route
+  ApiBurstRequests:
+    Type: Number
+    Default: 2000
+    MinValue: 1
+    Description: API Gateway token bucket burst capacity per route
+  ResultsReservedConcurrency:
+    Type: Number
+    Default: 0
+    MinValue: 0
+    Description: Lambda concurrency reserved for the function, or zero to use the account's shared pool
+  ResultsProvisionedConcurrency:
+    Type: Number
+    Default: 0
+    MinValue: 0
+    Description: Pre-initialized Lambda environments for the live alias, or zero to disable
+
+Conditions:
+  ReserveResultsConcurrency: !Not [!Equals [!Ref ResultsReservedConcurrency, 0]]
+  ProvisionResultsConcurrency: !Not [!Equals [!Ref ResultsProvisionedConcurrency, 0]]
+
+Resources:
+  ResultsTable:
+    Type: AWS::DynamoDB::Table
+    DeletionPolicy: Retain
+    UpdateReplacePolicy: Retain
+    Properties:
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - AttributeName: player
+          AttributeType: S
+        - AttributeName: level
+          AttributeType: S
+      KeySchema:
+        - AttributeName: player
+          KeyType: HASH
+        - AttributeName: level
+          KeyType: RANGE
+      PointInTimeRecoverySpecification:
+        PointInTimeRecoveryEnabled: true
+
+  ArenaTable:
+    Type: AWS::DynamoDB::Table
+    DeletionPolicy: Retain
+    UpdateReplacePolicy: Retain
+    Properties:
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - {AttributeName: id, AttributeType: S}
+        - {AttributeName: pool, AttributeType: S}
+        - {AttributeName: ping, AttributeType: N}
+      KeySchema:
+        - {AttributeName: id, KeyType: HASH}
+      GlobalSecondaryIndexes:
+        - IndexName: Waiting
+          KeySchema:
+            - {AttributeName: pool, KeyType: HASH}
+            - {AttributeName: ping, KeyType: RANGE}
+          Projection: {ProjectionType: KEYS_ONLY}
+      TimeToLiveSpecification:
+        AttributeName: purgeAt
+        Enabled: true
+
+  ResultsApi:
+    Type: AWS::Serverless::HttpApi
+    Properties:
+      StageName: $default
+      DefaultRouteSettings:
+        ThrottlingRateLimit: !Ref ApiRequestsPerSecond
+        ThrottlingBurstLimit: !Ref ApiBurstRequests
+
+  ResultsFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      Runtime: nodejs24.x
+      Architectures: [arm64]
+      Handler: server/lambda.handler
+      CodeUri: ./lambda
+      MemorySize: 256
+      Timeout: 5
+      AutoPublishAlias: live
+      ProvisionedConcurrencyConfig: !If
+        - ProvisionResultsConcurrency
+        - ProvisionedConcurrentExecutions: !Ref ResultsProvisionedConcurrency
+        - !Ref AWS::NoValue
+      ReservedConcurrentExecutions: !If [ReserveResultsConcurrency, !Ref ResultsReservedConcurrency, !Ref 'AWS::NoValue']
+      Environment:
+        Variables:
+          RESULTS_TABLE_NAME: !Ref ResultsTable
+          ARENA_TABLE_NAME: !Ref ArenaTable
+      Policies:
+        - Statement:
+            - Effect: Allow
+              Action: dynamodb:UpdateItem
+              Resource: !GetAtt ResultsTable.Arn
+            - Effect: Allow
+              Action:
+                - dynamodb:GetItem
+                - dynamodb:BatchGetItem
+                - dynamodb:PutItem
+                - dynamodb:ConditionCheckItem
+              Resource: !GetAtt ArenaTable.Arn
+            - Effect: Allow
+              Action: dynamodb:Query
+              Resource: !Sub '${ArenaTable.Arn}/index/Waiting'
+      Events:
+        LiveArena:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref ResultsApi
+            Path: /api/arena
+            Method: POST
+            PayloadFormatVersion: '2.0'
+        SubmitResult:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref ResultsApi
+            Path: /api/results
+            Method: POST
+            PayloadFormatVersion: '2.0'
+        Health:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref ResultsApi
+            Path: /health
+            Method: GET
+            PayloadFormatVersion: '2.0'
+
+  AssetsBucket:
+    Type: AWS::S3::Bucket
+    DeletionPolicy: Retain
+    UpdateReplacePolicy: Retain
+    Properties:
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+      OwnershipControls:
+        Rules:
+          - ObjectOwnership: BucketOwnerEnforced
+
+  AssetOriginAccess:
+    Type: AWS::CloudFront::OriginAccessControl
+    Properties:
+      OriginAccessControlConfig:
+        Name: !Sub '${AWS::StackName}-assets'
+        OriginAccessControlOriginType: s3
+        SigningBehavior: always
+        SigningProtocol: sigv4
+
+  AssetCachePolicy:
+    Type: AWS::CloudFront::CachePolicy
+    Properties:
+      CachePolicyConfig:
+        Name: !Sub '${AWS::StackName}-assets'
+        MinTTL: 0
+        DefaultTTL: 0
+        MaxTTL: 31536000
+        ParametersInCacheKeyAndForwardedToOrigin:
+          EnableAcceptEncodingBrotli: true
+          EnableAcceptEncodingGzip: true
+          CookiesConfig:
+            CookieBehavior: none
+          HeadersConfig:
+            HeaderBehavior: none
+          QueryStringsConfig:
+            QueryStringBehavior: none
+
+  GameDistribution:
+    Type: AWS::CloudFront::Distribution
+    Properties:
+      DistributionConfig:
+        Enabled: true
+        HttpVersion: http2and3
+        IPV6Enabled: true
+        DefaultRootObject: index.html
+        Origins:
+          - Id: Assets
+            DomainName: !GetAtt AssetsBucket.RegionalDomainName
+            OriginAccessControlId: !GetAtt AssetOriginAccess.Id
+            S3OriginConfig:
+              OriginAccessIdentity: ''
+          - Id: Api
+            DomainName: !Sub '${ResultsApi}.execute-api.${AWS::Region}.${AWS::URLSuffix}'
+            CustomOriginConfig:
+              OriginProtocolPolicy: https-only
+              OriginSSLProtocols: [TLSv1.2]
+        DefaultCacheBehavior:
+          TargetOriginId: Assets
+          ViewerProtocolPolicy: redirect-to-https
+          CachePolicyId: !Ref AssetCachePolicy
+          Compress: true
+        CacheBehaviors:
+          - PathPattern: /api/*
+            TargetOriginId: Api
+            ViewerProtocolPolicy: redirect-to-https
+            AllowedMethods: [GET, HEAD, OPTIONS, PUT, PATCH, POST, DELETE]
+            CachePolicyId: 4135ea2d-6df8-44a3-9df3-4b5a84be39ad
+            OriginRequestPolicyId: b689b0a8-53d0-40ab-baf2-68738e2966ac
+          - PathPattern: /health
+            TargetOriginId: Api
+            ViewerProtocolPolicy: redirect-to-https
+            CachePolicyId: 4135ea2d-6df8-44a3-9df3-4b5a84be39ad
+            OriginRequestPolicyId: b689b0a8-53d0-40ab-baf2-68738e2966ac
+
+  AssetsBucketPolicy:
+    Type: AWS::S3::BucketPolicy
+    Properties:
+      Bucket: !Ref AssetsBucket
+      PolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: cloudfront.amazonaws.com
+            Action: s3:GetObject
+            Resource: !Sub '${AssetsBucket.Arn}/*'
+            Condition:
+              StringEquals:
+                AWS:SourceArn: !Sub 'arn:${AWS::Partition}:cloudfront::${AWS::AccountId}:distribution/${GameDistribution}'
+
+Outputs:
+  SiteUrl:
+    Value: !Sub 'https://${GameDistribution.DomainName}'
+  AssetBucketName:
+    Value: !Ref AssetsBucket
+  DistributionId:
+    Value: !Ref GameDistribution

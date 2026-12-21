@@ -1,0 +1,38 @@
+{
+  "baseline": {
+    "score": "690",
+    "labels": [
+      "Amitabh Bachchan",
+      "Lata Mangeshkar",
+      "Aayega Aanewala",
+      "Zanjeer",
+      "Ajeeb Dastan"
+    ],
+    "samplesMs": [
+      1698,
+      1822,
+      1734,
+      1709,
+      1699
+    ],
+    "medianMs": 1709
+  },
+  "current": {
+    "score": "690",
+    "labels": [
+      "Amitabh Bachchan",
+      "Lata Mangeshkar",
+      "Aayega Aanewala",
+      "Zanjeer",
+      "Ajeeb Dastan"
+    ],
+    "samplesMs": [
+      1066,
+      1061,
+      1016,
+      1100,
+      970
+    ],
+    "medianMs": 1061
+  }
+}

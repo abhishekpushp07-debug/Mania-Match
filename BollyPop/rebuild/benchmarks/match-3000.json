@@ -1,0 +1,49 @@
+{
+  "runtime": "v24.22.3",
+  "campaigns": [
+    {
+      "topic": "bollywood",
+      "solvedAndReplayed": 1000,
+      "distinctLabelSets": 1000,
+      "minTurns": 9,
+      "maxTurns": 38,
+      "clearsBySize": {
+        "2": 5006,
+        "3": 1487,
+        "4": 837,
+        "5": 831,
+        "6": 504
+      }
+    },
+    {
+      "topic": "cricket",
+      "solvedAndReplayed": 1000,
+      "distinctLabelSets": 1000,
+      "minTurns": 7,
+      "maxTurns": 38,
+      "clearsBySize": {
+        "2": 5007,
+        "3": 1488,
+        "4": 839,
+        "5": 832,
+        "6": 501
+      }
+    },
+    {
+      "topic": "politics",
+      "solvedAndReplayed": 1000,
+      "distinctLabelSets": 1000,
+      "minTurns": 6,
+      "maxTurns": 34,
+      "clearsBySize": {
+        "2": 5007,
+        "3": 1488,
+        "4": 839,
+        "5": 832,
+        "6": 501
+      }
+    }
+  ],
+  "method": "One seed per level, 1 to 3000, one directional slide followed by visible hint moves. No pre-clears. Every clear independently checked for complete side connectivity and every hint for adjacency. Each win replayed from the original seed.",
+  "scope": "Playtest boards adapted from the supplied printed facts. No human review, phone play or original Game Kit level claims."
+}

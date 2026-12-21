@@ -1,0 +1,10 @@
+**
+!server.mjs
+!public/
+!public/**
+!legacy/
+!legacy/**
+!server/
+!server/**
+!live/
+!live/Dockerfile

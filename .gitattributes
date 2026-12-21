@@ -1,0 +1,6 @@
+* -text
+*.zip binary
+*.png binary
+*.apk binary
+BollyPop-AWS/portable.template -diff
+BollyPop-v12.html -diff

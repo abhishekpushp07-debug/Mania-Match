@@ -1,0 +1,20 @@
+{
+  "name": "mania-match-playtest",
+  "private": true,
+  "version": "0.12.0",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test test/*.test.mjs",
+    "test:ui": "python3 tools/petal.py && python3 tools/viewport_browser.py && python3 tools/clock_browser.py && python3 tools/browser.py && python3 tools/arena_browser.py && python3 tools/showtime_browser.py && python3 tools/finale_browser.py",
+    "check": "npm test && node ../tools/check-data.ts ../data && python3 tools/verify_tracker.py && python3 -m unittest discover -s tools -p 'test_*.py' && npm run test:ui && if [ -f .local/Mania-Match-playtest.apk ]; then python3 tools/apk_browser.py; fi",
+    "load": "node tools/load.mjs",
+    "load:sessions": "node --max-old-space-size=9216 tools/sessions.mjs",
+    "hourly": "bash tools/hourly.sh",
+    "load:match": "node tools/match-load.mjs",
+    "playtest:match": "node tools/match-playtest.mjs"
+  }
+}

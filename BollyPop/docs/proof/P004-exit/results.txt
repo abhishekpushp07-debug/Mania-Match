@@ -1,0 +1,22 @@
+Mon Dec 21 09:07:09 UTC 2026
+v24.22.3
+0 app/index.ts
+0 cloud/index.ts
+0 core/index.ts
+0 total
+
+added 117 packages in 2s
+
+> lint
+> eslint --max-warnings 0 .
+
+Lint exit 0
+
+> build
+> npm run typecheck
+
+
+> typecheck
+> tsc -p tsconfig.base.json
+
+Build exit 0

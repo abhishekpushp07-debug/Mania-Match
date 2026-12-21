@@ -1,0 +1,16 @@
+[122726:0x43c53000]      216 ms: Scavenge 26.8 (36.0) -> 23.0 (36.3) MB, pooled: 0 MB, 2.54 / 0.00 ms  (average mu = 1.000, current mu = 1.000) allocation failure;
+[122726:0x43c53000]      238 ms: Scavenge 26.9 (36.6) -> 23.1 (56.1) MB, pooled: 0 MB, 6.73 / 0.00 ms  (average mu = 1.000, current mu = 1.000) allocation failure;
+{
+  "runtime": "v24.22.3",
+  "pairs": 23084,
+  "counts": {
+    "B": 12581,
+    "C": 5172,
+    "P": 5331
+  },
+  "maxMs": 6.826965000000001,
+  "slowestID": "B-06723",
+  "p99Ms": 0.012958999999995058,
+  "meanMs": 0.0011354987870386853,
+  "atLeastOneMs": 1
+}

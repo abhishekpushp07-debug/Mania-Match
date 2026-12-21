@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="pearl" x1=".12" y1=".02" x2=".46" y2=".97">
+      <stop stop-color="#fffafb"/><stop offset=".33" stop-color="#ffcee4"/>
+      <stop offset=".6" stop-color="#ffebfa"/><stop offset="1" stop-color="#ffbcd6"/>
+    </linearGradient>
+    <linearGradient id="surface" x2=".95" y2=".3">
+      <stop stop-color="#ffb1d4" stop-opacity=".72"/><stop offset=".3" stop-color="#fff8fa" stop-opacity=".05"/>
+      <stop offset=".7" stop-color="#ff8ab6" stop-opacity=".18"/><stop offset=".94" stop-color="#ffe9fb"/>
+      <stop offset="1" stop-color="#fffdf9"/>
+    </linearGradient>
+    <linearGradient id="pool" x1=".35" y1=".13" x2=".23" y2=".95">
+      <stop stop-color="#fff8fa" stop-opacity=".78"/><stop offset=".14" stop-color="#ffcae2" stop-opacity=".55"/>
+      <stop offset=".64" stop-color="#f9aed4" stop-opacity=".54"/><stop offset="1" stop-color="#fff3fb" stop-opacity=".87"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#fff" stop-opacity=".18"/><stop offset=".23" stop-color="#fff" stop-opacity=".94"/>
+      <stop offset=".52" stop-color="#fff" stop-opacity=".32"/><stop offset=".84" stop-color="#fff"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".36"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#pearl)"/>
+  <g fill="url(#surface)" stroke="url(#edge)" stroke-width="2">
+    <path d="M-10 285C160 27 310 210 576 127S1000 60 1210 171V-4H-10Z"/>
+    <path d="M-10 377C157 100 140 152 520 123S975 271 1210 17V-4H-10Z" opacity=".52"/>
+    <path d="M-10 305C167 16 416 250 784 77S1100 120 1210 139" fill="none" opacity=".46"/>
+    <path d="M-10 656C243 927 394 640 748 787S1157 754 1210 546V904H-10Z" fill="url(#pool)"/>
+    <path d="M-10 818C339 575 557 945 843 820S1141 667 1210 700V904H-10Z"/>
+    <path d="M-10 784C271 964 528 676 786 819S1158 838 1210 815V904H-10Z" fill="url(#pool)"/>
+    <path d="M-10 835C366 580 548 1022 988 769S1135 684 1210 686" fill="none" opacity=".58"/>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+Build Book transcription and reference tools
+matches.json compared all fields on 23084 records with the original guide builder, equal
+levels.json compared all fields on 3000 records with the original guide builder, equal
+
+$ sha256sum ../scratch/bank8/raw.json ../Mania-Match-reference/guide/source/tools/levels.py ../Mania-Match-reference/guide/source/core/tools/solveAll.ts
+675fe43ce2bd04767a85af26e263a4ddd9a5374ce88ca152ff51ad654ee29b9d  ../scratch/bank8/raw.json
+306dcd1c8c29fd31880e570215105e2311e85e6b639237c199c5a702984d4856  ../Mania-Match-reference/guide/source/tools/levels.py
+fe7fda0e3b7378229c3b2071fe13f9809b3b7d6f3c3b018e9b500d3fc6f47b78  ../Mania-Match-reference/guide/source/core/tools/solveAll.ts
+Exit 0

@@ -1,0 +1,52 @@
+Mon Dec 21 09:09:30 UTC 2026
+Copied core to a temporary directory. Replaced first.key === second.key with first === second.
+npm test
+
+> @mania-match/core@0.1.0 test
+> node --test
+
+✖ Two tiles for the same movie still match after moving (8.92522ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 0
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 183.29548
+
+✖ failing tests:
+
+test at test/smoke.test.ts:5:7
+✖ Two tiles for the same movie still match after moving (8.92522ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+    assert.ok(sameKey(film, moved))
+
+      at TestContext.<anonymous> (file:///tmp/tmp.3vwOGOUzoK/core/test/smoke.test.ts:8:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17)
+      at async file:///tmp/tmp.3vwOGOUzoK/core/test/smoke.test.ts:5:1 {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+Restored the original key module and reran npm test in the same copy.
+
+> @mania-match/core@0.1.0 test
+> node --test
+
+✔ Two tiles for the same movie still match after moving (1.165851ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 151.648836

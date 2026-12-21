@@ -1,0 +1,63 @@
+{
+  "runtime": "v24.22.3",
+  "scope": "Fusion playtest campaign, one starting layout per level, automatic hints. No external fact review.",
+  "seeds": "1 to 3000 in topic then level order",
+  "campaigns": [
+    {
+      "topic": "bollywood",
+      "solved": 1000,
+      "minMoves": 10,
+      "maxMoves": 61,
+      "actions": {
+        "link": 4000,
+        "blast": 2000,
+        "swipe": 16753,
+        "swap": 1000
+      }
+    },
+    {
+      "topic": "cricket",
+      "solved": 1000,
+      "minMoves": 10,
+      "maxMoves": 59,
+      "actions": {
+        "link": 4000,
+        "blast": 2000,
+        "swipe": 16827,
+        "swap": 1000
+      }
+    },
+    {
+      "topic": "history",
+      "solved": 1000,
+      "minMoves": 10,
+      "maxMoves": 58,
+      "actions": {
+        "link": 4000,
+        "blast": 2000,
+        "swipe": 16616,
+        "swap": 1000
+      }
+    }
+  ],
+  "endless": [
+    {
+      "topic": "bollywood",
+      "seed": 1,
+      "bestTile": 2048,
+      "moves": 504
+    },
+    {
+      "topic": "cricket",
+      "seed": 2,
+      "bestTile": 2048,
+      "moves": 563
+    },
+    {
+      "topic": "history",
+      "seed": 3,
+      "bestTile": 2048,
+      "moves": 527
+    }
+  ]
+}
