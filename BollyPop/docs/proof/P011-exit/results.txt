@@ -1,0 +1,16 @@
+$ node_modules/.bin/eslint --max-warnings 0 tools/guide.mjs tools/verify-tiles.mjs tools/verify-campaigns.mjs
+
+Exit 0
+
+$ node tools/verify-tiles.mjs
+3000 deals matched the archived guide { B: 1000, C: 1000, P: 1000 }
+81028 tiles, one per key. Checked id, tag, text, kind, owner, root, rank, charge and need.
+Exit 0
+
+$ node tools/verify-campaigns.mjs
+Reconstructed guide deals — 3,000 of 3,000 cleared { B: 1000, C: 1000, P: 1000 }
+bollywood 1000 colour boards cleared and replayed
+cricket 1000 colour boards cleared and replayed
+politics 1000 colour boards cleared and replayed
+V7 colour boards — 3,000 of 3,000 cleared
+Exit 0

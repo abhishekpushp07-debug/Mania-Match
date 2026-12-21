@@ -1,0 +1,584 @@
+A.R. Rahman	B/c, B/s
+AAP	P/h, P/j
+AGP	P/h, P/j
+AIADMK	P/h, P/j, P/x
+AIMIM	P/j, P/x
+Aadesh Shrivastava	B/c, B/s
+Aaja Nachle	B/g, B/m
+Aamir	B/a, B/m, B/s
+Aashiq Banaya Aapne	B/g, B/m
+Abhay	B/a, B/s
+Abhishek	B/a, B/s
+Abhishek Banerjee	B/a, P/l
+Address at the Parliament of Religions	P/e, P/x
+Ae Dil Hai Mushkil	B/g, B/m
+Agar Tum Na Hote	B/g, B/m
+Agarkar	C/p, P/l
+Agra	C/z, P/k, P/x
+Ahmedabad	C/k, C/z, P/k
+Ahmednagar	P/k, P/t, P/x
+Aligarh	C/z, P/x
+Alizeh	B/g, B/r
+Allahabad	P/k, P/x
+Almora	C/z, P/x
+Amaal Mallik	B/c, B/s
+Ambala	C/z, P/k, P/x
+Amethi	P/k, P/x
+Amit Mishra	B/s, C/p
+Ammy Virk	B/a, B/s
+Amravati	C/z, P/k, P/x
+Amritsar	C/z, P/k, P/x
+Amroha	C/z, P/x
+Anand	B/m, P/x
+Anand Raaj Anand	B/c, B/s
+Anandpur Sahib	P/k, P/x
+Anarkali	B/m, B/r
+Andhra	C/t, P/k
+Andhra Pradesh	P/k, P/t
+Anirudh	B/c, B/s
+Anjaana Anjaani	B/g, B/m
+Anti-defection law	P/e, P/z
+Anu Malik	B/c, B/s
+Anupam Roy	B/c, B/s
+Apna Dal	P/h, P/x
+Arjun	B/m, B/s
+Arrah	P/k, P/x
+Article 15	B/m, P/x
+Article 370	B/m, P/x
+Assam	C/t, P/k, P/t
+Australia	C/w, C/z
+Ayushmann	B/a, B/s
+Azad Hind government is proclaimed	P/e, P/x
+Azhar	C/p, C/w
+BJD	P/h, P/j, P/x
+BJP	P/h, P/j
+BRS	P/h, P/j, P/x
+BSP	P/h, P/j, P/x
+Bagha Jatin	P/l, P/n
+Baghpat	P/k, P/x
+Ballia	P/k, P/x
+Banaras Hindu University	P/b, P/h
+Bang Bang	B/g, B/m
+Bangla Congress	P/h, P/j
+Bappi Lahiri	B/c, B/s
+Bapu	B/d, C/n, P/n
+Baramati	P/k, P/x
+Bardoli Satyagraha	P/e, P/x
+Bareilly	C/z, P/x
+Baroda	C/t, C/w, P/k
+Barrackpore	P/k, P/x
+Battle of Chausa	P/e, P/x
+Battle of Colachel	P/e, P/x
+Battle of Ghaghra	P/e, P/x
+Battle of Khanwa	P/e, P/x
+Battle of Plassey	P/e, P/x
+Battle of Saraighat	P/e, P/x
+Battle of Talikota	P/e, P/x
+Belgaum	P/k, P/x
+Bengal	C/t, C/w, P/k, P/t
+Bengaluru	C/k, C/z, P/k
+Bhaag Milkha Bhaag	B/g, B/m
+Bhadohi	C/z, P/x
+Bhagwan Dada	B/a, B/d
+Bharatpur	P/t, P/x
+Bhavnagar	C/z, P/x
+Bhopal	C/z, P/k, P/x
+Bhubaneswar	C/z, P/k, P/x
+Bhuvi	C/p, C/w
+Big B	B/a, B/s
+Bihar	C/t, P/k, P/t
+Bihar and Orissa leave Bengal	P/e, P/x
+Bihar movement	P/e, P/x
+Bijapur	P/t, P/x
+Bir Tikendrajit	P/l, P/x
+Birsa Munda	P/l, P/x
+Bisla	C/p, C/w
+Bismil	B/g, P/l
+Bobby	B/a, B/m
+Bolpur	P/k, P/x
+Bomb in the Central Assembly	P/e, P/x
+Bombay	B/m, C/w, P/k
+Brahmo Sabha is founded	P/e, P/x
+Building of the Taj Mahal begins	P/e, P/x
+Bunty Aur Babli	B/g, B/m
+Buxar	P/k, P/x
+CSK	C/i, C/w, C/x
+Captain Roop Singh Stadium	C/v, C/z
+Cariappa	C/p, P/l
+Chahal	C/p, C/w
+Chaitya Bhoomi	P/k, P/x
+Chak De India	B/g, B/m
+Champaran Satyagraha	P/e, P/x
+Chandigarh	C/k, C/t, C/z, P/k
+Chandni Chowk	P/k, P/x
+Chauri Chaura	P/e, P/x
+Cheeni Kum	B/g, B/m
+Chennai	C/k, C/z, P/k
+Chhattisgarh	C/t, P/k, P/t
+Chhindwara	P/k, P/x
+Chinsurah	C/z, P/k
+Chipko movement	P/e, P/x
+Company's first factory in India	P/e, P/x
+Congress session of 1885	P/e, P/x
+Congress session of 1886	P/e, P/x
+Congress session of 1887	P/e, P/x
+Congress session of 1890	P/e, P/x
+Congress session of 1892	P/e, P/x
+Congress session of 1895	P/e, P/x
+Congress session of 1896	P/e, P/x
+Congress session of 1897	P/e, P/x
+Congress session of 1898	P/e, P/x
+Congress session of 1899	P/e, P/x
+Congress session of 1900	P/e, P/x
+Congress session of 1901	P/e, P/x
+Congress session of 1905	P/e, P/x
+Congress session of 1906	P/e, P/x
+Congress session of 1907	P/e, P/x
+Congress session of 1909	P/e, P/x
+Congress session of 1911	P/e, P/x
+Congress session of 1912	P/e, P/x
+Congress session of 1913	P/e, P/x
+Congress session of 1914	P/e, P/x
+Congress session of 1915	P/e, P/x
+Congress session of 1916	P/e, P/x
+Congress session of 1918	P/e, P/x
+Congress session of 1919	P/e, P/x
+Congress session of 1920	P/e, P/x
+Congress session of 1921	P/e, P/x
+Congress session of 1922	P/e, P/x
+Congress session of 1923	P/e, P/x
+Congress session of 1924	P/e, P/x
+Congress session of 1925	P/e, P/x
+Congress session of 1926	P/e, P/x
+Congress session of 1927	P/e, P/x
+Congress session of 1929	P/e, P/x
+Congress session of 1931	P/e, P/x
+Congress session of 1934	P/e, P/x
+Congress session of 1938	P/e, P/x
+Congress session of 1939	P/e, P/x
+Congress session of 1940	P/e, P/x
+Congress session of 1946	P/e, P/x
+Congress session of 1948	P/e, P/x
+Congress session of 1950	P/e, P/x
+Congress session of 1955	P/e, P/x
+Coronation as Chhatrapati	P/e, P/x
+Cuttack	C/k, P/k, P/x
+DC	C/i, C/w, C/x
+DMDK	P/h, P/j
+DMK	P/h, P/j, P/x
+Dandi	P/k, P/x
+Dangal	B/g, B/m
+Death of Aurangzeb	P/e, P/x
+Deccan Chargers	C/i, C/w
+Dehradun	C/z, P/k
+Delhi	C/k, C/t, C/w, C/z, P/k, P/t
+Dhadak	B/g, B/m
+Dhoni	C/p, C/w
+Dil Chahta Hai	B/g, B/m
+Dil Deke Dekho	B/g, B/m
+Dil Hai Ke Manta Nahin	B/g, B/m
+Diljit	B/a, B/s
+Dravid	C/p, C/w
+Dravidar Kazhagam	P/h, P/j
+Dum Dum	B/g, P/x
+East India Company gets its charter	P/e, P/x
+Election Commission	P/x, P/z
+End of the Peshwa's rule	P/e, P/x
+England	C/w, C/z
+English Vinglish	B/g, B/m
+Ernakulam	C/z, P/x
+Erode	P/k, P/x
+Exile of the last Mughal	P/e, P/x
+Farhan	B/a, B/s
+Faridabad	C/z, P/x
+Fatehpur	P/k, P/x
+Fatehpur Sikri	P/b, P/k
+Finance Commission	P/x, P/z
+Firozpur	P/k, P/x
+First Battle of Panipat	P/e, P/x
+First elected communist government	P/e, P/x
+First linguistic state after a fast unto death	P/e, P/x
+First passenger train runs	P/e, P/x
+Forward Bloc	P/h, P/j, P/x
+GT	C/i, C/w, C/x
+Gaekwads of Baroda	P/j, P/t
+Gambhir	C/p, C/w
+Gandhi's assassination	P/e, P/x
+Gandhinagar	P/k, P/x
+Ganguly	C/p, C/w
+Gaya	P/k, P/x
+Ghadar Party is founded	P/e, P/x
+Ghaziabad	C/z, P/x
+Gill	C/p, C/w
+Goa	C/t, C/z, P/k, P/t
+Golconda	P/k, P/t
+Gopalganj	C/z, P/k, P/x
+Gorakhpur	C/z, P/k, P/x
+Great escape from house arrest	P/e, P/x
+Gujarat	C/t, C/w, P/k, P/t
+Gujarat Vidyapith	P/b, P/h
+Guna	P/k, P/x
+Guntur	C/z, P/x
+Gurbani	B/g, C/p
+Guru Dutt	B/a, B/d
+Guwahati	C/k, C/z, P/k, P/x
+Guzaarish	B/g, B/m
+Gwalior	C/k, C/v, P/k, P/x
+HAM	P/h, P/j
+HSRA	P/h, P/j
+Hajipur	P/k, P/x
+Hamari Adhuri Kahani	B/g, B/m
+Hanging of Bhagat Singh, Rajguru and Sukhdev	P/e, P/x
+Har Dil Jo Pyar Karega	B/g, B/m
+Hardik	C/p, C/w
+Harmanpreet	C/p, C/w
+Harrdy Sandhu	B/a, B/s
+Harshal	C/p, C/w
+Haryana	C/t, C/w, P/k, P/t
+Hassan	P/k, P/x
+Himachal Pradesh	C/t, C/w, P/k, P/t
+Hindu Mahasabha	P/h, P/j
+Holkars of Indore	P/j, P/t
+Hooda	C/p, P/l
+Howrah	C/z, P/k, P/x
+Hrithik	B/a, B/s
+Hum Hain Rahi Pyar Ke	B/g, B/m
+Hum Tum	B/g, B/m
+Hyderabad	C/k, C/t, C/w, C/z, P/k, P/x
+I Hate Luv Storys	B/g, B/m
+INA flag is raised on Indian soil	P/e, P/x
+INA trials	P/e, P/x
+INLD	P/h, P/j, P/x
+IUML	P/j, P/x
+Ibadat Khana is built	P/e, P/x
+Ila Arun	B/a, B/s
+Imtiaz Ali	B/a, B/d
+India	C/w, C/z
+Indian National Congress is founded	P/e, P/x
+Indian Ocean	B/c, B/s
+Indore	C/k, C/z, P/k, P/x
+Ishaqzaade	B/g, B/m
+JD(S)	P/h, P/j, P/x
+JD(U)	P/h, P/j, P/x
+JMM	P/h, P/j, P/x
+Jab Tak Hai Jaan	B/g, B/m
+Jagdishpur	P/k, P/t
+Jagjit Singh	B/c, B/s
+Jaipur	C/k, C/z, P/k, P/x
+Jalandhar	C/z, P/x
+Jallianwala Bagh massacre	P/e, P/x
+Jammu and Kashmir	C/t, P/k, P/t
+Jamnagar	C/z, P/x
+Jamshedpur	C/k, C/z, P/x
+Jan Suraaj	P/h, P/j, P/x
+Jana Gana Mana	P/b, P/z
+Jana Gana Mana is first sung	P/e, P/x
+Jana Sangh	P/h, P/j
+Jana Sena	P/h, P/j, P/x
+Janata Dal	P/h, P/j
+Jangipur	P/k, P/x
+Jhansi	P/t, P/x
+Jharkhand	C/t, P/k, P/t
+Jimmy	B/a, C/n
+Jodhpur	C/z, P/x
+Jordan	B/r, B/s
+KKR	C/i, C/w, C/x
+KL Rahul	C/p, C/w
+Kadapa	C/z, P/x
+Kaho Naa Pyaar Hai	B/g, B/m
+Kaif	C/p, C/w
+Kakinada	C/z, P/k, P/x
+Kakori train action	P/e, P/x
+Kalank	B/g, B/m
+Kalyan	C/z, P/x
+Kaminey	B/g, B/m
+Kamli	B/g, B/r
+Kanpur	C/k, C/z, P/k, P/x
+Kapil	C/p, C/w
+Karachi	C/k, C/v, P/k
+Karnal	C/z, P/x
+Karnataka	C/t, C/w, P/k, P/t
+Kartik	B/a, C/p
+Kerala	C/t, P/k, P/t
+Kerala Congress	P/h, P/x
+Kesari	B/m, P/b
+Khunti	P/k, P/x
+Killing of Afzal Khan	P/e, P/x
+Kishore	B/a, B/s
+Kishore Sahu	B/a, B/d
+Kochi	C/k, C/z
+Koi Mil Gaya	B/g, B/m
+Kol uprising	P/e, P/x
+Kolkata	C/k, C/z, P/k
+Kollam	C/z, P/x
+Komagata Maru voyage	P/e, P/x
+Kranti	B/m, C/p
+Krsna	B/c, B/s
+Krunal	C/p, C/w
+Kumble	C/p, C/w
+LJP	P/h, P/j, P/x
+LSG	C/i, C/x
+Lakshya	B/g, B/m
+Last stand at Gwalior	P/e, P/x
+Lok Dal	P/h, P/j
+Lokpal movement	P/e, P/x
+Lucknow	C/k, C/z, P/k, P/x
+Lucky Ali	B/a, B/s
+Ludhiana	C/z, P/x
+Luka Chuppi	B/g, B/m
+M Vijay	C/p, C/w
+M.M. Kreem	B/c, B/s
+MDMK	P/h, P/j, P/x
+MGP	P/h, P/j
+MI	C/i, C/w, C/x
+MI Women	C/i, C/w
+MNS	P/h, P/j, P/x
+Madhepura	P/k, P/x
+Madhya Pradesh	C/t, C/w, P/k, P/t
+Mahad Satyagraha	P/e, P/x
+Maharana Pratap	P/l, P/x
+Maharashtra	C/t, P/k, P/t
+Mahesh Manjrekar	B/a, B/d
+Main Hoon Na	B/g, B/m
+Main Khiladi Tu Anari	B/g, B/m
+Mainpuri	P/k, P/x
+Mandi	C/z, P/x
+Manish P	C/p, C/w
+Maratha navy	P/h, P/t
+Martyrdom of Guru Arjan	P/e, P/x
+Martyrdom of Guru Tegh Bahadur	P/e, P/x
+Medinipur	C/z, P/x
+Meerut	C/z, P/k, P/x
+Meet Bros	B/c, B/s
+Meghalaya	P/k, P/t
+Mili	B/m, B/r
+Mirpur	C/k, C/v
+Mithali	C/p, C/w
+Mithoon	B/c, B/s
+Mithun	B/a, C/p
+Mizo National Front	P/h, P/j, P/x
+Mizoram	P/k, P/t
+Mohali	C/k, C/z
+Mohit S	C/p, C/w
+Moradabad	C/z, P/x
+Motilal	B/a, P/l
+Mujhse Shaadi Karogi	B/g, B/m
+Mumbai	C/k, C/t, C/w, C/z, P/k
+Murshidabad	P/k, P/x
+Muslim League is founded	P/e, P/x
+Muzaffarpur	P/k, P/x
+Mysore	P/t, P/x
+NCP	P/h, P/j, P/x
+NDPP	P/j, P/x
+NPP	P/h, P/j
+Nadiad	C/z, P/k
+Nagaland	P/k, P/t
+Nagaur	C/z, P/x
+Nagina	B/m, P/x
+Nagpur	C/k, C/z, P/k, P/x
+Nalanda	P/k, P/x
+Nandyal	P/k, P/x
+Nashik	C/z, P/k, P/x
+National Conference	P/h, P/j, P/x
+Nawabs of Awadh	P/j, P/t
+Nawabs of Bengal	P/j, P/t
+Naxalbari uprising	P/e, P/x
+Night raid on Shaista Khan	P/e, P/x
+Odisha	C/t, P/k, P/t
+Ojha	C/p, C/w
+Om Shanti Om	B/g, B/m
+Omkara	B/g, B/m
+Operation Blue Star	P/e, P/x
+Operation Shakti nuclear tests	P/e, P/x
+Oye Lucky Lucky Oye	B/g, B/m
+PBKS	C/i, C/w, C/x
+PC	B/a, B/s
+PDP	P/h, P/j, P/x
+PK	B/m, P/n
+PMK	P/h, P/j, P/x
+Paika Rebellion	P/e, P/x
+Pakistan	C/w, P/k
+Palghar	C/z, P/x
+Patiala	C/z, P/x
+Patidar	C/p, C/w
+Patna	C/k, C/z, P/k
+Patna Sahib	P/k, P/x
+Phir Bhi Dil Hai Hindustani	B/g, B/m
+Phulpur	P/k, P/x
+Piku	B/g, B/m
+Piyush Mishra	B/a, B/c, B/s
+Poona Pact	P/e, P/x
+Porbandar	C/z, P/k, P/x
+Prabhu Deva	B/a, B/d
+Praja Socialist Party	P/h, P/j
+Prasidh	C/p, C/w
+Prayagraj	C/z, P/k
+Prem Ratan Dhan Payo	B/g, B/m
+Prince	B/m, C/n
+Pune	C/k, C/z, P/k, P/x
+Punjab	C/t, C/w, C/z, P/k, P/t
+Purna Swaraj resolution	P/e, P/x
+Purnia	C/z, P/x
+Quit India movement	P/e, P/x
+R.D. Burman	B/c, B/s
+RCB	C/i, C/w, C/x
+RCB Women	C/i, C/w
+RJD	P/h, P/j, P/x
+RLD	P/h, P/j, P/x
+RP Singh	C/p, C/w
+RPS	C/i, C/w
+RR	C/i, C/w, C/x
+RSP	P/j, P/x
+RSS is founded	P/e, P/x
+Raazi	B/g, B/m
+Rae Bareli	C/z, P/k, P/x
+Raghubir Yadav	B/a, B/s
+Rahul Khanna	B/a, B/r
+Raigad	P/k, P/x
+Railways	C/t, C/w
+Raina	C/p, C/w
+Raipur	P/k, P/x
+Raj Kapoor	B/a, B/d
+Rajasthan	C/t, C/w, P/k, P/t
+Rajat Kapoor	B/a, B/d
+Rajkot	C/k, C/z, P/x
+Rakesh Roshan	B/a, B/d
+Ram Jaane	B/g, B/m
+Ram Sampath	B/c, B/s
+Ramakrishna Mission is founded	P/e, P/x
+Rampa rebellion	P/e, P/x
+Ranchi	C/k, C/z, P/k, P/x
+Rang De Basanti	B/g, B/m
+Ranveer	B/a, B/s
+Revolt of 1857 begins	P/e, P/x
+Rising at Barrackpore	P/e, P/x
+Rising at Jagdishpur	P/e, P/x
+Rock On	B/g, B/m
+Rohit	C/p, C/w
+Rohtak	C/z, P/x
+Royal Indian Navy mutiny	P/e, P/x
+Ruturaj	C/p, C/w
+S.D. Burman	B/c, B/s
+SKY	C/p, C/w
+SP	P/h, P/j
+SRH	C/i, C/w, C/x
+SRK	B/a, B/s
+Saathiya	B/g, B/m
+Saawariya	B/g, B/m
+Sabarmati Ashram	P/b, P/h
+Sachin	B/a, C/p, C/w
+Sadhana	B/a, P/b
+Safar	B/g, B/m
+Sai Sudharsan	C/p, C/w
+Saif	B/a, B/s
+Salaam Namaste	B/g, B/m
+Salem	C/z, P/x
+Salman	B/a, B/s
+Sam Bahadur	B/m, P/n
+Sam Manekshaw	B/r, P/l
+Samastipur	C/z, P/k, P/x
+Samata Party	P/h, P/j
+Sandhya	B/a, B/r, C/p, P/b
+Sangli	C/z, P/x
+Sanjay Leela Bhansali	B/c, B/d
+Sanju	B/a, B/m
+Santhal Hul	P/e, P/x
+Saran	P/k, P/x
+Sasaram	C/z, P/k, P/x
+Satish Kaushik	B/a, B/d
+Satyam Shivam Sundaram	B/g, B/m
+Satyameva Jayate	B/m, P/z
+Satyashodhak Samaj is founded	P/e, P/x
+Saurashtra	C/t, C/w
+Scheduled Castes Federation	P/h, P/j
+Scindias of Gwalior	P/j, P/t
+Secunderabad	C/z, P/x
+Senapati	C/p, P/n
+Serampore	P/k, P/x
+Sevagram Ashram	P/b, P/h
+Shaan	B/m, B/s
+Shahdol	C/z, P/x
+Shahid	B/a, B/m
+Shami	C/p, C/w
+Shantanu Moitra	B/c, B/s
+Sharman	B/a, B/s
+Shashwat Sachdev	B/c, B/s
+Shastri	C/p, P/l
+Shaw	C/p, C/w
+Shillong	P/k, P/x
+Shimla	C/z, P/k, P/x
+Shiv Sena	P/h, P/j, P/x
+Shraddha	B/a, B/s
+Shreyas	C/p, C/w
+Sidhu	C/p, P/l
+Sikkim	P/k, P/t
+Sikkim Democratic Front	P/h, P/j, P/x
+Sikkim Krantikari Morcha	P/j, P/x
+Simmba	B/m, B/r
+Simon Commission protest and lathi charge	P/e, P/x
+Simran	B/a, B/r
+Singham	B/g, B/m
+Sirsa	C/z, P/x
+Sivaganga	P/t, P/x
+Siwan	P/k, P/x
+Six years in Mandalay jail begin	P/e, P/x
+Smiling Buddha nuclear test	P/e, P/x
+Sneha Khanwalkar	B/c, B/s
+Solapur	C/z, P/x
+South Africa	C/w, C/z
+Sri Lanka	C/w, C/z
+Sridevi	B/a, B/s
+Sultan	B/g, B/m
+Sunil Dutt	B/a, B/d
+Sunny	B/a, C/n
+Surat	P/k, P/l, P/x
+Sushma	C/p, P/l
+Swaraj Party	P/h, P/j
+Swatantra Party	P/h, P/j
+TDP	P/h, P/j, P/x
+TMC	P/h, P/j
+TVK	P/h, P/j
+Taare Zameen Par	B/g, B/m
+Taj Mahal	B/m, P/b
+Tamil Nadu	C/t, C/w, P/k, P/t
+Telangana	P/k, P/t
+Tere Ishk Mein	B/g, B/m
+Thiruvananthapuram	C/k, C/z, P/k, P/x
+Tiger	B/a, P/z
+Tigmanshu Dhulia	B/a, B/d
+Tilak	C/p, P/l
+Tinnu Anand	B/a, B/d
+Tirunelveli	C/z, P/x
+Travancore	P/k, P/t
+Tripura	C/t, P/k, P/t
+Udaipur	P/k, P/x
+Udham Singh	B/r, P/l
+Ujjain	C/z, P/x
+Unionist Party	P/h, P/j
+Unmukt	C/p, C/w
+Uthappa	C/p, C/w
+Uttar Pradesh	C/t, C/w, P/k, P/t
+Uttarakhand	C/t, P/k, P/t
+V. Shantaram	B/a, B/d
+Vadodara	C/z, P/x
+Vaibhav S	C/p, C/w
+Vaikom Satyagraha	P/e, P/x
+Vande Mataram	P/b, P/z
+Varanasi	P/k, P/x
+Vasundhara Das	B/a, B/s
+Vellore Mutiny	P/e, P/x
+Venkat	C/p, C/w
+Vidarbha	C/t, C/w
+Vidisha	P/k, P/x
+Vijay Anand	B/a, B/d
+Virat	C/p, C/w
+Virudhunagar	P/k, P/x
+Visakhapatnam	C/k, C/z, P/x
+Vishal Bhardwaj	B/c, B/d, B/s
+Wake Up Sid	B/g, B/m
+Wayanad	C/z, P/k, P/x
+West Bengal	P/k, P/t
+West Indies	C/w, C/z
+YSRCP	P/h, P/j, P/x
+Yusuf	C/p, C/w
+Zoram People's Movement	P/j, P/x

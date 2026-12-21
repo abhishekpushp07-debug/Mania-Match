@@ -1,0 +1,5 @@
+3 docs/determinism.md
+     1	- Replays use the same level, seed, rules and moves to reproduce a player’s board and score.
+     2	- Bug reports with those inputs let a developer repeat the exact turn that went wrong.
+     3	- Fair leaderboards require the same starting challenge and scoring rules for everyone competing on a seed.
+0524029a2d7382a80cc80899c1ca5473673f5e00dcde1935029faf8d66c7784a  docs/determinism.md

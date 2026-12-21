@@ -1,0 +1,33 @@
+{
+  "name": "mania-match",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "core",
+    "app",
+    "cloud"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.base.json",
+    "start": "npm --prefix rebuild start",
+    "test": "npm test --workspaces --if-present && npm --prefix rebuild test",
+    "check": "npm run test --workspaces --if-present && npm --prefix rebuild run check",
+    "lint": "eslint --max-warnings 0 .",
+    "format:check": "prettier --check \"{core,app,cloud,tools}/**/*.ts\"",
+    "build": "npm run typecheck"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/node": "24.19.5",
+    "eslint": "10.17.0",
+    "eslint-import-resolver-typescript": "4.4.4",
+    "eslint-plugin-import-x": "4.20.4",
+    "globals": "16.5.0",
+    "prettier": "3.8.1",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.57.1"
+  }
+}

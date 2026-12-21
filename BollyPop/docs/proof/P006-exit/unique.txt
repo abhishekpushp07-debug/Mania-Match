@@ -1,0 +1,5 @@
+Mon Dec 21 09:27:52 UTC 2026
+node tools/verify-shapes.mjs
+PASS canonical declarations across core, app and cloud: Tile, Cell, Mode, Level, State, GameEvent
+PASS configured compiler check with zero diagnostics
+Exit 0

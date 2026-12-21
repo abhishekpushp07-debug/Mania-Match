@@ -1,0 +1,144 @@
+
+> test
+> npm test --workspaces --if-present && npm --prefix rebuild test
+
+
+> @mania-match/core@0.1.0 test
+> node --test --test-isolation=none --import=./index.ts --experimental-test-coverage --test-coverage-include="src/**/*.ts" --test-coverage-lines=90
+
+✔ Two tiles for the same movie still match after moving (1.102445ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 73.940422
+ℹ start of coverage report
+ℹ ----------------------------------------------------------
+ℹ file      | line % | branch % | funcs % | uncovered lines
+ℹ ----------------------------------------------------------
+ℹ src       |        |          |         |
+ℹ  key.ts   | 100.00 |   100.00 |  100.00 |
+ℹ ----------------------------------------------------------
+ℹ all files | 100.00 |   100.00 |  100.00 |
+ℹ ----------------------------------------------------------
+ℹ end of coverage report
+
+> mania-match-playtest@0.6.0 test
+> node --test test/*.test.mjs
+
+✔ grouped writes preserve order, commit before acknowledging and drain on shutdown (34.267942ms)
+✔ a failed write rolls back its group and the next request can retry (18.273801ms)
+✔ one step, long slides, edge resistance, diagonal intent and short fast flicks are unambiguous (2.012244ms)
+✔ a long drag stops at the first colour collision instead of skipping the match (0.941546ms)
+✔ an open lane costs one move at any length, stops before a blocker and cannot cross it (0.506802ms)
+✔ the starting board has a fixed center and a reproducible shuffle across releases (4.607642ms)
+✔ all 3,000 mode and level seeds give distinct arrangements of the same cards (50.916332ms)
+✔ snapshots do not mutate the input or earlier states (0.876197ms)
+✔ every possible first link clears whole pairs, with the touched cards first (14.314598ms)
+✔ a saved mixed round still replays with the same free cards and score (0.346684ms)
+✔ all possible sequences of correct and incorrect choices replay exactly (13.605519ms)
+✔ a last-life mistake loses even if the final remaining pairs clear (0.703351ms)
+✔ replay rejects malformed, illegal and post-victory moves (1.204042ms)
+✔ levels require a known mode, a valid number and twelve unambiguous pairs (0.720897ms)
+✔ all three-stack splits of 3–6 labels require the last stack, wherever the answer sits (14.717625ms)
+✔ a real lost life shortens a packed family and the next clear counts surviving labels only (7.76918ms)
+✔ seeded cascades and power pulls account for every original label before each clear (120.35037ms)
+✔ fresh gaps reserve whole families and both tutorial slides stay open (16.585105ms)
+✔ preview clips to the last reachable gap while invalid inputs cost nothing (0.980061ms)
+✔ one move crosses several empty squares, stopping at the first same-colour contact (2.497217ms)
+✔ whole-board swipes preserve lane order and never rotate blocked rows (1.496125ms)
+✔ a packed SRK still needs Darr, and Monsoon only makes clear-path slides (1.395626ms)
+✔ twenty unproductive moves lose a life without relocating survivors or stranding clues (3.197935ms)
+✔ clear and life-loss refills follow the same allowance at every difficulty (9.296651ms)
+✔ all 3,000 seeded games have progressive spacing, complete families and full-life hint solutions (3869.662553ms)
+✔ hints recover from seeded manual detours and power paths never cross another tile (59.124102ms)
+✔ bollywood opens with short labels and recognizable pairs close together (2.18196ms)
+✔ bollywood has 1000 distinct, deterministic, playable boards (134.946109ms)
+✔ cricket opens with short labels and recognizable pairs close together (0.241458ms)
+✔ cricket has 1000 distinct, deterministic, playable boards (87.862434ms)
+✔ history opens with short labels and recognizable pairs close together (0.226565ms)
+✔ history has 1000 distinct, deterministic, playable boards (68.961821ms)
+✔ level lookup rejects unsupported modes and level numbers (0.839242ms)
+✔ every topic uses 228 pairs with no duplicates across the catalog, even in reverse (42.351223ms)
+✔ openers teach pairs, the six-card film family, and song credits (6.387295ms)
+✔ opening facts describe each match in clue order (0.657373ms)
+✔ bollywood has 1000 distinct, source-traced, playable layouts (445.219243ms)
+✔ cricket has 1000 distinct, source-traced, playable layouts (285.039759ms)
+✔ politics has 1000 distinct, source-traced, playable layouts (581.933192ms)
+✔ every published source reference resolves to the supplied CSV (72.495186ms)
+✔ lookup validates input and protects cached groups from mutation (3.548263ms)
+✔ Lagaan and Aamir teach the pair, then Darr joins all four other films and SRK (5.778805ms)
+✔ first two hints are stable across tutorial seeds and always leave a power to try (142.264743ms)
+✔ five joined films wait for their actor, with turns allowed in the final shape (1.930177ms)
+✔ only orthogonal neighbours trade or move into gaps, including across different colours and roles (1.480492ms)
+✔ a partial burst refills moves once, and relocating its survivor cannot repeat the award (2.438239ms)
+✔ full swipes rotate exactly one cell in each direction before checking connectivity (2.335257ms)
+✔ partial swipes compress in order, detect a cross-lane clear and ignore unchanged boards (1.66184ms)
+✔ simultaneous groups clear before gravity, then cascades repeat until the board is stable (2.041302ms)
+✔ four, five and six connected tiles earn one, two or three physical pulls (8.034799ms)
+✔ a stronger power is kept, physical attraction never duplicates displaced tiles or refills itself (6.650605ms)
+✔ seed replay, selected-colour hints and global hints solve dense and sparse boards without a miss (227.51798ms)
+✔ invalid actions preserve the input state, invalid decks and seeds are rejected (1.903368ms)
+✔ touching SRK and DDLJ bursts their cluster immediately, then Darr completes a six-tile Monsoon (1.154799ms)
+✔ two clues merge without the answer, keep their labels and remain movable (0.463676ms)
+✔ two disjoint contacts merge on a swipe and their survivors trigger a full Wave after gravity (0.831531ms)
+✔ sliding an existing edge intact is quiet until its tiles are deliberately swapped (1.191243ms)
+✔ a miss clears a whole pair and trio in the moved colours for zero points (8.16713ms)
+✔ relief keeps answers with a clue when no whole colours total five (1.694108ms)
+✔ on a board of pairs relief stops at four, even when that finishes the level (1.348686ms)
+✔ a swipe miss clears only five, even when gravity would complete another pair (2.350149ms)
+✔ reversible swaps on a fresh board can exhaust all five lives (6.837492ms)
+✔ relief preserves packed clues on surviving colours and allows their full blast later (4.614331ms)
+✔ relief never leaves a completed answer and clue together without a legal hint (170.861339ms)
+✔ the server replays colour swipes and neighbour swaps, ignores claimed points and keeps the best once per topic (33.263345ms)
+✔ malformed, incomplete, trailing or no-op moves never reach storage (175.994949ms)
+✔ a power must be earned before it can trigger a replayable chain (2.895166ms)
+✔ V4 wins and a V4 save continued under contact rules replay exactly on the server (9.646651ms)
+✔ format 3 rejects blocked slides and replay mixing and verifies a long-slide win (10.590597ms)
+✔ gravity keeps each ID in its column, packs from the bottom and skips the star (2.956657ms)
+✔ arrows follow the visible slots and skip the star, empty rows and gaps (0.535713ms)
+✔ only live opposite sides can be dropped together, in either order (0.623052ms)
+✔ hints follow the selection, survive misses and replay using only the original IDs (6.093591ms)
+✔ cold and reused boards agree with engine replay across all 3,000 levels (676.989972ms)
+✔ illegal and incomplete replays leave a cached board usable and never write results (0.743661ms)
+✔ serves health, static content, and service-worker metadata (68.470007ms)
+✔ serves versioned assets without exposing files outside the public directory (26.523994ms)
+✔ replays moves and stores only the best win through restarts (66.626219ms)
+✔ rejects invalid, incomplete, and oversized submissions (27.431607ms)
+✔ Lambda accepts API Gateway HTTP events with the local API contract (1.669131ms)
+✔ DynamoDB uses an atomic conditional write and returns the existing best on duplicates (2.576614ms)
+✔ audits the exact persisted wins in player order (17.636098ms)
+✔ rejects missing, additional, and incorrect SQLite results (61.566158ms)
+✔ sessions retain independent board progress and start a new round after a win (9.772857ms)
+✔ twelve sweeps produce one perfectly scored replay accepted by the result handler per session (29.447542ms)
+✔ the first 3,000 sessions cover every mode and level with varied turn orders on repeated boards (283.456891ms)
+✔ session transport reuses a bounded socket pool and drains active requests on failure (91.134174ms)
+✔ local session run keeps all players, checks each HTTP response and reopens the database (413.589771ms)
+✔ session runner rejects an invalid population, duration or external destination (497.899832ms)
+✔ audio waits for activation, keeps the first action, and silences active or pending cues when muted (5.53897ms)
+✔ boundary ticks rise with each reachable step and rapid input is rate-limited (0.915124ms)
+✔ start, blocked and fall cues are short and a six-tile blast has a second lift without clipping (16.546664ms)
+✔ a win queued offline survives reload and is sent when the browser comes online (46.971093ms)
+✔ a reloaded page automatically sends a pending win when already online (1.247657ms)
+✔ network errors, timeouts, throttling and server errors retry with backoff (2.72943ms)
+✔ clients reconnecting together stagger their offline uploads (1.0275ms)
+✔ a common Retry-After date gives different clients different retry times (2.054281ms)
+✔ a cooldown from Retry-After over five minutes survives into another tab (1.559349ms)
+✔ repeated rate limiting preserves the win and pauses uploads after a reload (1.484648ms)
+✔ a retry in progress survives reload without sending immediately (0.951198ms)
+✔ permanent client errors and exhausted retries leave the queue (1.448404ms)
+✔ the queue caps persisted wins and snapshots the replay while waiting (4.666808ms)
+✔ wins can still be sent without browser storage (1.246886ms)
+✔ the standalone file export skips all result submissions (1.214438ms)
+✔ Match preserves the seed and version across retries without conflating distinct boards (1.618166ms)
+ℹ tests 105
+ℹ suites 0
+ℹ pass 105
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4223.833235

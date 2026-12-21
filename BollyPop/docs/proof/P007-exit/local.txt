@@ -1,0 +1,19 @@
+Mon Dec 21 09:32:46 UTC 2026
+v24.22.3
+dfb281c94e6489dd06c930eefec6fb3d3b2fccea2961921477665ef67d44d2c0  core/test/seed-42.json
+Temporary copy with the generator increment changed by one
+✖ Replaying seed 42 matches the 1,000 saved draws exactly (238.153871ms)
+ℹ fail 1
+✖ Replaying seed 42 matches the 1,000 saved draws exactly (238.153871ms)
+Restored original generator
+✔ Replaying seed 42 matches the 1,000 saved draws exactly (2.309684ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 136.409536
+Duktape 20700 executed the ES5 output of core/src/rng.ts and matched all 1,000 exact numerators.
+The original and second engine both ran on this Linux host.

@@ -1,0 +1,48 @@
+$ sha256sum data/matches.json data/levels.json
+1fec5c504418f58b8a5d5ab6a9db196f13acd92159fef07c13e1e6a5886192e3  data/matches.json
+80d2f1a2778c5f0b656a6993c49a89301e44755fa9d2b46393c5588e23749987  data/levels.json
+Exit 0
+$ node tools/check-data.ts data
+Both files use UTF-8 without a byte-order mark
+B 12581
+B1 Film > Star 3159
+B2 Film > Director 714
+B3 Film > Music director 635
+B4 Film > Year 714
+B5 Song > Film 1866
+B6 Song > Singer 3050
+B7 Song > Music director 1695
+B8 Dialogue > Film 79
+B9 Dialogue > Star 79
+B10 Character > Film 295
+B11 Character > Star 295
+C 5172
+C1 Player > State team 557
+C2 Player > Role 1359
+C3 Player > IPL team 1543
+C4 Nickname > Player 72
+C5 Feat > Player 169
+C6 Moment > Hero 79
+C7 Event > Year 410
+C8 Event > Venue 121
+C9 Season > Winner 265
+C10 Ground > City 54
+C11 Number > Player 66
+C12 Cricket fact > Answer 477
+P 5331
+P1 Statement > Person 135
+P2 Title > Person 143
+P3 Work > Author 265
+P4 Organisation > Founder 148
+P5 Event > Year 778
+P6 Event > Leader 328
+P7 Thing > Place 956
+P8 Leader > State 647
+P9 Leader > Party 1431
+P10 Office or first > Person 194
+P11 Party > Symbol 47
+P12 Civics > Answer 259
+0 duplicate ids
+0 duplicate pairs
+23084 matches 3000 levels 0 problems
+Exit 0

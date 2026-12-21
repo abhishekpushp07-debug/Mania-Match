@@ -1,0 +1,160 @@
+{
+  "runtime": "v24.22.3",
+  "campaigns": [
+    {
+      "topic": "bollywood",
+      "solvedAndReplayed": 1000,
+      "distinctLayouts": 1000,
+      "distinctLabelSets": 1000,
+      "bands": [
+        {
+          "from": 1,
+          "to": 250,
+          "fewestGaps": 5,
+          "mostGaps": 5,
+          "meanTurns": 13.252
+        },
+        {
+          "from": 251,
+          "to": 500,
+          "fewestGaps": 4,
+          "mostGaps": 5,
+          "meanTurns": 15.656
+        },
+        {
+          "from": 501,
+          "to": 750,
+          "fewestGaps": 3,
+          "mostGaps": 4,
+          "meanTurns": 16.9
+        },
+        {
+          "from": 751,
+          "to": 1000,
+          "fewestGaps": 2,
+          "mostGaps": 2,
+          "meanTurns": 19.604
+        }
+      ],
+      "minTurns": 5,
+      "maxTurns": 29,
+      "clearsBySize": {
+        "2": 4007,
+        "3": 1277,
+        "4": 837,
+        "5": 623,
+        "6": 504
+      },
+      "mergesBySize": {
+        "2": 3927,
+        "3": 1587,
+        "4": 701,
+        "5": 251
+      }
+    },
+    {
+      "topic": "cricket",
+      "solvedAndReplayed": 1000,
+      "distinctLayouts": 1000,
+      "distinctLabelSets": 1000,
+      "bands": [
+        {
+          "from": 1,
+          "to": 250,
+          "fewestGaps": 5,
+          "mostGaps": 6,
+          "meanTurns": 13.292
+        },
+        {
+          "from": 251,
+          "to": 500,
+          "fewestGaps": 4,
+          "mostGaps": 5,
+          "meanTurns": 15.324
+        },
+        {
+          "from": 501,
+          "to": 750,
+          "fewestGaps": 3,
+          "mostGaps": 4,
+          "meanTurns": 16.928
+        },
+        {
+          "from": 751,
+          "to": 1000,
+          "fewestGaps": 2,
+          "mostGaps": 2,
+          "meanTurns": 19.568
+        }
+      ],
+      "minTurns": 5,
+      "maxTurns": 30,
+      "clearsBySize": {
+        "2": 3998,
+        "3": 1280,
+        "4": 839,
+        "5": 627,
+        "6": 501
+      },
+      "mergesBySize": {
+        "2": 3926,
+        "3": 1597,
+        "4": 711,
+        "5": 267
+      }
+    },
+    {
+      "topic": "politics",
+      "solvedAndReplayed": 1000,
+      "distinctLayouts": 1000,
+      "distinctLabelSets": 1000,
+      "bands": [
+        {
+          "from": 1,
+          "to": 250,
+          "fewestGaps": 5,
+          "mostGaps": 6,
+          "meanTurns": 13.332
+        },
+        {
+          "from": 251,
+          "to": 500,
+          "fewestGaps": 4,
+          "mostGaps": 5,
+          "meanTurns": 15.388
+        },
+        {
+          "from": 501,
+          "to": 750,
+          "fewestGaps": 3,
+          "mostGaps": 4,
+          "meanTurns": 16.796
+        },
+        {
+          "from": 751,
+          "to": 1000,
+          "fewestGaps": 2,
+          "mostGaps": 2,
+          "meanTurns": 19.908
+        }
+      ],
+      "minTurns": 5,
+      "maxTurns": 32,
+      "clearsBySize": {
+        "2": 3998,
+        "3": 1280,
+        "4": 839,
+        "5": 627,
+        "6": 501
+      },
+      "mergesBySize": {
+        "2": 3943,
+        "3": 1613,
+        "4": 727,
+        "5": 256
+      }
+    }
+  ],
+  "method": "One seed per level, 1 to 3000, visible hints on the actual campaign layouts. No starting contacts outside the tutorial. Every merge and clear independently checked for side connectivity and preservation of original labels. Every hint checked for a straight, unobstructed path to a gap. Each win replayed from the original seed.",
+  "scope": "Playtest boards adapted from the supplied printed facts. No human review, phone play or original Game Kit level claims."
+}

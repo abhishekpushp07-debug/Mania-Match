@@ -1,0 +1,39 @@
+Mania Match 0.9.0 build 10
+Local automated checks
+ℹ tests 56
+ℹ pass 56
+ℹ fail 0
+ℹ tests 121
+ℹ pass 121
+ℹ fail 0
+Ran 9 tests in 1.444s
+OK
+320x568 glass theme, 25 cells, reduced and full motion passed
+390x844 glass theme, 25 cells, reduced and full motion passed
+1366x768 glass theme, 25 cells, reduced and full motion passed
+Idle, hint start, panels, page hide, per-topic saves, reload, extra time, timeout and replay passed.
+Timed last moves passed at 59.999, 60, 69.999, 70, 79.999, 80 and 90 seconds. Old wins retained.
+Idle, hint start, panels, page hide, per-topic saves, reload, extra time, timeout and replay passed.
+Timed last moves passed at 59.999, 60, 69.999, 70, 79.999, 80 and 90 seconds. Old wins retained.
+Archived 280-move win survived offline reload and synced 1,490 points and three stars once.
+Chromium passed. Blocked swaps, slides, stacks, live cascades, trivia, legacy progress, level 1000, and offline score replay.
+APK asset passed in Chromium. Moves into gaps, blasts, saved trivia, full victory, all topics and zero external requests.
+Mania Match portable: Chromium offline after open, nine touch moves, victory saved, no WebSocket or external requests.
+Pop Rally portable: Chromium offline after open, Merge double and Rush catch, no WebSocket or external requests.
+Verified in.maniamatch.playtest (min 26, target 35), no permissions, aligned resources, identical offline game.
+Verified unsigned com.abhishekpushp.maniamatch 0.9.0 (10), min SDK 26, target SDK 36, identical offline HTML.
+Verified the universal test APK manifest, resources, launcher, and offline HTML.
+Verified the universal test APK against the existing debug certificate.
+OK (10 tests)
+isolated HTTP passed live mouse drag and move to a gap.
+isolated HTTP passed touch moves, trivia, and victory with no score upload.
+Chromium blocked file navigation by administrator policy. Skipped file://.
+jar signed.
+jar verified.
+subject=CN=Mania Match Upload
+sha256 Fingerprint=96:33:38:C4:B9:22:00:10:9E:68:D2:E8:38:38:4F:85:F5:53:98:31:EE:B3:25:EE:E2:31:B5:9D:C9:48:7A:97
+Developer machine only. No device installs or live production tests.
+f91d39880cefa1f3d32825ee5394f71074c006d9f874cd467364bb93c5de1865  Mania-Match-v9.apk
+0b456421c0e20e553f6753f3588f41ff09edc74d618a1d8de450a2f965c20b94  Mania-Match-v9.html
+35536ccdc2a1705f0f30e6450eb533ab53b61ece0fc3b3d57e8a9188d8fa67a4  Mania-Match-v9-upload.aab
+9a56f9c03e4b9ebb2596dd8347bdff870cc2ef0b41d250f9b63d9bdc1d507291  Mania-Match-v9-iOS-Xcode.zip

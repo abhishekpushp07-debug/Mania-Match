@@ -1,0 +1,15 @@
+{
+  "runtime": "v24.22.3",
+  "scope": "Loopback HTTP and temporary SQLite",
+  "players": 3000,
+  "concurrency": 64,
+  "requests": 3000,
+  "seconds": 2.06,
+  "winsPerSecond": 1459.12,
+  "latencyMs": {
+    "p50": 32.6,
+    "p95": 73.4,
+    "p99": 382.18
+  },
+  "verifiedRows": 3000
+}

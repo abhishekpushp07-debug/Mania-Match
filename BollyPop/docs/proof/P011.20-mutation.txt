@@ -1,0 +1,24 @@
+An isolated change to starting charge from zero to one must invalidate every handwritten answer.
+node --test core/test/build.test.ts
+✖ Both labels keep punctuation after the first colon (3.074826ms)
+✖ A title song and its film have the same text but different keys (1.931288ms)
+✖ Interleaved film credits keep separate roots and first-seen ids (1.606195ms)
+✖ A film listed before its songs needs all three songs (0.41769ms)
+✖ Two films listed before their shared actor each own a song (0.301828ms)
+ℹ fail 5
+✖ failing tests:
+✖ Both labels keep punctuation after the first colon (3.074826ms)
+After restoring the original module
+✔ Both labels keep punctuation after the first colon (1.582209ms)
+✔ A title song and its film have the same text but different keys (0.300907ms)
+✔ Interleaved film credits keep separate roots and first-seen ids (0.235139ms)
+✔ A film listed before its songs needs all three songs (0.263912ms)
+✔ Two films listed before their shared actor each own a song (0.163432ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 123.115939

@@ -1,0 +1,17 @@
+A write to the input moves field must fail even if the game would otherwise start.
+node --test core/test/newgame.test.ts
+✖ newGame leaves the level and every input pair untouched (1.060823ms)
+ℹ fail 1
+✖ failing tests:
+✖ newGame leaves the level and every input pair untouched (1.060823ms)
+  TypeError [Error]: Cannot assign to read only property 'moves' of object '#<Object>'
+After restoring the original module
+✔ newGame leaves the level and every input pair untouched (2.54855ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 139.08982

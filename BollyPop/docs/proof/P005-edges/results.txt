@@ -1,0 +1,10 @@
+Mon Dec 21 09:14:02 UTC 2026
+Remove the key comparison, leaving the function callable.
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+Use the current calendar day in a core test.
+  1:24  error  Unexpected use of 'Date'  no-restricted-globals
+Inject a test that stalls for seven seconds.
+Core tests took 5023.65 ms
+Core tests exceeded the 5000 ms limit.
+Core tests took 489.98 ms
+All three failures detected. Restored suite passed.

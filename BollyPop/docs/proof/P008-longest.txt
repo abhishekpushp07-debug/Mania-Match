@@ -1,0 +1,65 @@
+Bollywood · 20 longest distinct labels · count, example ID, text
+ 55  B-07094  Hum jahan khade hote hain, line wahin se shuru hoti hai
+ 54  B-07103  Mujhpar ek ehsaan karna ki mujhpar koi ehsaan na karna
+ 53  B-05079  Hindustan zindabad tha, zindabad hai, zindabad rahega
+ 53  B-05016  Thappad se darr nahin lagta sahab, pyaar se lagta hai
+ 52  B-05113  Shikar toh sab karte hain, Tiger se behtar koi nahin
+ 51  B-05027  Dosti ka ek usool hai madam: no sorry, no thank you
+ 50  B-04995  Babumoshai, zindagi badi honi chahiye, lambi nahin
+ 50  B-05030  Kaun hai woh jisne dobara mudke mujhe nahin dekha?
+ 50  B-05065  Yeh police station hai, tumhare baap ka ghar nahin
+ 48  B-04992  Bade bade deshon mein aisi chhoti chhoti baatein
+ 48  B-02323  Dekha Hai Pehli Baar Saajan Ki Aankhon Mein Pyar
+ 48  B-04396  Zindagi Ke Safar Mein Guzar Jaate Hain Jo Makaam
+ 47  B-04443  Aap Ki Aankhon Mein Kuch Mehke Hue Se Raaz Hain
+ 47  B-04447  Ankhiyon Ke Jharokhon Se Maine Dekha Jo Sanware
+ 47  B-05087  Bete ko haath lagane se pehle, baap se baat kar
+ 47  B-02576  Dekho Dekho Jaanam Hum Dil Apna Tere Liye Laaye
+ 47  B-04495  Har Kisi Ko Nahin Milta Yahan Pyar Zindagi Mein
+ 47  B-04348  Nafrat Karne Walon Ke Seene Mein Pyar Bhar Doon
+ 46  B-04491  Dil Diya Hai Jaan Bhi Denge Ae Watan Tere Liye
+ 46  B-04343  Humne Dekhi Hai Un Aankhon Ki Mehakti Khushboo
+
+Cricket · 20 longest distinct labels · count, example ID, text
+ 65  C-03585  First Indian fast bowler from Jammu and Kashmir to play for India
+ 64  C-01946  Johannesburg 2006: 5 for 40 in India's first win in South Africa
+ 62  C-01764  The keeper removes the bails with the batter out of the crease
+ 61  C-01969  Visakhapatnam 2019: twin hundreds in his first Test as opener
+ 60  C-02091  Ground with the highest altitude in India for internationals
+ 60  C-01961  Melbourne 2020: hundred as stand-in captain after 36 all out
+ 57  C-01995  Kolkata 2023: five sixes in the last over against Gujarat
+ 57  C-01965  Southampton 2019: last-over hat-trick against Afghanistan
+ 56  C-03590  First cricketer from Jammu and Kashmir to play for India
+ 56  C-01765  The stumps are broken before the batter makes the crease
+ 54  C-01983  Bangalore 1987: 96 on a turning pitch in his last Test
+ 54  C-01336  Fastest T20 International fifty by an Indian, 12 balls
+ 54  C-01290  India beat Pakistan in the New York T20 World Cup game
+ 54  C-01989  Johannesburg 2007: 3 for 16 in the T20 World Cup final
+ 54  C-01975  Lord's 1990: four sixes in a row to save the follow-on
+ 53  C-01897  Birmingham 2013: 2 for 24 and 33 not out in the final
+ 53  C-01884  NatWest final 2002: shirt waved on the Lord's balcony
+ 53  C-01994  Navi Mumbai 2025: 127 not out in the semi-final chase
+ 53  C-01874  Sharjah 1998: back-to-back hundreds against Australia
+ 52  C-01405  First Indian to take a five-for in all three formats
+
+Politics and History · 20 longest distinct labels · count, example ID, text
+ 69  P-02490  Constitution is not a mere lawyers' document, it is a vehicle of life
+ 66  P-04455  Chief Election Commissioner who made the ID card and the code bite
+ 66  P-01702  Every blow on my body will be a nail in the coffin of British rule
+ 66  P-02549  I measure the progress of a community by the progress of its women
+ 64  P-04149  Jab tak rahega samose mein aaloo, tab tak rahega Bihar mein Lalu
+ 62  P-03435  The sword of revolution is sharpened on the whetstone of ideas
+ 61  P-00268  No discrimination on religion, race, caste, sex or birthplace
+ 59  P-02444  Ek desh mein do vidhan, do pradhan, do nishan nahi chalenge
+ 57  P-01858  Better one day as a tiger than a hundred years as a sheep
+ 57  P-04364  Government of India Act comes into force in the provinces
+ 57  P-05325  High-value notes are scrapped under the Janata government
+ 57  P-04963  Presidents of the Constituent Assembly and its committees
+ 56  P-02803  Charter Act that opened the civil service to competition
+ 54  P-03524  Congress president who beat Gandhi's candidate in 1939
+ 54  P-01264  First woman External Affairs Minister with a full term
+ 54  P-02954  No power on earth can stop an idea whose time has come
+ 54  P-04855  The road to prosperity runs through the village fields
+ 53  P-04466  Azad Hind Fauj under its supreme commander is founded
+ 53  P-03223  Congress session held in a village for the first time
+ 53  P-03370  Congress session of the Fundamental Rights resolution

@@ -1,0 +1,22 @@
+Clone de412f6a16b35998855fdd3587b09449e4d5dc11
+$ node -v
+v24.22.3
+$ git --version
+git version 2.56.1
+$ npm test
+﹣ every published source reference resolves to the supplied CSV (0.212414ms) # SKIP
+ℹ tests 75
+ℹ pass 74
+ℹ fail 0
+ℹ skipped 1
+Clean exit, no changed files.
+$ npm test (with the separate printed reference available)
+ℹ tests 75
+ℹ suites 0
+ℹ pass 75
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2102.01575
+Clean exit, no changed files.

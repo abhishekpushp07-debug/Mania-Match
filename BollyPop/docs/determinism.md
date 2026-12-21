@@ -1,0 +1,3 @@
+- Replays use the same level, seed, rules and moves to reproduce a player’s board and score.
+- Bug reports with those inputs let a developer repeat the exact turn that went wrong.
+- Fair leaderboards require the same starting challenge and scoring rules for everyone competing on a seed.

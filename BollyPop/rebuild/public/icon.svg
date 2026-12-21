@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="sea" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#13364a"/><stop offset=".59" stop-color="#0a2038"/><stop offset="1" stop-color="#050f25"/>
+    </linearGradient>
+    <radialGradient id="cyan" cx=".36" cy=".25" r=".84">
+      <stop stop-color="#bdffff"/><stop offset=".43" stop-color="#43dfec"/><stop offset=".76" stop-color="#137c9d"/><stop offset="1" stop-color="#76f6ff"/>
+    </radialGradient>
+    <radialGradient id="violet" cx=".39" cy=".28" r=".86">
+      <stop stop-color="#edeaff"/><stop offset=".46" stop-color="#a496fa"/><stop offset=".78" stop-color="#5b4db3"/><stop offset="1" stop-color="#c2b2ff"/>
+    </radialGradient>
+    <linearGradient id="edge" x2=".75" y2="1">
+      <stop stop-color="#efffff"/><stop offset=".52" stop-color="#c5eeff" stop-opacity=".32"/><stop offset="1" stop-color="#f6eeff"/>
+    </linearGradient>
+  </defs>
+  <rect x=".6" y=".6" width="62.8" height="62.8" rx="15.4" fill="url(#sea)" stroke="#337289"/>
+  <path d="M25 7c-4.3 8.3-14.3 14.7-14.3 26.5 0 8.7 6.5 13.8 14.1 13.8 8.7 0 15-6.1 15-14.4C39.8 22.6 30.6 13.9 25 7Z" fill="url(#cyan)" stroke="url(#edge)" stroke-width="1.25"/>
+  <path d="M19.4 19.5c-3.4 4.5-5.2 8.8-5 13.3m5.5 8.5c3.6 2.6 9.8 2.5 13.4-2.3" fill="none" stroke="#e8ffff" stroke-opacity=".81" stroke-linecap="round" stroke-width="1.4"/>
+  <path d="M46 22c-4.9 6.5-15 12.1-15 21.3 0 6.9 5.5 12.4 12.7 12.4 7.9 0 13.7-5.3 13.7-12.8 0-8.8-6.9-14.5-11.4-20.9Z" fill="url(#violet)" stroke="url(#edge)" stroke-width="1.2"/>
+  <path d="M41.9 31.6c-4.1 4.3-6.6 8.1-6.6 11.8m3.4 6.7c3.7 2.6 9.5 2.1 13.3-2" fill="none" stroke="#f9edff" stroke-opacity=".84" stroke-linecap="round" stroke-width="1.35"/>
+  <path d="m49 7 1.5 3.5L54 12l-3.5 1.5L49 17l-1.5-3.5L44 12l3.5-1.5L49 7Z" fill="#fff0bb"/>
+</svg>

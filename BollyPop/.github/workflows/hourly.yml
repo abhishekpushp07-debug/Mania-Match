@@ -1,0 +1,25 @@
+name: Mania Match hourly checks
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 * * * *'
+permissions:
+  contents: read
+concurrency:
+  group: mania-match-check
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: python3 -m pip install -r rebuild/tools/requirements.txt
+      - run: npm run check
+        env:
+          BROWSER_PATH: /usr/bin/google-chrome

@@ -1,0 +1,104 @@
+{
+  "scope": "Synthetic Link sessions in memory, loopback HTTP, one local SQLite database",
+  "node": "v24.22.3",
+  "initial": {
+    "active": 1000000,
+    "wins": 0,
+    "moves": 0,
+    "levels": 0,
+    "distinctPlayers": 1000000
+  },
+  "final": {
+    "active": 1000000,
+    "wins": 1000000,
+    "moves": 12000000,
+    "levels": 3000,
+    "distinctPlayers": 1000000
+  },
+  "setupMs": 11286.79,
+  "sweeps": [
+    {
+      "turn": 1,
+      "ms": 10002.06,
+      "elapsedMs": 10002.06
+    },
+    {
+      "turn": 2,
+      "ms": 9996.81,
+      "elapsedMs": 19999.32
+    },
+    {
+      "turn": 3,
+      "ms": 10035.62,
+      "elapsedMs": 30035.11
+    },
+    {
+      "turn": 4,
+      "ms": 10014.52,
+      "elapsedMs": 40049.8
+    },
+    {
+      "turn": 5,
+      "ms": 10660.89,
+      "elapsedMs": 50711.73
+    },
+    {
+      "turn": 6,
+      "ms": 10945.55,
+      "elapsedMs": 61657.39
+    },
+    {
+      "turn": 7,
+      "ms": 9254.5,
+      "elapsedMs": 70912.01
+    },
+    {
+      "turn": 8,
+      "ms": 9160.48,
+      "elapsedMs": 80072.59
+    },
+    {
+      "turn": 9,
+      "ms": 9939.2,
+      "elapsedMs": 90012.57
+    },
+    {
+      "turn": 10,
+      "ms": 9985.39,
+      "elapsedMs": 99998.09
+    },
+    {
+      "turn": 11,
+      "ms": 10189.86,
+      "elapsedMs": 110188.04
+    },
+    {
+      "turn": 12,
+      "ms": 9857.06,
+      "elapsedMs": 120045.2
+    }
+  ],
+  "stored": {
+    "rows": 1000000,
+    "players": 1000000,
+    "levels": 3000,
+    "score": 1200000000,
+    "stars": 3000000
+  },
+  "transport": {
+    "posted": 1000000,
+    "errors": 0,
+    "maxInFlight": 64,
+    "p50Ms": 4.7,
+    "p95Ms": 10.6,
+    "p99Ms": 17,
+    "maxMs": 241.99621299999853
+  },
+  "targetSeconds": 120,
+  "lastResponseSeconds": 120.05,
+  "maxBatchOverrunMs": 1933.9,
+  "lateAtEndMs": 46.03,
+  "effectiveWinsPerSecond": 8330.14,
+  "peakRssMiB": 4925.56,
+  "totalSeconds": 136.16
+}

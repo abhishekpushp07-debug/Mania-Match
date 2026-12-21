@@ -1,0 +1,75 @@
+{
+  "scope": "Local synthetic V6 colour-game sessions with loopback HTTP to the production server and temporary SQLite shards.",
+  "method": "All virtual players start together and advance one legal move per logical sweep using independent cursors into shared immutable client board timelines. Each win is sent exactly once and independently replayed by the production API. Every response and every stored result are checked.",
+  "limits": "One representative seed and solved path per topic and level. HTTP connections are bounded and reused. No human pacing, device rendering, remote network, deployment, or shared production database is exercised.",
+  "node": "v24.22.3",
+  "environment": {
+    "platform": "linux",
+    "architecture": "x64",
+    "cgroupCpuMax": "400000 100000"
+  },
+  "players": 1000000,
+  "serverWorkers": 3,
+  "httpConcurrencyLimit": 96,
+  "coverage": {
+    "templates": 3000,
+    "levelsByTopic": {
+      "bollywood": 1000,
+      "cricket": 1000,
+      "politics": 1000
+    },
+    "minTurns": 4,
+    "maxTurns": 32,
+    "templateSwipes": 3000,
+    "templatePowers": 1687
+  },
+  "initial": {
+    "retained": 1000000,
+    "distinctPlayers": 1000000,
+    "playing": 1000000,
+    "won": 0,
+    "moves": 0
+  },
+  "final": {
+    "retained": 1000000,
+    "distinctPlayers": 1000000,
+    "playing": 0,
+    "won": 1000000,
+    "moves": 15799529
+  },
+  "setupSeconds": 3.1,
+  "http": {
+    "posted": 1000000,
+    "errors": 0,
+    "peakInFlight": 96,
+    "shardPosts": [
+      333334,
+      333333,
+      333333
+    ],
+    "seconds": 177.26,
+    "winsPerSecond": 5641.48,
+    "latencyMs": {
+      "p50": 11.7,
+      "p95": 36.3,
+      "p99": 73.7,
+      "max": 460.8
+    }
+  },
+  "stored": {
+    "rows": 1000000,
+    "distinctPlayers": 1000000,
+    "distinctLevels": 3000,
+    "score": 1478597770,
+    "stars": 3000000,
+    "rowsByShard": [
+      333334,
+      333333,
+      333333
+    ],
+    "integrityChecks": 3,
+    "seconds": 4.83
+  },
+  "peakRssMiB": 760.03,
+  "totalSeconds": 185.54
+}
