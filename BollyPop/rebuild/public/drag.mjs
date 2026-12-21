@@ -3,9 +3,14 @@ import { playMatch, slideTarget } from './match-engine.mjs';
 // Measure in pitches, so the same gesture works on tablets and phones.
 // Anchor the axis with hysteresis and keep a drag on a piece local even
 // when the user makes a fast flick. Only open water moves the whole board.
-export function dragAction({ index, x, y, filled, axis }) {
+export function horizontalDrag({ x, y, axis }) {
   const dx = Math.abs(x), dy = Math.abs(y);
-  const horizontal = axis === 'x' ? dx * 1.18 >= dy : axis === 'y' ? dx > dy * 1.18 : dx >= dy;
+  return axis === 'x' ? dx * 1.18 >= dy : axis === 'y' ? dx > dy * 1.18 : dx >= dy;
+}
+
+export function dragAction(input) {
+  const { index, x, y, filled } = input;
+  const horizontal = horizontalDrag(input);
   const delta = horizontal ? x : y;
   const length = Math.abs(delta);
   if (!filled) {
@@ -17,6 +22,23 @@ export function dragAction({ index, x, y, filled, axis }) {
   const count = Math.min(delta > 0 ? 4 - seat : seat, Math.max(1, Math.round(length)));
   if (!count) return null;
   return { a: index, b: index + Math.sign(delta) * count * (horizontal ? 1 : 5) };
+}
+
+// The release target rounds to a cell. The finger can be anywhere in
+// the open lane, including short of the release threshold or between cells.
+export function dragSpan(state, index, horizontal, sign) {
+  const step = horizontal ? 1 : 5;
+  const seat = horizontal ? index % 5 : Math.floor(index / 5);
+  const edge = index + step * (sign > 0 ? 4 - seat : -seat);
+  const stop = slideTarget(state, index, edge);
+  return stop < 0 ? 0 : Math.abs(stop - index) / step;
+}
+
+export function dragOffset(delta, span) {
+  const excess = Math.abs(delta) - span;
+  if (excess <= 0) return delta;
+  // Continuous, gently increasing resistance at a wall or first contact.
+  return Math.sign(delta) * (span + .1 * excess / (.1 + excess));
 }
 
 export function runAction(start, action) {

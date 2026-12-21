@@ -3,5 +3,5 @@
 *.png binary
 *.apk binary
 *.aab binary
-BollyPop-v13.html -diff
-BollyPop-v13-upload-cert.pem whitespace=cr-at-eol
+BollyPop-v14.html -diff
+BollyPop-v14-upload-cert.pem whitespace=cr-at-eol

@@ -1,4 +1,4 @@
-# BollyPop v13 · 80-point review
+# BollyPop v14 · 80-point review
 
 The target is 90/100 on each dimension. The starting 55/100 was one overall player rating. Tested means a local check ran for the behaviour described. Reviewed means a design inspection. Open means external evidence is still required. A passing check does not assign a player score.
 
@@ -21,7 +21,7 @@ The target is 90/100 on each dimension. The starting 55/100 was one overall play
 
 | Parameter | Status | Evidence or next check | Source |
 | --- | --- | --- | --- |
-| Drag tracking | Tested | The dragged piece follows the cursor halfway and at the landing. | tools/portable_browser.py |
+| Drag tracking | Tested | At the sampled points in open lanes, round and square tiles stayed within 0.25 CSS pixels of the simulated finger. | tools/dew_browser.py |
 | Tap alternative | Tested | Two taps select and commit the move, including on the offline copy. | tools/showtime_browser.py |
 | Axis choice | Tested | Diagonal input is resolved to a row or column. | test/drag.test.mjs |
 | Short flicks | Tested | A quick flick from a tile stays local to that tile. | test/drag.test.mjs |
@@ -53,8 +53,8 @@ The target is 90/100 on each dimension. The starting 55/100 was one overall play
 | --- | --- | --- | --- |
 | Wordmark | Reviewed | Pink and gold lettering with highlights replaces the small app-icon header. | public/index.html |
 | Topic identity | Reviewed | Bollywood uses red, Politics light teal and Cricket royal blue. | public/splash.css |
-| Glass and depth | Reviewed | Glossy pieces and recessed empty cells have distinct edges on the pink tray. | public/showtime.css |
-| Answer shape | Reviewed | Round answers remain distinct from rounded-square clues. | public/showtime.css |
+| Glass and depth | Reviewed | Glossy pieces and recessed empty cells have distinct edges on the pink tray. | public/match.css |
+| Answer shape | Reviewed | Round answers remain distinct from rounded-square clues. | public/match.css |
 | Secondary symbols | Reviewed | A shared symbol identifies each family alongside colour. | public/match.mjs |
 | Opening layout | Tested | Board and controls fit at 17 emulated sizes, including landscape. | tools/viewport_browser.py |
 | Tile target size | Tested | Opening cells measured at least 40 CSS pixels on both axes at all 17 sizes. | tools/viewport_browser.py |
@@ -66,8 +66,8 @@ The target is 90/100 on each dimension. The starting 55/100 was one overall play
 
 | Parameter | Status | Evidence or next check | Source |
 | --- | --- | --- | --- |
-| Power response | Tested | On this host the median blocking time for the same Monsoon fell from 1,709 to 1,061 ms across five runs per build. | benchmarks/v11-feel.json |
-| Result parity | Tested | Both versions ended that sequence at 690 points with the same five remaining labels. | tools/feel_browser.py |
+| Power response | Tested | The opening Monsoon sequence uses the full 86 ms for its first pull. | tools/dew_browser.py |
+| Result parity | Tested | The two opening moves and Monsoon leave five labels and 690 points. | tools/dew_browser.py |
 | Burst cleanup | Tested | Finished effects and cancelled gestures leave no stale overlay. | tools/browser.py |
 | Reduced motion | Tested | System motion preference stops ambient motion. | tools/petal.py |
 | Combo feedback | Reviewed | Larger matches get a size label and consecutive events get combo text. | public/match.mjs |
@@ -81,10 +81,10 @@ The target is 90/100 on each dimension. The starting 55/100 was one overall play
 
 | Parameter | Status | Evidence or next check | Source |
 | --- | --- | --- | --- |
-| Solvability | Tested | All 3,000 shipped deals solved and replayed in software. | benchmarks/v13-boards.json |
+| Solvability | Tested | All 3,000 shipped deals solved and replayed in software. | benchmarks/v14-boards.json |
 | Difficulty steps | Tested | Minimum family size rises at levels 21, 51 and 201. | tools/browser.py |
 | Chapter finales | Tested | Every tenth board rotates gravity on successful turns. | test/festival.test.mjs |
-| Gold tickets | Tested | A winning route met the optional target on all 3,000 boards. | benchmarks/v13-boards.json |
+| Gold tickets | Tested | A winning route met the optional target on all 3,000 boards. | benchmarks/v14-boards.json |
 | Timer fairness | Tested | The solo clock pauses for the pause panel, help, map, trivia and hidden time. | tools/clock_browser.py |
 | Grade boundaries | Tested | Timed final moves around 12, 15, 18 and 20 seconds landed in the expected grade. | tools/clock_browser.py |
 | Result choices | Tested | A normal win offers Next. A timeout or a level 1,000 win offers Restart. | tools/finale_browser.py |
@@ -114,7 +114,7 @@ The target is 90/100 on each dimension. The starting 55/100 was one overall play
 | Save migration | Tested | An archived 280-move win stayed on the device after reconnection. | tools/browser.py |
 | Win recovery | Tested | A reload restored three stars and the final score. | tools/browser.py |
 | Clock recovery | Tested | The saved timer resumes after a reload. | tools/clock_browser.py |
-| Complete campaign | Tested | All 3,000 levels were solved and replayed. | benchmarks/v13-boards.json |
+| Complete campaign | Tested | All 3,000 levels were solved and replayed. | benchmarks/v14-boards.json |
 | Portable isolation | Tested | The bundled game completed offline with no external asset or results requests. | tools/portable_browser.py |
 | Android package | Tested | The APK and signed upload bundle contain the same game as the standalone HTML. | android/bundle/verify.py |
 | Native release | Open | Install on physical Android devices and archive, sign and test on iPhone with Xcode. | Devices |

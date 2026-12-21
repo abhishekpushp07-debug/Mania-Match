@@ -2,7 +2,9 @@
 
 An offline-first colour puzzle about Bollywood, cricket and Indian politics. The 5×5 board uses glass tiles with a different colour and symbol for each family. There are 1,000 playable levels per topic. The browser, standalone HTML and Android playtest use the same rules.
 
-## Version 0.13.0 · build 14
+## Version 0.14.0 · build 15
+
+This build carries the Dew preview into the regular BollyPop app. The translucent board, round answers and soft square clues use the earlier glass shapes. A drag follows the finger through an open lane and meets resistance at the first contact or blocker. Short slides settle back without spending a move. Tapping still shows the full set of landing hints. Long chains keep the original animation timing. On phones the gravity and ticket indicators sit below the board.
 
 See the [80-point review](rebuild/QUALITY.md) and [local verification](rebuild/VERIFICATION.md) for the scope of each check. The target is a player rating of 90/100 in each area. The game uses the bundled [Fredoka font and licence](rebuild/public/OFL.txt).
 
@@ -16,7 +18,7 @@ Select a tile to preview the first contact. A gold star clears the whole colour.
 
 ## Offline play
 
-BollyPop v13 is a solo game. Open the single HTML file or install the Android playtest APK. The phone builds include all puzzles, artwork, sound and trivia. No account or internet connection is required. Saves and scores stay on this device. Keep the installation and browser storage if you want to preserve progress.
+BollyPop v14 is a solo game. Open the single HTML file or install the Android playtest APK. The phone builds include all puzzles, artwork, sound and trivia. No account or internet connection is required. Saves and scores stay on this device. Keep the installation and browser storage if you want to preserve progress.
 
 The baby-pink glass theme covers the play surface, level map, hints and trivia. Ambient droplets stop moving when the system requests reduced motion. The [four-phase release plan](RELEASE-PLAN.md) tracks the remaining work. See the [local release checks](rebuild/VERIFICATION.md) for scope and limits.
 
@@ -55,7 +57,7 @@ npm run playtest:match
 
 [Verification](rebuild/VERIFICATION.md) describes the checks and limits. [Android and portable build](rebuild/android/README.md) covers the debug-signed APK. With esbuild on PATH, `node tools/export.mjs` makes `.local/Mania-Match.html`. Use `python3 tools/portable_browser.py` to test its contents.
 
-The [v12 archive](https://github.com/abhishekpushp07-debug/Mania-Match/tree/bollypop-v12-aws) contains the previous multiplayer release. V13 has no lobby or score uploads. Historical server adapters and replay tests remain outside the game bundle.
+The [v12 archive](https://github.com/abhishekpushp07-debug/Mania-Match/tree/bollypop-v12-aws) contains the previous multiplayer release. V14 has no lobby or score uploads. Historical server adapters and replay tests remain outside the game bundle.
 
 ## Printed bank and local checks
 

@@ -1,6 +1,6 @@
 # BollyPop Android App Bundle
 
-The release manifest uses the provisional application ID `com.abhishekpushp.maniamatch`, version name `0.13.0`, version code `14`, minimum API 26, and target API 36. It uses the existing offline Android activity and resources. Confirm the application ID before creating the Play Console app or uploading the first release, since it identifies the app for future updates.
+The release manifest uses the provisional application ID `com.abhishekpushp.maniamatch`, version name `0.14.0`, version code `15`, minimum API 26, and target API 36. It uses the existing offline Android activity and resources. Confirm the application ID before creating the Play Console app or uploading the first release, since it identifies the app for future updates.
 
 ## Build on Linux x86-64
 

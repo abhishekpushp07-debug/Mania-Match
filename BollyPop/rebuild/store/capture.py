@@ -30,6 +30,40 @@ with sync_playwright() as pw:
         page.screenshot(path=out/f'proof-{topic}-{level}.png',scale='css')
         if level==1:
             page.locator('.match-board').screenshot(path=out/'board.png')
+            def capture(name):
+                page.screenshot(path=out/f'360-{name}.png')
+                page.screenshot(path=out/f'proof-{name}.png',scale='css')
+
+            # Walk the tutorial using the same controls as a player.
+            def tap(selector):
+                page.locator(selector).evaluate('e=>e.click()')
+
+            for index in [2,1,3]:
+                tap(f'.match-cell[data-index="{index}"]')
+            expect(page.locator('.match-cell[data-index="8"]')).to_have_attribute('data-landing','blast')
+            capture('first-blast')
+            tap('.match-cell[data-index="8"]')
+            expect(page.locator('[data-match-power]')).to_have_attribute('data-power','monsoon')
+            tap('.match-facts')
+            expect(page.locator('dialog#trivia[open] li')).to_have_count(6)
+            capture('trivia')
+            tap('[data-facts-close]')
+            tap('[data-match-power]')
+            for _ in range(16):
+                if page.locator('[data-match-next]').is_visible():
+                    break
+                tap('[data-match-hint]')
+                route = [page.locator(f'.match-cell[data-route="{place}"]').get_attribute('data-index')
+                         for place in ('start', 'end')]
+                for index in route:
+                    tap(f'.match-cell[data-index="{index}"]')
+            expect(page.locator('[data-match-next]')).to_be_visible()
+            capture('level-clear')
+            tap('#journey')
+            expect(page.locator('[data-journey-level="1"]')).to_be_visible()
+            capture('map')
+    page.reload()
+    page.screenshot(path=out/'splash.png',scale='css')
     graphic = browser.new_page(viewport={'width':1024,'height':500})
     for asset in ['store/feature.html', 'public/banner.webp']:
         graphic.route('https://art.invalid/' + asset, lambda route, request, path=ROOT / asset: route.fulfill(path=path))

@@ -59,8 +59,8 @@ def verify_bundle(bundle, html, manifest):
 
     root = ET.parse(manifest).getroot()
     check(root.get("package") == PACKAGE, "Incorrect release application ID")
-    check(root.get(ANDROID + "versionCode") == "14", "Incorrect release version code")
-    check(root.get(ANDROID + "versionName") == "0.13.0", "Incorrect release version name")
+    check(root.get(ANDROID + "versionCode") == "15", "Incorrect release version code")
+    check(root.get(ANDROID + "versionName") == "0.14.0", "Incorrect release version name")
     sdk = root.find("uses-sdk")
     check(sdk is not None and sdk.get(ANDROID + "minSdkVersion") == "26" and
           sdk.get(ANDROID + "targetSdkVersion") == "36", "Incorrect SDK range")
@@ -76,14 +76,14 @@ def verify_bundle(bundle, html, manifest):
     check(any(intent.find(f"action[@{ANDROID}name='android.intent.action.MAIN']") is not None and
               intent.find(f"category[@{ANDROID}name='android.intent.category.LAUNCHER']") is not None
               for intent in activity.findall("intent-filter")), "Launcher intent filter is missing")
-    print(f"Verified unsigned {PACKAGE} 0.13.0 (14), min SDK 26, target SDK 36, identical offline HTML.")
+    print(f"Verified unsigned {PACKAGE} 0.14.0 (15), min SDK 26, target SDK 36, identical offline HTML.")
 
 
 def verify_apk(apk, html, badging):
     verify_zip(apk, html, ASSET, "classes.dex", ("AndroidManifest.xml", "resources.arsc"))
     lines = badging.read_text(encoding="utf-8").splitlines()
     expected = (
-        f"package: name='{PACKAGE}' versionCode='14' versionName='0.13.0'",
+        f"package: name='{PACKAGE}' versionCode='15' versionName='0.14.0'",
         f"launchable-activity: name='{ACTIVITY}'",
         "application-label:'BollyPop'",
         "targetSdkVersion:'36'",

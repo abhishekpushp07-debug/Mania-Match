@@ -6,7 +6,7 @@ import { mountCurrent } from './current.mjs';
 import { deals } from './deals.mjs';
 import { mission, newTicket, onTarget, tally } from './tickets.mjs';
 import { createMatch, gravity, hintMatch, powerLimit, previewSlide, slideTarget, turnLimit } from './match-engine.mjs';
-import { dragAction, runAction } from './drag.mjs';
+import { dragAction, dragOffset, dragSpan, horizontalDrag, runAction } from './drag.mjs';
 import { replayRound } from './round-replay.mjs';
 import { createBurstLayer } from './burst.mjs';
 
@@ -526,7 +526,8 @@ export function mountMatch(host) {
   }
 
   function highlight() {
-    const source = gesture?.moved ? gesture.index : selected;
+    // A tap shows the full guide. A drag lights only the active contact.
+    const source = gesture?.moved ? -1 : selected;
     const picking = !busy && painted[source];
     grid.classList.toggle('picking', Boolean(picking));
     nudge.hidden = !hinted || Boolean(gesture?.moved) || Boolean(picking);
@@ -552,7 +553,7 @@ export function mountMatch(host) {
         delete cell.dataset.landing;
         cell.removeAttribute('aria-description');
       }
-      cell.classList.toggle('is-open', Boolean(effect));
+      cell.classList.toggle('is-open', Boolean(effect) || preview === index);
       cell.classList.toggle('is-selected', selected === index);
       cell.classList.toggle('is-related', Boolean(picking && painted[index]?.group === painted[source].group));
       cell.classList.toggle('is-preview', preview === index);
@@ -890,7 +891,7 @@ export function mountMatch(host) {
 
   // Keep each tile in its own compositor layer until the paint that commits
   // the turn. All movers land together so none reappear at their old slot.
-  async function moveCards(event, bounds, offsets, power, pace) {
+  async function moveCards(event, bounds, offsets, power) {
     if (reducedMotion.matches || !bounds[0].width || !event.moves.length) return;
     const moves = event.moves;
     const fall = event.type === 'fall';
@@ -914,7 +915,7 @@ export function mountMatch(host) {
         );
       }
       frames.push({ transform: at(x, y) });
-      motion.push(animate(original, frames, duration * pace, ease));
+      motion.push(animate(original, frames, duration, ease));
     }
     await Promise.all(motion);
     if (fall) sound({ type: 'fall', size: moves.length });
@@ -975,7 +976,7 @@ export function mountMatch(host) {
     }
   }
 
-  async function detonate(event, bounds, combo, power, pace) {
+  async function detonate(event, bounds, combo, power) {
     const { indices, size, type, points } = event;
     const [anchor] = indices;
     const merge = type === 'merge';
@@ -1005,7 +1006,7 @@ export function mountMatch(host) {
         { transform: 'scale(1.105)', filter: 'brightness(1.55)', opacity: 1, offset: .27 },
         { transform: `translate(${x * .75}px, ${y * .75}px) scale(.62)`, filter: 'brightness(2.4)', opacity: .95, offset: .76 },
         { transform: `translate(${x}px, ${y}px) scale(${travel})`, opacity: travel === 1 ? 1 : 0, filter: 'brightness(1.3)' },
-      ], duration * pace, 'linear');
+      ], duration, 'linear');
     }));
   }
 
@@ -1032,13 +1033,6 @@ export function mountMatch(host) {
 
   async function resolve(events, action, token, offsets) {
     const bounds = reducedMotion.matches ? [] : layout();
-    // Keep the exact event order and the particle tails. Shorten blocking
-    // motion to keep long chain reactions responsive.
-    const duration = events.reduce((sum, e) => sum + (
-      e.type === 'slide' ? (action.power ? 86 : 141) :
-      e.type === 'fall' ? 239 : e.type === 'power' ? 0 : 204
-    ), 0);
-    const pace = Math.min(1, 890 / Math.max(1, duration));
     let joined = 0;
     let groups = 0;
     let cleared = 0;
@@ -1050,7 +1044,7 @@ export function mountMatch(host) {
       if (token !== version) break;
       const indices = event.indices ?? [];
       if (event.type === 'fall' || event.type === 'slide') {
-        await moveCards(event, bounds, offsets, action.power, pace);
+        await moveCards(event, bounds, offsets, action.power);
       } else if (event.type === 'power') {
         powerCombo = event.combo ?? 1;
         const label = POWERS[event.power]?.[0] ?? 'Water power';
@@ -1064,7 +1058,7 @@ export function mountMatch(host) {
         const title = groups > 1 ? `Cascade ×${groups}` : { merge: 'Joined', pair: 'Pair', blast: 'Colour blast' }[event.type];
         report(title, `${event.size} ${colour.toLowerCase()} tiles · +${event.points}`, 'spark');
         if (event.power) earnedPower = event.power;
-        await detonate(event, bounds, groups, Boolean(powerCombo || event.power), pace);
+        await detonate(event, bounds, groups, Boolean(powerCombo || event.power));
       } else if (event.type === 'miss') {
         missed = true;
         cleared = indices.length;
@@ -1253,31 +1247,47 @@ export function mountMatch(host) {
   function pointerMove(tracking, event) {
     const x = (event.clientX - tracking.x) / tracking.pitch;
     const y = (event.clientY - tracking.y) / tracking.pitch;
-    if (!tracking.moved && Math.hypot(x, y) < .12) return null;
-    tracking.moved = true;
+    const length = Math.hypot(x, y);
+    // Let small finger movements show immediately without eating taps.
+    if (!tracking.moved && length < .12) {
+      if (!tracking.tileId || tracking.waiting || (!ghost && length * tracking.pitch < 2)) return null;
+    } else tracking.moved = true;
     const input = {
       index: tracking.index, x, y, touch: event.pointerType === 'touch',
       axis: tracking.axis, elapsed: performance.now() - tracking.started, filled: Boolean(tracking.tileId),
     };
     const action = dragAction(input);
-    const horizontal = action?.a !== undefined ? Math.abs(action.a - action.b) < WIDTH : Math.abs(x) >= Math.abs(y);
-    tracking.axis = horizontal ? 'x' : 'y';
+    const horizontal = horizontalDrag(input);
+    const delta = horizontal ? x : y;
+    if (tracking.moved) tracking.axis = horizontal ? 'x' : 'y';
     if (tracking.waiting) return { action, input };
-    const key = action?.direction ?? action?.b ?? -1;
-    const changed = key !== tracking.key;
-    if (changed) {
-      tracking.key = key;
-      // Compute the path only on a boundary crossing. Release at the first
-      // collision, even if the cursor has already crossed another square.
-      const next = action && !action.direction ? slideTarget(playthrough.state, action.a, action.b) : -1;
-      const distance = Math.abs(next - tracking.index);
-      tracking.travel = next < 0 ? 0 : distance / (horizontal ? 1 : WIDTH);
-      if (next >= 0 && preview !== next) sound({ type: 'tick', step: tracking.travel });
-      preview = next;
-      highlight();
-      tracking.landing = cells[next]?.dataset.landing;
+
+    // Recalculate the track only on a change of direction. Reversing out
+    // of a blocked lane must be as immediate as moving into an open one.
+    if (tracking.tileId) {
+      const direction = Math.sign(delta) * (horizontal ? 1 : WIDTH);
+      if (direction !== tracking.direction) {
+        tracking.direction = direction;
+        tracking.span = dragSpan(playthrough.state, tracking.index, horizontal, direction);
+      }
     }
-    return { action, horizontal, delta: horizontal ? x : y, changed };
+    // Reuse the first collision for the rounded release preview too.
+    const next = action && !action.direction && tracking.span
+      ? tracking.index + Math.sign(delta) * Math.min(Math.abs(action.b - action.a), tracking.span * (horizontal ? 1 : WIDTH))
+      : -1;
+    const changed = preview !== next;
+    if (changed) {
+      if (next >= 0) sound({ type: 'tick', step: Math.abs(next - tracking.index) / (horizontal ? 1 : WIDTH) });
+      tracking.landing = next < 0 ? null : previewSlide(playthrough.state, tracking.index, next);
+      cells[preview]?.classList.remove('is-preview', 'is-open');
+      preview = next;
+      cells[next]?.classList.add('is-preview', 'is-open');
+    }
+    if (tracking.moved && !tracking.highlighted) {
+      tracking.highlighted = true;
+      highlight();
+    }
+    return { action, horizontal, delta, changed };
   }
 
   function drawDrag(tracking, { action, horizontal, delta, changed }) {
@@ -1302,13 +1312,8 @@ export function mountMatch(host) {
       if (changed) {
         const effect = tracking.landing;
         ghost.node.classList.toggle('is-contact', effect === 'join' || effect === 'blast');
-        ghost.node.dataset.caption = effect === 'blast' ? 'Blast!' : effect === 'join' ? 'Join!' : '';
-        ghost.node.classList.toggle('below', preview < WIDTH);
       }
-      const steps = tracking.travel;
-      const length = Math.abs(delta);
-      const limit = steps || .12;
-      const distance = Math.sign(delta) * tracking.pitch * (Math.min(length, limit) + Math.min(.1, Math.max(0, length - limit) * .17));
+      const distance = tracking.pitch * dragOffset(delta, tracking.span);
       const x = horizontal ? distance : 0, y = horizontal ? 0 : distance;
       ghost.node.style.transform = `translate3d(${x}px, ${y}px, 0)`;
       offsets.set(tracking.index, { x, y });
@@ -1371,11 +1376,19 @@ export function mountMatch(host) {
       return;
     }
     const offsets = movement ? drawDrag(tracking, movement) : undefined;
+    const released = offsets?.get(tracking.index);
     cancelGesture();
+    if (released && !movement?.action) {
+      // A short slide settles back into its own cell without spending a move.
+      void animate(cells[tracking.index].firstElementChild, [
+        { transform: `translate3d(${released.x}px,${released.y}px,0)` },
+        { transform: 'translate3d(0,0,0)' },
+      ], 122, 'cubic-bezier(.2,.75,.35,1)');
+    }
     if (movement?.action) void perform(movement.action, offsets);
     else if (tracking.moved && tracking.tileId && Math.hypot(event.clientX - tracking.x, event.clientY - tracking.y) > tracking.pitch * .33) {
       sound('blocked');
-      void bump([tracking.index]);
+      if (!released) void bump([tracking.index]);
     }
     else if (!tracking.moved && validIndex(tracking.index)) choose(tracking.index);
   });

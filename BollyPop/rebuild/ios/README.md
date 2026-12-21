@@ -1,6 +1,6 @@
 # BollyPop for iPhone
 
-The shared `ManiaMatch` scheme builds an iPhone app for iOS 16 or later in portrait. The project ships version 0.13.0, build 14, and uses the provisional bundle identifier `com.abhishekpushp.maniamatch`. The app embeds the portable game HTML byte for byte. WebKit loads the HTML from the app bundle, the safe area keeps the game clear of the notch and home indicator, and saved progress stays in the app’s Application Support directory. The included privacy manifest declares no data collection or tracking.
+The shared `ManiaMatch` scheme builds an iPhone app for iOS 16 or later in portrait. The project ships version 0.14.0, build 15, and uses the provisional bundle identifier `com.abhishekpushp.maniamatch`. The app embeds the portable game HTML byte for byte. WebKit loads the HTML from the app bundle, the safe area keeps the game clear of the notch and home indicator, and saved progress stays in the app’s Application Support directory. The included privacy manifest declares no data collection or tracking.
 
 ## Prepare and run
 

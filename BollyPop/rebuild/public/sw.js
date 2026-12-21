@@ -1,5 +1,5 @@
 const CACHE_PREFIX = 'mania-match-shell-';
-const CACHE_NAME = `${CACHE_PREFIX}v13-bollypop-solo-1`;
+const CACHE_NAME = `${CACHE_PREFIX}v14-bollypop-solo-droplet`;
 const APP_FILES = new Set([
   '/',
   '/styles.css', '/showtime.css', '/fredoka.woff2',

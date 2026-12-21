@@ -1,29 +1,29 @@
-# BollyPop v13 · Offline
+# BollyPop v14 · Dew
 
-**All 3,000 puzzles are included.** Play on one device, even in airplane mode. Progress, stars and scores stay on that device. No login, server setup, multiplayer or cloud deployment is needed.
+**For Google Play, use [BollyPop-v14-upload.aab](BollyPop-v14-upload.aab).** This build brings the glass board and smoother slides to BollyPop. It runs offline. The test APK has a separate application ID and save data.
 
-[Download everything](https://codeload.github.com/abhishekpushp07-debug/Mania-Match/zip/refs/heads/bollypop-v13) · [Copy the agent prompt](AGENT-PROMPT.md) · [Verification](BollyPop-v13-verification.md)
+[Download all files](https://codeload.github.com/abhishekpushp07-debug/Mania-Match/zip/refs/heads/bollypop-v14) · [Agent prompt](AGENT-PROMPT.md) · [Play Console checklist](PLAY-CONSOLE.md) · [Local test results](BollyPop-v14-verification.md)
 
-## Play or prepare for testing
+<img src="BollyPop-v14.png" width="225" alt="BollyPop Bollywood board"> <img src="BollyPop-v14-drag.png" width="225" alt="Sliding Darr into a group"> <img src="BollyPop-v14-win.png" width="225" alt="Completed level with trivia">
 
-| File | Use |
+## Google Play
+
+| Download | Purpose |
 | --- | --- |
-| [Android playtest APK](BollyPop-v13.apk) | Download and install on an Android test device. The test ID is `in.maniamatch.playtest`. |
-| [Single HTML file](BollyPop-v13.html) | Download the file and open it in a browser. |
-| [Signed Play Store AAB](BollyPop-v13-upload.aab) | Google Play internal testing. Package `com.abhishekpushp.maniamatch`, version `0.13.0`, version code `14`. |
-| [Store kit](BollyPop-v13-Store-Kit.zip) | Signed bundle, public certificate, iOS project, screenshots, graphics, trivia review, draft listing and policy pages. |
-| [iOS Xcode project](BollyPop-v13-iOS-Xcode.zip) | Contains the embedded offline game. Build, signing and device testing on macOS are pending. |
-| [Source folder](BollyPop) · [Source ZIP](BollyPop-v13-source.zip) | The game lives in [BollyPop/rebuild/public](BollyPop/rebuild/public). Use the [developer guide](BollyPop/README.md) to rebuild. |
-| [Unsigned AAB](BollyPop-v13-unsigned.aab) · [Public certificate](BollyPop-v13-upload-cert.pem) | For developer verification. The Play Store upload uses the signed AAB above. |
+| [Play Store kit](BollyPop-v14-Store-Kit.zip) | Extract first. Includes one signed AAB, its public certificate, listing copy, release notes, icon, feature graphic, eight phone screenshots, policy templates and trivia worksheet. |
+| [Signed Android App Bundle](BollyPop-v14-upload.aab) | Package `com.abhishekpushp.maniamatch` · version `0.14.0` · version code `15` · Android 8+ · target API 36 |
+| [Public upload certificate](BollyPop-v14-upload-cert.pem) | Compare the SHA-256 fingerprint with the Play upload key before uploading. |
+| [Test APK](BollyPop-v14.apk) | Direct Android playtest. App ID `in.maniamatch.playtest`. |
+| [Browser game](BollyPop-v14.html) | Download and open the self-contained HTML file. |
 
-The test APK and store app use different IDs and separate local saves. Check the [release checklist](BollyPop/rebuild/store/RELEASE.md) before submitting. Physical phone testing, editorial review and store approval are pending.
+Check the existing Play Console app, upload certificate and available version code first. Real device testing, publisher declarations, content review and store approval remain open. No Play release was submitted. See the [previous v13 release](https://github.com/abhishekpushp07-debug/Mania-Match/tree/bollypop-v13) for comparison.
 
-## Screens
+## Development files
 
-<img src="BollyPop-v13.png" alt="BollyPop solo board" width="245"> <img src="BollyPop-v13-blast.png" alt="Blast preview" width="245"> <img src="BollyPop-v13-win.png" alt="Level complete" width="245">
+- [Source tree](BollyPop) and [source ZIP](BollyPop-v14-source.zip). Start in [BollyPop/rebuild/public](BollyPop/rebuild/public). The local source snapshot is `4d7064d4b2f26785a6f8c628b439e267eb024a87`.
+- [iOS Xcode project](BollyPop-v14-iOS-Xcode.zip) includes the offline game. Building, signing and testing on a Mac remain pending.
+- [Store guide](BollyPop/rebuild/store/RELEASE.md) · [80-point player review](BollyPop-v14-review.html) · [Solver results](BollyPop-v14-boards.json) · [Trivia worksheet](BollyPop-v14-trivia-review.csv)
+- [Splash](BollyPop-v14-splash.png) · [Compact phone](BollyPop-v14-360.png) · [Blast hint](BollyPop-v14-blast.png) · [Feature graphic](BollyPop-v14-feature.png)
+- The [unsigned development bundle](developer-only/BollyPop-v14-unsigned.aab) is provided for build comparison only. Keep private signing keys out of source control.
 
-[Small phone](BollyPop-v13-360.png) · [Splash](BollyPop-v13-splash.png) · [Store graphic](BollyPop-v13-feature.png) · [80-point review](BollyPop-v13-review.html) · [Solver results](BollyPop-v13-boards.json) · [Trivia worksheet](BollyPop-v13-trivia-review.csv)
-
-## Verify
-
-Run `sha256sum -c SHA256SUMS` in the downloaded folder. The source snapshot is `0eb32a7669e1c45becb5e4fb9015b1dc90a5b81c`. The [original project notes](ORIGINAL-README.md) and pre-v13 playtest are historical. Use the v13 files above for this release. The [project notice](BollyPop/NOTICE.md) and third-party licences apply.
+Run `sha256sum -c SHA256SUMS` from the branch root. The [project notice](BollyPop/NOTICE.md) and included third-party licences apply. The [original notes](ORIGINAL-README.md), reference books and original playtest are historical.

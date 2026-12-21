@@ -61,19 +61,19 @@ article{padding:0 10px}section{grid-template-columns:1fr auto}section b{display:
 input{width:58px}button#export{margin-left:0}header p{font-size:.95rem}}
 @media print{nav{display:none}section{break-inside:avoid}header{background:white;color:black}header p,#summary{color:black}}
 </style></head><body><main>
-<header><div><small>BollyPop / Build 14</small><h1>80 ways to <span>play better</span></h1>
+<header><div><small>BollyPop / Build 15</small><h1>80 ways to <span>play better</span></h1>
 <p>Your starting rating was 55/100 overall. The target is at least 90 on every item. Each score is yours to give after playing.</p>
-<p>All 3,000 levels now play offline. The game saves your progress on your device.</p>
+<p>Slide a round answer and a square clue. Compare the glass edges, finger tracking and combo timing.</p>
 <div id="summary"></div></div>
-<figure><div><img alt="Previous opening board" src="data:image/png;base64,@BEFORE">v12</div>
-<div><img alt="Revised opening board" src="data:image/png;base64,@AFTER">v13</div></figure></header>
+<figure><div><img alt="Previous opening board" src="data:image/png;base64,@BEFORE">v13</div>
+<div><img alt="Revised opening board" src="data:image/png;base64,@AFTER">v14</div></figure></header>
 <nav aria-label="Evidence and score filters"></nav>
 <div id="legend">Tested covers the local checks shown. Reviewed means design inspection. Open items need additional evidence. Source paths start in the rebuild folder. Scores stay in this browser when storage is available.</div>
 <div id="feedback" aria-live="polite"></div><div id="list"></div>
 <script>
 const sections=@DATA;
 const list=document.querySelector('#list'),nav=document.querySelector('nav'), rows=Object.values(sections).flat();
-const key='bollypop-review-v13';
+const key='bollypop-review-v14';
 let saved={},scores={},filter='All',group='';
 try{saved=JSON.parse(localStorage.getItem(key))||{}}catch{}
 for(const [i,row] of rows.entries()){
@@ -127,7 +127,7 @@ download.onclick=()=>{
   for(const [name,set] of Object.entries(sections))for(const r of set)csv.push([r.id,name,r.title,r.state,r.note,r.proof,scores[r.id]??'']);
   const file=csv.map(row=>row.map(s=>'"'+String(s).replaceAll('"','""')+'"').join(',')).join('\\r\\n');
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\\uFEFF'+file],{type:'text/csv;charset=utf-8'}));
-  a.download='BollyPop-v13-review.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500);
+  a.download='BollyPop-v14-review.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500);
 };
 nav.append(download);stats();draw();
 </script></main></body></html>"""

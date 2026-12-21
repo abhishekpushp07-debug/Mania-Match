@@ -1,4 +1,29 @@
-# BollyPop 0.13.0 · build 14
+# BollyPop 0.14.0 · build 15
+
+The web export matched the Dew playtest byte for byte. The offline HTML, playtest APK, signed Android App Bundle and iOS project embed this same game. The release Android package is `com.abhishekpushp.maniamatch`. Its upload certificate matched v13. The activity class retains its old Java namespace. The standalone test APK uses a separate application ID, `in.maniamatch.playtest`.
+
+- The Java signature verifier and bundletool accepted the signed bundle. An APK generated from the unsigned bundle passed the universal test with the local test key. The release manifest targets API 36, requires API 26 and requests no permissions.
+- 56 workspace tests, 142 game tests, nine Python tests and 12 Android JVM tests passed, along with type checking, lint and formatting.
+- The [campaign solver](benchmarks/v14-boards.json) cleared and replayed 1,000 levels per topic, including all optional gold ticket goals. This measures solvability in software. Human balance and factual accuracy remain open.
+- Chromium exercised the game at 17 viewport sizes. All 1,214 labels fit the three-line test at four reference widths. The opening board was 360 CSS pixels wide at 390 × 844. Both tile shapes stayed within 0.25 CSS pixels of simulated touch at the sampled positions in clear lanes. Reversals, short releases, cancellations, contact stops and the full Monsoon pull passed. The two starting moves and power yielded 690 points.
+- The APK asset completed a round, opened trivia, restored progress and changed topics in an isolated browser without making any external requests. The 20-second boundary, offline progress, final level, pause, sound and solo-only interface passed their browser checks. Managed Chromium blocked file URL navigation. The HTML bytes were tested using isolated browser responses.
+
+Physical phone tests, an update from a Play-delivered version, Play Console validation, editorial and rights review, and iOS compilation and signing remain pending. The Android compilation produced warnings about deprecated window APIs. Two Android API levels passed the activity tests in Robolectric.
+
+Run the workspace checks from the source root with `npm test`. For the additional release checks use the commands below under `rebuild/` with esbuild on PATH and Playwright with Chromium installed.
+
+```sh
+node tools/export.mjs
+PORTABLE=1 npm run test:ui
+python3 tools/dew_browser.py
+python3 tools/portable_browser.py
+node tools/match-playtest.mjs
+python3 store/capture.py
+```
+
+See [Android packaging](android/bundle/README.md) and [Play Console handoff](store/PLAY-CONSOLE.md). Earlier reports follow.
+
+## BollyPop 0.13.0 · build 14
 
 The single HTML file, Android playtest APK, signed Android App Bundle and iOS project embed the same solo game. There is no player sign-in, invitation handling, results sync or online lobby. A stale invitation and a saved server address are ignored. An old queued win remains on the device. The optional static preview returns 404 on both historical API routes and creates no SQLite databases.
 

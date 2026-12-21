@@ -42,8 +42,8 @@ This build supports offline solo play. The game and levels are embedded and run 
 
 ## Test release notes
 
-Try a 20-second solo round. Every tenth level rotates gravity. The board uses more of the available space on smaller phones.
+Slide glass tiles through open spaces with smoother finger tracking. Short slides settle back gently. Watch colour combos unfold at their original pace, with the clock paused during blasts. All 3,000 levels work offline.
 
 ## Publisher fields to supply
 
-Use the actual legal publisher, copyright, countries, support address, public privacy and support URLs and private review contact. Remove drafting headings and notes when entering listing text. Verify all claims against the final builds.
+The repository privacy page lists KKT 07 TECH PVT LTD and Abhishek@billpe.com. Confirm both against the account, check the privacy URL in PLAY-CONSOLE.md and provide the applicable copyright, countries, support URL and private review contact. Remove drafting headings and notes when entering listing text. Verify all claims against the final builds.

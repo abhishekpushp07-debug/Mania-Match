@@ -114,10 +114,10 @@
             buildSettings = {
                 ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
                 CODE_SIGN_STYLE = Automatic;
-                CURRENT_PROJECT_VERSION = 14;
+                CURRENT_PROJECT_VERSION = 15;
                 GENERATE_INFOPLIST_FILE = NO;
                 INFOPLIST_FILE = ManiaMatch/Info.plist;
-                MARKETING_VERSION = 0.13.0;
+                MARKETING_VERSION = 0.14.0;
                 PRODUCT_BUNDLE_IDENTIFIER = com.abhishekpushp.maniamatch;
                 PRODUCT_NAME = "$(TARGET_NAME)";
                 SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -134,10 +134,10 @@
             buildSettings = {
                 ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
                 CODE_SIGN_STYLE = Automatic;
-                CURRENT_PROJECT_VERSION = 14;
+                CURRENT_PROJECT_VERSION = 15;
                 GENERATE_INFOPLIST_FILE = NO;
                 INFOPLIST_FILE = ManiaMatch/Info.plist;
-                MARKETING_VERSION = 0.13.0;
+                MARKETING_VERSION = 0.14.0;
                 PRODUCT_BUNDLE_IDENTIFIER = com.abhishekpushp.maniamatch;
                 PRODUCT_NAME = "$(TARGET_NAME)";
                 SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";

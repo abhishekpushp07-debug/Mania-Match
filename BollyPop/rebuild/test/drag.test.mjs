@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { dragAction, runAction } from '../public/drag.mjs';
+import { dragAction, dragOffset, dragSpan, runAction } from '../public/drag.mjs';
 import { getGroups } from '../public/match-bank.mjs';
 import { createMatch, playMatch } from '../public/match-engine.mjs';
 
@@ -46,4 +46,38 @@ test('an open lane costs one move at any length, stops before a blocker and cann
   cells[3] = null;
   assert.deepEqual(runAction(start,{a:0,b:4}).moves,[]);
   assert.equal(playMatch(start,{a:0,b:1}).state,start);
+});
+
+
+test('the tile follows the finger continuously through the release threshold and across cells', () => {
+  for (const sign of [-1, 1]) {
+    for (const pos of [.03, .11, .12, .21, .315, .32, .38, .9, 1, 1.32, 1.49, 1.5, 1.9, 2]) {
+      assert.equal(dragOffset(pos * sign, 2), pos * sign);
+    }
+    for (const wall of [0,1,2,3,4]) {
+      let previous = wall;
+      for (let tick = 1; tick <= 100; tick++) {
+        const value = Math.abs(dragOffset(sign * (wall + tick * .01), wall));
+        assert(value >= previous && value <= previous + .01 && value < wall + .1);
+        previous = value;
+      }
+    }
+  }
+});
+
+test('drag limits match contacts and walls for every direction on the opening board', () => {
+  assert.equal(dragSpan(opening,2,true,-1),1);
+  assert.equal(dragSpan(opening,2,true,1),0);
+  assert.equal(dragSpan(opening,3,false,1),1);
+  assert.equal(dragSpan(opening,14,false,-1),2);
+  assert.equal(dragSpan(opening,14,true,1),0);
+  for (const [i,tile] of opening.cells.entries()) {
+    if (!tile) continue;
+    for (const horizontal of [false,true]) for (const sign of [-1,1]) {
+      const span = dragSpan(opening,i,horizontal,sign);
+      const action = move(i,horizontal ? sign*4 : 0,horizontal ? 0 : sign*4);
+      const target = action && runAction(opening,action).moves[0];
+      assert.equal(target ? Math.abs(target[1]-i) : 0, span * (horizontal ? 1 : 5));
+    }
+  }
 });
